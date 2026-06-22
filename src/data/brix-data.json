@@ -1,0 +1,6851 @@
+[
+ {
+   "brix": 1,
+   "lbsPerGal": 8.354,
+   "solidLbsPerGal": 0.0835,
+   "kgPerGal": 3.789,
+   "solidLbsPerMetricTon": 22,
+   "totalGallonspermetricTon": 263.9,
+   "gravity": 1.00387
+ },
+ {
+   "brix": 1.1,
+   "lbsPerGal": 8.357,
+   "solidLbsPerGal": 0.0919,
+   "kgPerGal": 3.791,
+   "solidLbsPerMetricTon": 24.2,
+   "totalGallonspermetricTon": 263.8,
+   "gravity": 1.00425
+ },
+ {
+   "brix": 1.2,
+   "lbsPerGal": 8.361,
+   "solidLbsPerGal": 0.1003,
+   "kgPerGal": 3.793,
+   "solidLbsPerMetricTon": 26.4,
+   "totalGallonspermetricTon": 263.7,
+   "gravity": 1.00464
+ },
+ {
+   "brix": 1.3,
+   "lbsPerGal": 8.364,
+   "solidLbsPerGal": 0.1087,
+   "kgPerGal": 3.794,
+   "solidLbsPerMetricTon": 28.7,
+   "totalGallonspermetricTon": 263.6,
+   "gravity": 1.00503
+ },
+ {
+   "brix": 1.4,
+   "lbsPerGal": 8.367,
+   "solidLbsPerGal": 0.1171,
+   "kgPerGal": 3.795,
+   "solidLbsPerMetricTon": 30.9,
+   "totalGallonspermetricTon": 263.5,
+   "gravity": 1.00542
+ },
+ {
+   "brix": 1.5,
+   "lbsPerGal": 8.371,
+   "solidLbsPerGal": 0.1256,
+   "kgPerGal": 3.797,
+   "solidLbsPerMetricTon": 33.1,
+   "totalGallonspermetricTon": 263.4,
+   "gravity": 1.00581
+ },
+ {
+   "brix": 1.6,
+   "lbsPerGal": 8.374,
+   "solidLbsPerGal": 0.134,
+   "kgPerGal": 3.798,
+   "solidLbsPerMetricTon": 35.3,
+   "totalGallonspermetricTon": 263.3,
+   "gravity": 1.0062
+ },
+ {
+   "brix": 1.7,
+   "lbsPerGal": 8.377,
+   "solidLbsPerGal": 0.1424,
+   "kgPerGal": 3.8,
+   "solidLbsPerMetricTon": 37.5,
+   "totalGallonspermetricTon": 263.2,
+   "gravity": 1.00659
+ },
+ {
+   "brix": 1.8,
+   "lbsPerGal": 8.38,
+   "solidLbsPerGal": 0.1508,
+   "kgPerGal": 3.801,
+   "solidLbsPerMetricTon": 39.7,
+   "totalGallonspermetricTon": 263.1,
+   "gravity": 1.00698
+ },
+ {
+   "brix": 1.9,
+   "lbsPerGal": 8.384,
+   "solidLbsPerGal": 0.1593,
+   "kgPerGal": 3.803,
+   "solidLbsPerMetricTon": 41.9,
+   "totalGallonspermetricTon": 263,
+   "gravity": 1.00737
+ },
+ {
+   "brix": 2,
+   "lbsPerGal": 8.387,
+   "solidLbsPerGal": 0.1677,
+   "kgPerGal": 3.804,
+   "solidLbsPerMetricTon": 44.1,
+   "totalGallonspermetricTon": 262.9,
+   "gravity": 1.00776
+ },
+ {
+   "brix": 2.1,
+   "lbsPerGal": 8.39,
+   "solidLbsPerGal": 0.1762,
+   "kgPerGal": 3.806,
+   "solidLbsPerMetricTon": 46.3,
+   "totalGallonspermetricTon": 262.8,
+   "gravity": 1.00815
+ },
+ {
+   "brix": 2.2,
+   "lbsPerGal": 8.393,
+   "solidLbsPerGal": 0.1846,
+   "kgPerGal": 3.807,
+   "solidLbsPerMetricTon": 48.5,
+   "totalGallonspermetricTon": 262.7,
+   "gravity": 1.00854
+ },
+ {
+   "brix": 2.3,
+   "lbsPerGal": 8.397,
+   "solidLbsPerGal": 0.1931,
+   "kgPerGal": 3.809,
+   "solidLbsPerMetricTon": 50.7,
+   "totalGallonspermetricTon": 262.5,
+   "gravity": 1.00893
+ },
+ {
+   "brix": 2.4,
+   "lbsPerGal": 8.4,
+   "solidLbsPerGal": 0.2016,
+   "kgPerGal": 3.81,
+   "solidLbsPerMetricTon": 52.9,
+   "totalGallonspermetricTon": 262.5,
+   "gravity": 1.00933
+ },
+ {
+   "brix": 2.5,
+   "lbsPerGal": 8.403,
+   "solidLbsPerGal": 0.2101,
+   "kgPerGal": 3.812,
+   "solidLbsPerMetricTon": 55.1,
+   "totalGallonspermetricTon": 262.4,
+   "gravity": 1.00972
+ },
+ {
+   "brix": 2.6,
+   "lbsPerGal": 8.406,
+   "solidLbsPerGal": 0.2186,
+   "kgPerGal": 3.813,
+   "solidLbsPerMetricTon": 57.3,
+   "totalGallonspermetricTon": 262.3,
+   "gravity": 1.01011
+ },
+ {
+   "brix": 2.7,
+   "lbsPerGal": 8.409,
+   "solidLbsPerGal": 0.2271,
+   "kgPerGal": 3.814,
+   "solidLbsPerMetricTon": 59.5,
+   "totalGallonspermetricTon": 262.2,
+   "gravity": 1.01051
+ },
+ {
+   "brix": 2.8,
+   "lbsPerGal": 8.413,
+   "solidLbsPerGal": 0.2356,
+   "kgPerGal": 3.816,
+   "solidLbsPerMetricTon": 61.7,
+   "totalGallonspermetricTon": 262,
+   "gravity": 1.0109
+ },
+ {
+   "brix": 2.9,
+   "lbsPerGal": 8.416,
+   "solidLbsPerGal": 0.2441,
+   "kgPerGal": 3.817,
+   "solidLbsPerMetricTon": 63.9,
+   "totalGallonspermetricTon": 262,
+   "gravity": 1.01129
+ },
+ {
+   "brix": 3,
+   "lbsPerGal": 8.419,
+   "solidLbsPerGal": 0.2526,
+   "kgPerGal": 3.819,
+   "solidLbsPerMetricTon": 66.1,
+   "totalGallonspermetricTon": 261.9,
+   "gravity": 1.01169
+ },
+ {
+   "brix": 3.1,
+   "lbsPerGal": 8.422,
+   "solidLbsPerGal": 0.2611,
+   "kgPerGal": 3.82,
+   "solidLbsPerMetricTon": 68.3,
+   "totalGallonspermetricTon": 261.8,
+   "gravity": 1.01208
+ },
+ {
+   "brix": 3.2,
+   "lbsPerGal": 8.426,
+   "solidLbsPerGal": 0.2696,
+   "kgPerGal": 3.822,
+   "solidLbsPerMetricTon": 70.5,
+   "totalGallonspermetricTon": 261.6,
+   "gravity": 1.01248
+ },
+ {
+   "brix": 3.3,
+   "lbsPerGal": 8.429,
+   "solidLbsPerGal": 0.2782,
+   "kgPerGal": 3.823,
+   "solidLbsPerMetricTon": 72.8,
+   "totalGallonspermetricTon": 261.5,
+   "gravity": 1.01287
+ },
+ {
+   "brix": 3.4,
+   "lbsPerGal": 8.432,
+   "solidLbsPerGal": 0.2867,
+   "kgPerGal": 3.825,
+   "solidLbsPerMetricTon": 75,
+   "totalGallonspermetricTon": 261.5,
+   "gravity": 1.01327
+ },
+ {
+   "brix": 3.5,
+   "lbsPerGal": 8.435,
+   "solidLbsPerGal": 0.2952,
+   "kgPerGal": 3.826,
+   "solidLbsPerMetricTon": 77.2,
+   "totalGallonspermetricTon": 261.4,
+   "gravity": 1.01366
+ },
+ {
+   "brix": 3.6,
+   "lbsPerGal": 8.439,
+   "solidLbsPerGal": 0.3038,
+   "kgPerGal": 3.828,
+   "solidLbsPerMetricTon": 79.4,
+   "totalGallonspermetricTon": 261.2,
+   "gravity": 1.01406
+ },
+ {
+   "brix": 3.7,
+   "lbsPerGal": 8.442,
+   "solidLbsPerGal": 0.3124,
+   "kgPerGal": 3.829,
+   "solidLbsPerMetricTon": 81.6,
+   "totalGallonspermetricTon": 261.1,
+   "gravity": 1.01445
+ },
+ {
+   "brix": 3.8,
+   "lbsPerGal": 8.445,
+   "solidLbsPerGal": 0.3209,
+   "kgPerGal": 3.831,
+   "solidLbsPerMetricTon": 83.8,
+   "totalGallonspermetricTon": 261.1,
+   "gravity": 1.01485
+ },
+ {
+   "brix": 3.9,
+   "lbsPerGal": 8.449,
+   "solidLbsPerGal": 0.3295,
+   "kgPerGal": 3.832,
+   "solidLbsPerMetricTon": 86,
+   "totalGallonspermetricTon": 260.9,
+   "gravity": 1.01524
+ },
+ {
+   "brix": 4,
+   "lbsPerGal": 8.452,
+   "solidLbsPerGal": 0.3381,
+   "kgPerGal": 3.834,
+   "solidLbsPerMetricTon": 88.2,
+   "totalGallonspermetricTon": 260.8,
+   "gravity": 1.01564
+ },
+ {
+   "brix": 4.1,
+   "lbsPerGal": 8.455,
+   "solidLbsPerGal": 0.3467,
+   "kgPerGal": 3.835,
+   "solidLbsPerMetricTon": 90.4,
+   "totalGallonspermetricTon": 260.7,
+   "gravity": 1.01603
+ },
+ {
+   "brix": 4.2,
+   "lbsPerGal": 8.459,
+   "solidLbsPerGal": 0.3553,
+   "kgPerGal": 3.837,
+   "solidLbsPerMetricTon": 92.6,
+   "totalGallonspermetricTon": 260.6,
+   "gravity": 1.01643
+ },
+ {
+   "brix": 4.3,
+   "lbsPerGal": 8.462,
+   "solidLbsPerGal": 0.3639,
+   "kgPerGal": 3.838,
+   "solidLbsPerMetricTon": 94.8,
+   "totalGallonspermetricTon": 260.5,
+   "gravity": 1.01683
+ },
+ {
+   "brix": 4.4,
+   "lbsPerGal": 8.465,
+   "solidLbsPerGal": 0.3725,
+   "kgPerGal": 3.84,
+   "solidLbsPerMetricTon": 97,
+   "totalGallonspermetricTon": 260.4,
+   "gravity": 1.01723
+ },
+ {
+   "brix": 4.5,
+   "lbsPerGal": 8.469,
+   "solidLbsPerGal": 0.381,
+   "kgPerGal": 3.842,
+   "solidLbsPerMetricTon": 99.2,
+   "totalGallonspermetricTon": 260.3,
+   "gravity": 1.01763
+ },
+ {
+   "brix": 4.6,
+   "lbsPerGal": 8.472,
+   "solidLbsPerGal": 0.39,
+   "kgPerGal": 3.843,
+   "solidLbsPerMetricTon": 101.5,
+   "totalGallonspermetricTon": 260.2,
+   "gravity": 1.01802
+ },
+ {
+   "brix": 4.7,
+   "lbsPerGal": 8.475,
+   "solidLbsPerGal": 0.398,
+   "kgPerGal": 3.844,
+   "solidLbsPerMetricTon": 103.5,
+   "totalGallonspermetricTon": 260.1,
+   "gravity": 1.01842
+ },
+ {
+   "brix": 4.8,
+   "lbsPerGal": 8.478,
+   "solidLbsPerGal": 0.407,
+   "kgPerGal": 3.846,
+   "solidLbsPerMetricTon": 105.8,
+   "totalGallonspermetricTon": 260,
+   "gravity": 1.01882
+ },
+ {
+   "brix": 4.9,
+   "lbsPerGal": 8.482,
+   "solidLbsPerGal": 0.415,
+   "kgPerGal": 3.847,
+   "solidLbsPerMetricTon": 107.9,
+   "totalGallonspermetricTon": 259.9,
+   "gravity": 1.01922
+ },
+ {
+   "brix": 5,
+   "lbsPerGal": 8.485,
+   "solidLbsPerGal": 0.424,
+   "kgPerGal": 3.849,
+   "solidLbsPerMetricTon": 110.2,
+   "totalGallonspermetricTon": 259.8,
+   "gravity": 1.01962
+ },
+ {
+   "brix": 5.1,
+   "lbsPerGal": 8.488,
+   "solidLbsPerGal": 0.433,
+   "kgPerGal": 3.85,
+   "solidLbsPerMetricTon": 112.5,
+   "totalGallonspermetricTon": 259.7,
+   "gravity": 1.02002
+ },
+ {
+   "brix": 5.2,
+   "lbsPerGal": 8.492,
+   "solidLbsPerGal": 0.441,
+   "kgPerGal": 3.852,
+   "solidLbsPerMetricTon": 114.5,
+   "totalGallonspermetricTon": 259.6,
+   "gravity": 1.02042
+ },
+ {
+   "brix": 5.3,
+   "lbsPerGal": 8.495,
+   "solidLbsPerGal": 0.45,
+   "kgPerGal": 3.853,
+   "solidLbsPerMetricTon": 116.8,
+   "totalGallonspermetricTon": 259.5,
+   "gravity": 1.02082
+ },
+ {
+   "brix": 5.4,
+   "lbsPerGal": 8.499,
+   "solidLbsPerGal": 0.459,
+   "kgPerGal": 3.855,
+   "solidLbsPerMetricTon": 119.1,
+   "totalGallonspermetricTon": 259.4,
+   "gravity": 1.02122
+ },
+ {
+   "brix": 5.5,
+   "lbsPerGal": 8.502,
+   "solidLbsPerGal": 0.468,
+   "kgPerGal": 3.856,
+   "solidLbsPerMetricTon": 121.4,
+   "totalGallonspermetricTon": 259.3,
+   "gravity": 1.02163
+ },
+ {
+   "brix": 5.6,
+   "lbsPerGal": 8.505,
+   "solidLbsPerGal": 0.476,
+   "kgPerGal": 3.858,
+   "solidLbsPerMetricTon": 123.4,
+   "totalGallonspermetricTon": 259.2,
+   "gravity": 1.02203
+ },
+ {
+   "brix": 5.7,
+   "lbsPerGal": 8.509,
+   "solidLbsPerGal": 0.485,
+   "kgPerGal": 3.86,
+   "solidLbsPerMetricTon": 125.7,
+   "totalGallonspermetricTon": 259.1,
+   "gravity": 1.02243
+ },
+ {
+   "brix": 5.8,
+   "lbsPerGal": 8.512,
+   "solidLbsPerGal": 0.494,
+   "kgPerGal": 3.861,
+   "solidLbsPerMetricTon": 127.9,
+   "totalGallonspermetricTon": 259,
+   "gravity": 1.02283
+ },
+ {
+   "brix": 5.9,
+   "lbsPerGal": 8.516,
+   "solidLbsPerGal": 0.502,
+   "kgPerGal": 3.863,
+   "solidLbsPerMetricTon": 130,
+   "totalGallonspermetricTon": 258.9,
+   "gravity": 1.02323
+ },
+ {
+   "brix": 6,
+   "lbsPerGal": 8.519,
+   "solidLbsPerGal": 0.511,
+   "kgPerGal": 3.864,
+   "solidLbsPerMetricTon": 132.2,
+   "totalGallonspermetricTon": 258.8,
+   "gravity": 1.02364
+ },
+ {
+   "brix": 6.1,
+   "lbsPerGal": 8.522,
+   "solidLbsPerGal": 0.5198,
+   "kgPerGal": 3.866,
+   "solidLbsPerMetricTon": 134.5,
+   "totalGallonspermetricTon": 258.7,
+   "gravity": 1.02404
+ },
+ {
+   "brix": 6.2,
+   "lbsPerGal": 8.526,
+   "solidLbsPerGal": 0.529,
+   "kgPerGal": 3.867,
+   "solidLbsPerMetricTon": 136.8,
+   "totalGallonspermetricTon": 258.6,
+   "gravity": 1.02444
+ },
+ {
+   "brix": 6.3,
+   "lbsPerGal": 8.529,
+   "solidLbsPerGal": 0.5373,
+   "kgPerGal": 3.869,
+   "solidLbsPerMetricTon": 138.9,
+   "totalGallonspermetricTon": 258.5,
+   "gravity": 1.02485
+ },
+ {
+   "brix": 6.4,
+   "lbsPerGal": 8.532,
+   "solidLbsPerGal": 0.546,
+   "kgPerGal": 3.87,
+   "solidLbsPerMetricTon": 141.1,
+   "totalGallonspermetricTon": 258.4,
+   "gravity": 1.02525
+ },
+ {
+   "brix": 6.5,
+   "lbsPerGal": 8.536,
+   "solidLbsPerGal": 0.5548,
+   "kgPerGal": 3.872,
+   "solidLbsPerMetricTon": 143.3,
+   "totalGallonspermetricTon": 258.3,
+   "gravity": 1.02566
+ },
+ {
+   "brix": 6.6,
+   "lbsPerGal": 8.539,
+   "solidLbsPerGal": 0.564,
+   "kgPerGal": 3.873,
+   "solidLbsPerMetricTon": 145.6,
+   "totalGallonspermetricTon": 258.2,
+   "gravity": 1.02606
+ },
+ {
+   "brix": 6.7,
+   "lbsPerGal": 8.542,
+   "solidLbsPerGal": 0.5723,
+   "kgPerGal": 3.875,
+   "solidLbsPerMetricTon": 147.7,
+   "totalGallonspermetricTon": 258.1,
+   "gravity": 1.02646
+ },
+ {
+   "brix": 6.8,
+   "lbsPerGal": 8.545,
+   "solidLbsPerGal": 0.581,
+   "kgPerGal": 3.876,
+   "solidLbsPerMetricTon": 149.9,
+   "totalGallonspermetricTon": 258,
+   "gravity": 1.02687
+ },
+ {
+   "brix": 6.9,
+   "lbsPerGal": 8.549,
+   "solidLbsPerGal": 0.5899,
+   "kgPerGal": 3.878,
+   "solidLbsPerMetricTon": 152.1,
+   "totalGallonspermetricTon": 257.9,
+   "gravity": 1.02727
+ },
+ {
+   "brix": 7,
+   "lbsPerGal": 8.552,
+   "solidLbsPerGal": 0.599,
+   "kgPerGal": 3.879,
+   "solidLbsPerMetricTon": 154.4,
+   "totalGallonspermetricTon": 257.8,
+   "gravity": 1.02768
+ },
+ {
+   "brix": 7.1,
+   "lbsPerGal": 8.555,
+   "solidLbsPerGal": 0.5986,
+   "kgPerGal": 3.881,
+   "solidLbsPerMetricTon": 154.3,
+   "totalGallonspermetricTon": 257.7,
+   "gravity": 1.02808
+ },
+ {
+   "brix": 7.2,
+   "lbsPerGal": 8.559,
+   "solidLbsPerGal": 0.616,
+   "kgPerGal": 3.882,
+   "solidLbsPerMetricTon": 158.7,
+   "totalGallonspermetricTon": 257.6,
+   "gravity": 1.02849
+ },
+ {
+   "brix": 7.3,
+   "lbsPerGal": 8.562,
+   "solidLbsPerGal": 0.625,
+   "kgPerGal": 3.884,
+   "solidLbsPerMetricTon": 160.9,
+   "totalGallonspermetricTon": 257.5,
+   "gravity": 1.0289
+ },
+ {
+   "brix": 7.4,
+   "lbsPerGal": 8.566,
+   "solidLbsPerGal": 0.634,
+   "kgPerGal": 3.886,
+   "solidLbsPerMetricTon": 163.2,
+   "totalGallonspermetricTon": 257.4,
+   "gravity": 1.02931
+ },
+ {
+   "brix": 7.5,
+   "lbsPerGal": 8.569,
+   "solidLbsPerGal": 0.6427,
+   "kgPerGal": 3.887,
+   "solidLbsPerMetricTon": 165.4,
+   "totalGallonspermetricTon": 257.3,
+   "gravity": 1.02972
+ },
+ {
+   "brix": 7.6,
+   "lbsPerGal": 8.573,
+   "solidLbsPerGal": 0.651,
+   "kgPerGal": 3.889,
+   "solidLbsPerMetricTon": 167.4,
+   "totalGallonspermetricTon": 257.2,
+   "gravity": 1.03012
+ },
+ {
+   "brix": 7.7,
+   "lbsPerGal": 8.575,
+   "solidLbsPerGal": 0.6603,
+   "kgPerGal": 3.89,
+   "solidLbsPerMetricTon": 169.8,
+   "totalGallonspermetricTon": 257.1,
+   "gravity": 1.03053
+ },
+ {
+   "brix": 7.8,
+   "lbsPerGal": 8.579,
+   "solidLbsPerGal": 0.669,
+   "kgPerGal": 3.891,
+   "solidLbsPerMetricTon": 171.9,
+   "totalGallonspermetricTon": 257,
+   "gravity": 1.03094
+ },
+ {
+   "brix": 7.9,
+   "lbsPerGal": 8.583,
+   "solidLbsPerGal": 0.6781,
+   "kgPerGal": 3.893,
+   "solidLbsPerMetricTon": 174.2,
+   "totalGallonspermetricTon": 256.9,
+   "gravity": 1.03135
+ },
+ {
+   "brix": 8,
+   "lbsPerGal": 8.586,
+   "solidLbsPerGal": 0.687,
+   "kgPerGal": 3.895,
+   "solidLbsPerMetricTon": 176.4,
+   "totalGallonspermetricTon": 256.8,
+   "gravity": 1.03176
+ },
+ {
+   "brix": 8.1,
+   "lbsPerGal": 8.589,
+   "solidLbsPerGal": 0.6957,
+   "kgPerGal": 3.896,
+   "solidLbsPerMetricTon": 178.6,
+   "totalGallonspermetricTon": 256.7,
+   "gravity": 1.03216
+ },
+ {
+   "brix": 8.2,
+   "lbsPerGal": 8.593,
+   "solidLbsPerGal": 0.705,
+   "kgPerGal": 3.898,
+   "solidLbsPerMetricTon": 180.9,
+   "totalGallonspermetricTon": 256.6,
+   "gravity": 1.03257
+ },
+ {
+   "brix": 8.3,
+   "lbsPerGal": 8.596,
+   "solidLbsPerGal": 0.7135,
+   "kgPerGal": 3.899,
+   "solidLbsPerMetricTon": 183,
+   "totalGallonspermetricTon": 256.5,
+   "gravity": 1.03298
+ },
+ {
+   "brix": 8.4,
+   "lbsPerGal": 8.6,
+   "solidLbsPerGal": 0.722,
+   "kgPerGal": 3.901,
+   "solidLbsPerMetricTon": 185.1,
+   "totalGallonspermetricTon": 256.3,
+   "gravity": 1.03339
+ },
+ {
+   "brix": 8.5,
+   "lbsPerGal": 8.603,
+   "solidLbsPerGal": 0.7313,
+   "kgPerGal": 3.902,
+   "solidLbsPerMetricTon": 187.4,
+   "totalGallonspermetricTon": 256.3,
+   "gravity": 1.0338
+ },
+ {
+   "brix": 8.6,
+   "lbsPerGal": 8.606,
+   "solidLbsPerGal": 0.74,
+   "kgPerGal": 3.904,
+   "solidLbsPerMetricTon": 189.6,
+   "totalGallonspermetricTon": 256.2,
+   "gravity": 1.03421
+ },
+ {
+   "brix": 8.7,
+   "lbsPerGal": 8.61,
+   "solidLbsPerGal": 0.7491,
+   "kgPerGal": 3.905,
+   "solidLbsPerMetricTon": 191.8,
+   "totalGallonspermetricTon": 256.1,
+   "gravity": 1.03462
+ },
+ {
+   "brix": 8.8,
+   "lbsPerGal": 8.613,
+   "solidLbsPerGal": 0.758,
+   "kgPerGal": 3.907,
+   "solidLbsPerMetricTon": 194,
+   "totalGallonspermetricTon": 256,
+   "gravity": 1.03503
+ },
+ {
+   "brix": 8.9,
+   "lbsPerGal": 8.617,
+   "solidLbsPerGal": 0.7669,
+   "kgPerGal": 3.909,
+   "solidLbsPerMetricTon": 196.2,
+   "totalGallonspermetricTon": 255.8,
+   "gravity": 1.03544
+ },
+ {
+   "brix": 9,
+   "lbsPerGal": 8.62,
+   "solidLbsPerGal": 0.7758,
+   "kgPerGal": 3.91,
+   "solidLbsPerMetricTon": 198.4,
+   "totalGallonspermetricTon": 255.8,
+   "gravity": 1.03585
+ },
+ {
+   "brix": 9.1,
+   "lbsPerGal": 8.623,
+   "solidLbsPerGal": 0.7847,
+   "kgPerGal": 3.911,
+   "solidLbsPerMetricTon": 200.6,
+   "totalGallonspermetricTon": 255.7,
+   "gravity": 1.03626
+ },
+ {
+   "brix": 9.2,
+   "lbsPerGal": 8.627,
+   "solidLbsPerGal": 0.7937,
+   "kgPerGal": 3.913,
+   "solidLbsPerMetricTon": 202.8,
+   "totalGallonspermetricTon": 255.5,
+   "gravity": 1.03667
+ },
+ {
+   "brix": 9.3,
+   "lbsPerGal": 8.63,
+   "solidLbsPerGal": 0.8026,
+   "kgPerGal": 3.915,
+   "solidLbsPerMetricTon": 205,
+   "totalGallonspermetricTon": 255.5,
+   "gravity": 1.03708
+ },
+ {
+   "brix": 9.4,
+   "lbsPerGal": 8.634,
+   "solidLbsPerGal": 0.8116,
+   "kgPerGal": 3.916,
+   "solidLbsPerMetricTon": 207.2,
+   "totalGallonspermetricTon": 255.3,
+   "gravity": 1.0375
+ },
+ {
+   "brix": 9.5,
+   "lbsPerGal": 8.637,
+   "solidLbsPerGal": 0.8205,
+   "kgPerGal": 3.918,
+   "solidLbsPerMetricTon": 209.4,
+   "totalGallonspermetricTon": 255.3,
+   "gravity": 1.03791
+ },
+ {
+   "brix": 9.6,
+   "lbsPerGal": 8.641,
+   "solidLbsPerGal": 0.8295,
+   "kgPerGal": 3.92,
+   "solidLbsPerMetricTon": 211.6,
+   "totalGallonspermetricTon": 255.1,
+   "gravity": 1.03832
+ },
+ {
+   "brix": 9.7,
+   "lbsPerGal": 8.645,
+   "solidLbsPerGal": 0.8386,
+   "kgPerGal": 3.921,
+   "solidLbsPerMetricTon": 213.9,
+   "totalGallonspermetricTon": 255,
+   "gravity": 1.03874
+ },
+ {
+   "brix": 9.8,
+   "lbsPerGal": 8.648,
+   "solidLbsPerGal": 0.8475,
+   "kgPerGal": 3.923,
+   "solidLbsPerMetricTon": 216,
+   "totalGallonspermetricTon": 254.9,
+   "gravity": 1.03915
+ },
+ {
+   "brix": 9.9,
+   "lbsPerGal": 8.652,
+   "solidLbsPerGal": 0.8565,
+   "kgPerGal": 3.925,
+   "solidLbsPerMetricTon": 218.2,
+   "totalGallonspermetricTon": 254.8,
+   "gravity": 1.03956
+ },
+ {
+   "brix": 10,
+   "lbsPerGal": 8.655,
+   "solidLbsPerGal": 0.8655,
+   "kgPerGal": 3.926,
+   "solidLbsPerMetricTon": 220.5,
+   "totalGallonspermetricTon": 254.7,
+   "gravity": 1.03998
+ },
+ {
+   "brix": 10.1,
+   "lbsPerGal": 8.658,
+   "solidLbsPerGal": 0.8745,
+   "kgPerGal": 3.927,
+   "solidLbsPerMetricTon": 222.7,
+   "totalGallonspermetricTon": 254.6,
+   "gravity": 1.04039
+ },
+ {
+   "brix": 10.2,
+   "lbsPerGal": 8.662,
+   "solidLbsPerGal": 0.8835,
+   "kgPerGal": 3.929,
+   "solidLbsPerMetricTon": 224.9,
+   "totalGallonspermetricTon": 254.5,
+   "gravity": 1.04081
+ },
+ {
+   "brix": 10.3,
+   "lbsPerGal": 8.665,
+   "solidLbsPerGal": 0.8925,
+   "kgPerGal": 3.93,
+   "solidLbsPerMetricTon": 227.1,
+   "totalGallonspermetricTon": 254.4,
+   "gravity": 1.04122
+ },
+ {
+   "brix": 10.4,
+   "lbsPerGal": 8.669,
+   "solidLbsPerGal": 0.9019,
+   "kgPerGal": 3.932,
+   "solidLbsPerMetricTon": 229.4,
+   "totalGallonspermetricTon": 254.3,
+   "gravity": 1.04164
+ },
+ {
+   "brix": 10.5,
+   "lbsPerGal": 8.672,
+   "solidLbsPerGal": 0.9106,
+   "kgPerGal": 3.934,
+   "solidLbsPerMetricTon": 231.5,
+   "totalGallonspermetricTon": 254.2,
+   "gravity": 1.04205
+ },
+ {
+   "brix": 10.6,
+   "lbsPerGal": 8.675,
+   "solidLbsPerGal": 0.9196,
+   "kgPerGal": 3.935,
+   "solidLbsPerMetricTon": 233.7,
+   "totalGallonspermetricTon": 254.1,
+   "gravity": 1.04247
+ },
+ {
+   "brix": 10.7,
+   "lbsPerGal": 8.679,
+   "solidLbsPerGal": 0.9287,
+   "kgPerGal": 3.937,
+   "solidLbsPerMetricTon": 235.9,
+   "totalGallonspermetricTon": 254,
+   "gravity": 1.04288
+ },
+ {
+   "brix": 10.8,
+   "lbsPerGal": 8.682,
+   "solidLbsPerGal": 0.938,
+   "kgPerGal": 3.938,
+   "solidLbsPerMetricTon": 238.2,
+   "totalGallonspermetricTon": 253.9,
+   "gravity": 1.0433
+ },
+ {
+   "brix": 10.9,
+   "lbsPerGal": 8.686,
+   "solidLbsPerGal": 0.9468,
+   "kgPerGal": 3.94,
+   "solidLbsPerMetricTon": 240.3,
+   "totalGallonspermetricTon": 253.8,
+   "gravity": 1.04371
+ },
+ {
+   "brix": 11,
+   "lbsPerGal": 8.689,
+   "solidLbsPerGal": 0.956,
+   "kgPerGal": 3.941,
+   "solidLbsPerMetricTon": 242.6,
+   "totalGallonspermetricTon": 253.7,
+   "gravity": 1.04413
+ },
+ {
+   "brix": 11.1,
+   "lbsPerGal": 8.692,
+   "solidLbsPerGal": 0.9648,
+   "kgPerGal": 3.943,
+   "solidLbsPerMetricTon": 244.7,
+   "totalGallonspermetricTon": 253.6,
+   "gravity": 1.04454
+ },
+ {
+   "brix": 11.2,
+   "lbsPerGal": 8.696,
+   "solidLbsPerGal": 0.974,
+   "kgPerGal": 3.944,
+   "solidLbsPerMetricTon": 246.9,
+   "totalGallonspermetricTon": 253.5,
+   "gravity": 1.04496
+ },
+ {
+   "brix": 11.3,
+   "lbsPerGal": 8.7,
+   "solidLbsPerGal": 0.9831,
+   "kgPerGal": 3.946,
+   "solidLbsPerMetricTon": 249.1,
+   "totalGallonspermetricTon": 253.4,
+   "gravity": 1.04538
+ },
+ {
+   "brix": 11.4,
+   "lbsPerGal": 8.703,
+   "solidLbsPerGal": 0.992,
+   "kgPerGal": 3.948,
+   "solidLbsPerMetricTon": 251.3,
+   "totalGallonspermetricTon": 253.3,
+   "gravity": 1.0458
+ },
+ {
+   "brix": 11.5,
+   "lbsPerGal": 8.707,
+   "solidLbsPerGal": 1.0013,
+   "kgPerGal": 3.949,
+   "solidLbsPerMetricTon": 253.5,
+   "totalGallonspermetricTon": 253.2,
+   "gravity": 1.04622
+ },
+ {
+   "brix": 11.6,
+   "lbsPerGal": 8.71,
+   "solidLbsPerGal": 1.01,
+   "kgPerGal": 3.951,
+   "solidLbsPerMetricTon": 255.6,
+   "totalGallonspermetricTon": 253.1,
+   "gravity": 1.04663
+ },
+ {
+   "brix": 11.7,
+   "lbsPerGal": 8.714,
+   "solidLbsPerGal": 1.0195,
+   "kgPerGal": 3.953,
+   "solidLbsPerMetricTon": 257.9,
+   "totalGallonspermetricTon": 253,
+   "gravity": 1.04705
+ },
+ {
+   "brix": 11.8,
+   "lbsPerGal": 8.717,
+   "solidLbsPerGal": 1.029,
+   "kgPerGal": 3.954,
+   "solidLbsPerMetricTon": 260.2,
+   "totalGallonspermetricTon": 252.9,
+   "gravity": 1.04747
+ },
+ {
+   "brix": 11.9,
+   "lbsPerGal": 8.721,
+   "solidLbsPerGal": 1.0378,
+   "kgPerGal": 3.956,
+   "solidLbsPerMetricTon": 262.3,
+   "totalGallonspermetricTon": 252.8,
+   "gravity": 1.04789
+ },
+ {
+   "brix": 12,
+   "lbsPerGal": 8.724,
+   "solidLbsPerGal": 1.047,
+   "kgPerGal": 3.957,
+   "solidLbsPerMetricTon": 264.6,
+   "totalGallonspermetricTon": 252.7,
+   "gravity": 1.04831
+ },
+ {
+   "brix": 12.1,
+   "lbsPerGal": 8.728,
+   "solidLbsPerGal": 1.0561,
+   "kgPerGal": 3.959,
+   "solidLbsPerMetricTon": 266.8,
+   "totalGallonspermetricTon": 252.6,
+   "gravity": 1.04873
+ },
+ {
+   "brix": 12.2,
+   "lbsPerGal": 8.731,
+   "solidLbsPerGal": 1.065,
+   "kgPerGal": 3.96,
+   "solidLbsPerMetricTon": 268.9,
+   "totalGallonspermetricTon": 252.5,
+   "gravity": 1.04915
+ },
+ {
+   "brix": 12.3,
+   "lbsPerGal": 8.735,
+   "solidLbsPerGal": 1.0744,
+   "kgPerGal": 3.962,
+   "solidLbsPerMetricTon": 271.2,
+   "totalGallonspermetricTon": 252.4,
+   "gravity": 1.04957
+ },
+ {
+   "brix": 12.4,
+   "lbsPerGal": 8.738,
+   "solidLbsPerGal": 1.084,
+   "kgPerGal": 3.964,
+   "solidLbsPerMetricTon": 273.5,
+   "totalGallonspermetricTon": 252.3,
+   "gravity": 1.04999
+ },
+ {
+   "brix": 12.5,
+   "lbsPerGal": 8.742,
+   "solidLbsPerGal": 1.0928,
+   "kgPerGal": 3.965,
+   "solidLbsPerMetricTon": 275.6,
+   "totalGallonspermetricTon": 252.2,
+   "gravity": 1.05041
+ },
+ {
+   "brix": 12.6,
+   "lbsPerGal": 8.745,
+   "solidLbsPerGal": 1.102,
+   "kgPerGal": 3.967,
+   "solidLbsPerMetricTon": 277.8,
+   "totalGallonspermetricTon": 252.1,
+   "gravity": 1.05083
+ },
+ {
+   "brix": 12.7,
+   "lbsPerGal": 8.749,
+   "solidLbsPerGal": 1.1111,
+   "kgPerGal": 3.969,
+   "solidLbsPerMetricTon": 280,
+   "totalGallonspermetricTon": 252,
+   "gravity": 1.05125
+ },
+ {
+   "brix": 12.8,
+   "lbsPerGal": 8.752,
+   "solidLbsPerGal": 1.12,
+   "kgPerGal": 3.97,
+   "solidLbsPerMetricTon": 282.1,
+   "totalGallonspermetricTon": 251.9,
+   "gravity": 1.05167
+ },
+ {
+   "brix": 12.9,
+   "lbsPerGal": 8.756,
+   "solidLbsPerGal": 1.1295,
+   "kgPerGal": 3.972,
+   "solidLbsPerMetricTon": 284.4,
+   "totalGallonspermetricTon": 251.8,
+   "gravity": 1.05209
+ },
+ {
+   "brix": 13,
+   "lbsPerGal": 8.759,
+   "solidLbsPerGal": 1.1387,
+   "kgPerGal": 3.973,
+   "solidLbsPerMetricTon": 286.6,
+   "totalGallonspermetricTon": 251.7,
+   "gravity": 1.05251
+ },
+ {
+   "brix": 13.1,
+   "lbsPerGal": 8.763,
+   "solidLbsPerGal": 1.148,
+   "kgPerGal": 3.975,
+   "solidLbsPerMetricTon": 288.8,
+   "totalGallonspermetricTon": 251.6,
+   "gravity": 1.05293
+ },
+ {
+   "brix": 13.2,
+   "lbsPerGal": 8.766,
+   "solidLbsPerGal": 1.1571,
+   "kgPerGal": 3.976,
+   "solidLbsPerMetricTon": 291,
+   "totalGallonspermetricTon": 251.5,
+   "gravity": 1.05335
+ },
+ {
+   "brix": 13.3,
+   "lbsPerGal": 8.77,
+   "solidLbsPerGal": 1.1664,
+   "kgPerGal": 3.978,
+   "solidLbsPerMetricTon": 293.2,
+   "totalGallonspermetricTon": 251.4,
+   "gravity": 1.05378
+ },
+ {
+   "brix": 13.4,
+   "lbsPerGal": 8.773,
+   "solidLbsPerGal": 1.1756,
+   "kgPerGal": 3.979,
+   "solidLbsPerMetricTon": 295.4,
+   "totalGallonspermetricTon": 251.3,
+   "gravity": 1.0542
+ },
+ {
+   "brix": 13.5,
+   "lbsPerGal": 8.777,
+   "solidLbsPerGal": 1.185,
+   "kgPerGal": 3.981,
+   "solidLbsPerMetricTon": 297.6,
+   "totalGallonspermetricTon": 251.2,
+   "gravity": 1.05463
+ },
+ {
+   "brix": 13.6,
+   "lbsPerGal": 8.781,
+   "solidLbsPerGal": 1.1942,
+   "kgPerGal": 3.983,
+   "solidLbsPerMetricTon": 299.8,
+   "totalGallonspermetricTon": 251.1,
+   "gravity": 1.05505
+ },
+ {
+   "brix": 13.7,
+   "lbsPerGal": 8.785,
+   "solidLbsPerGal": 1.2035,
+   "kgPerGal": 3.985,
+   "solidLbsPerMetricTon": 302,
+   "totalGallonspermetricTon": 251,
+   "gravity": 1.05547
+ },
+ {
+   "brix": 13.8,
+   "lbsPerGal": 8.788,
+   "solidLbsPerGal": 1.2127,
+   "kgPerGal": 3.986,
+   "solidLbsPerMetricTon": 304.2,
+   "totalGallonspermetricTon": 250.9,
+   "gravity": 1.0559
+ },
+ {
+   "brix": 13.9,
+   "lbsPerGal": 8.792,
+   "solidLbsPerGal": 1.2221,
+   "kgPerGal": 3.988,
+   "solidLbsPerMetricTon": 306.4,
+   "totalGallonspermetricTon": 250.8,
+   "gravity": 1.05632
+ },
+ {
+   "brix": 14,
+   "lbsPerGal": 8.795,
+   "solidLbsPerGal": 1.231,
+   "kgPerGal": 3.989,
+   "solidLbsPerMetricTon": 308.6,
+   "totalGallonspermetricTon": 250.7,
+   "gravity": 1.05675
+ },
+ {
+   "brix": 14.1,
+   "lbsPerGal": 8.799,
+   "solidLbsPerGal": 1.2407,
+   "kgPerGal": 3.991,
+   "solidLbsPerMetricTon": 310.9,
+   "totalGallonspermetricTon": 250.6,
+   "gravity": 1.05717
+ },
+ {
+   "brix": 14.2,
+   "lbsPerGal": 8.802,
+   "solidLbsPerGal": 1.2499,
+   "kgPerGal": 3.993,
+   "solidLbsPerMetricTon": 313.1,
+   "totalGallonspermetricTon": 250.5,
+   "gravity": 1.0576
+ },
+ {
+   "brix": 14.3,
+   "lbsPerGal": 8.805,
+   "solidLbsPerGal": 1.2591,
+   "kgPerGal": 3.994,
+   "solidLbsPerMetricTon": 315.3,
+   "totalGallonspermetricTon": 250.4,
+   "gravity": 1.05803
+ },
+ {
+   "brix": 14.4,
+   "lbsPerGal": 8.809,
+   "solidLbsPerGal": 1.2685,
+   "kgPerGal": 3.996,
+   "solidLbsPerMetricTon": 317.5,
+   "totalGallonspermetricTon": 250.3,
+   "gravity": 1.05846
+ },
+ {
+   "brix": 14.5,
+   "lbsPerGal": 8.813,
+   "solidLbsPerGal": 1.278,
+   "kgPerGal": 3.998,
+   "solidLbsPerMetricTon": 319.7,
+   "totalGallonspermetricTon": 250.2,
+   "gravity": 1.05889
+ },
+ {
+   "brix": 14.6,
+   "lbsPerGal": 8.816,
+   "solidLbsPerGal": 1.2871,
+   "kgPerGal": 3.999,
+   "solidLbsPerMetricTon": 321.9,
+   "totalGallonspermetricTon": 250.1,
+   "gravity": 1.05931
+ },
+ {
+   "brix": 14.7,
+   "lbsPerGal": 8.82,
+   "solidLbsPerGal": 1.2965,
+   "kgPerGal": 4.001,
+   "solidLbsPerMetricTon": 324.1,
+   "totalGallonspermetricTon": 250,
+   "gravity": 1.05974
+ },
+ {
+   "brix": 14.8,
+   "lbsPerGal": 8.823,
+   "solidLbsPerGal": 1.3058,
+   "kgPerGal": 4.002,
+   "solidLbsPerMetricTon": 326.3,
+   "totalGallonspermetricTon": 249.9,
+   "gravity": 1.06017
+ },
+ {
+   "brix": 14.9,
+   "lbsPerGal": 8.827,
+   "solidLbsPerGal": 1.3152,
+   "kgPerGal": 4.004,
+   "solidLbsPerMetricTon": 328.5,
+   "totalGallonspermetricTon": 249.8,
+   "gravity": 1.0606
+ },
+ {
+   "brix": 15,
+   "lbsPerGal": 8.83,
+   "solidLbsPerGal": 1.325,
+   "kgPerGal": 4.005,
+   "solidLbsPerMetricTon": 330.8,
+   "totalGallonspermetricTon": 249.7,
+   "gravity": 1.06103
+ },
+ {
+   "brix": 15.1,
+   "lbsPerGal": 8.833,
+   "solidLbsPerGal": 1.3338,
+   "kgPerGal": 4.007,
+   "solidLbsPerMetricTon": 332.9,
+   "totalGallonspermetricTon": 249.6,
+   "gravity": 1.06146
+ },
+ {
+   "brix": 15.2,
+   "lbsPerGal": 8.837,
+   "solidLbsPerGal": 1.3432,
+   "kgPerGal": 4.008,
+   "solidLbsPerMetricTon": 335.1,
+   "totalGallonspermetricTon": 249.5,
+   "gravity": 1.06189
+ },
+ {
+   "brix": 15.3,
+   "lbsPerGal": 8.841,
+   "solidLbsPerGal": 1.3527,
+   "kgPerGal": 4.01,
+   "solidLbsPerMetricTon": 337.3,
+   "totalGallonspermetricTon": 249.4,
+   "gravity": 1.06232
+ },
+ {
+   "brix": 15.4,
+   "lbsPerGal": 8.844,
+   "solidLbsPerGal": 1.362,
+   "kgPerGal": 4.012,
+   "solidLbsPerMetricTon": 339.5,
+   "totalGallonspermetricTon": 249.3,
+   "gravity": 1.06275
+ },
+ {
+   "brix": 15.5,
+   "lbsPerGal": 8.848,
+   "solidLbsPerGal": 1.371,
+   "kgPerGal": 4.013,
+   "solidLbsPerMetricTon": 341.6,
+   "totalGallonspermetricTon": 249.2,
+   "gravity": 1.06318
+ },
+ {
+   "brix": 15.6,
+   "lbsPerGal": 8.852,
+   "solidLbsPerGal": 1.3809,
+   "kgPerGal": 4.015,
+   "solidLbsPerMetricTon": 343.9,
+   "totalGallonspermetricTon": 249.1,
+   "gravity": 1.06361
+ },
+ {
+   "brix": 15.7,
+   "lbsPerGal": 8.856,
+   "solidLbsPerGal": 1.3904,
+   "kgPerGal": 4.017,
+   "solidLbsPerMetricTon": 346.1,
+   "totalGallonspermetricTon": 248.9,
+   "gravity": 1.06404
+ },
+ {
+   "brix": 15.8,
+   "lbsPerGal": 8.859,
+   "solidLbsPerGal": 1.3997,
+   "kgPerGal": 4.018,
+   "solidLbsPerMetricTon": 348.3,
+   "totalGallonspermetricTon": 248.9,
+   "gravity": 1.06447
+ },
+ {
+   "brix": 15.9,
+   "lbsPerGal": 8.863,
+   "solidLbsPerGal": 1.4092,
+   "kgPerGal": 4.02,
+   "solidLbsPerMetricTon": 350.5,
+   "totalGallonspermetricTon": 248.7,
+   "gravity": 1.0649
+ },
+ {
+   "brix": 16,
+   "lbsPerGal": 8.866,
+   "solidLbsPerGal": 1.419,
+   "kgPerGal": 4.022,
+   "solidLbsPerMetricTon": 352.8,
+   "totalGallonspermetricTon": 248.7,
+   "gravity": 1.06534
+ },
+ {
+   "brix": 16.1,
+   "lbsPerGal": 8.87,
+   "solidLbsPerGal": 1.428,
+   "kgPerGal": 4.023,
+   "solidLbsPerMetricTon": 354.9,
+   "totalGallonspermetricTon": 248.5,
+   "gravity": 1.06577
+ },
+ {
+   "brix": 16.2,
+   "lbsPerGal": 8.873,
+   "solidLbsPerGal": 1.4374,
+   "kgPerGal": 4.025,
+   "solidLbsPerMetricTon": 357.1,
+   "totalGallonspermetricTon": 248.5,
+   "gravity": 1.0662
+ },
+ {
+   "brix": 16.3,
+   "lbsPerGal": 8.876,
+   "solidLbsPerGal": 1.4468,
+   "kgPerGal": 4.026,
+   "solidLbsPerMetricTon": 359.4,
+   "totalGallonspermetricTon": 248.4,
+   "gravity": 1.06663
+ },
+ {
+   "brix": 16.4,
+   "lbsPerGal": 8.88,
+   "solidLbsPerGal": 1.4563,
+   "kgPerGal": 4.028,
+   "solidLbsPerMetricTon": 361.5,
+   "totalGallonspermetricTon": 248.3,
+   "gravity": 1.06707
+ },
+ {
+   "brix": 16.5,
+   "lbsPerGal": 8.884,
+   "solidLbsPerGal": 1.466,
+   "kgPerGal": 4.03,
+   "solidLbsPerMetricTon": 363.8,
+   "totalGallonspermetricTon": 248.2,
+   "gravity": 1.0675
+ },
+ {
+   "brix": 16.6,
+   "lbsPerGal": 8.888,
+   "solidLbsPerGal": 1.4754,
+   "kgPerGal": 4.032,
+   "solidLbsPerMetricTon": 366,
+   "totalGallonspermetricTon": 248,
+   "gravity": 1.06793
+ },
+ {
+   "brix": 16.7,
+   "lbsPerGal": 8.892,
+   "solidLbsPerGal": 1.485,
+   "kgPerGal": 4.033,
+   "solidLbsPerMetricTon": 368.2,
+   "totalGallonspermetricTon": 247.9,
+   "gravity": 1.06837
+ },
+ {
+   "brix": 16.8,
+   "lbsPerGal": 8.895,
+   "solidLbsPerGal": 1.4944,
+   "kgPerGal": 4.035,
+   "solidLbsPerMetricTon": 370.4,
+   "totalGallonspermetricTon": 247.8,
+   "gravity": 1.0688
+ },
+ {
+   "brix": 16.9,
+   "lbsPerGal": 8.899,
+   "solidLbsPerGal": 1.5039,
+   "kgPerGal": 4.037,
+   "solidLbsPerMetricTon": 372.6,
+   "totalGallonspermetricTon": 247.7,
+   "gravity": 1.06923
+ },
+ {
+   "brix": 17,
+   "lbsPerGal": 8.902,
+   "solidLbsPerGal": 1.513,
+   "kgPerGal": 4.038,
+   "solidLbsPerMetricTon": 374.7,
+   "totalGallonspermetricTon": 247.7,
+   "gravity": 1.06967
+ },
+ {
+   "brix": 17.1,
+   "lbsPerGal": 8.905,
+   "solidLbsPerGal": 1.5228,
+   "kgPerGal": 4.039,
+   "solidLbsPerMetricTon": 377,
+   "totalGallonspermetricTon": 247.6,
+   "gravity": 1.0701
+ },
+ {
+   "brix": 17.2,
+   "lbsPerGal": 8.909,
+   "solidLbsPerGal": 1.5323,
+   "kgPerGal": 4.041,
+   "solidLbsPerMetricTon": 379.2,
+   "totalGallonspermetricTon": 247.5,
+   "gravity": 1.07054
+ },
+ {
+   "brix": 17.3,
+   "lbsPerGal": 8.913,
+   "solidLbsPerGal": 1.5419,
+   "kgPerGal": 4.043,
+   "solidLbsPerMetricTon": 381.4,
+   "totalGallonspermetricTon": 247.3,
+   "gravity": 1.07098
+ },
+ {
+   "brix": 17.4,
+   "lbsPerGal": 8.917,
+   "solidLbsPerGal": 1.5516,
+   "kgPerGal": 4.045,
+   "solidLbsPerMetricTon": 383.6,
+   "totalGallonspermetricTon": 247.2,
+   "gravity": 1.07141
+ },
+ {
+   "brix": 17.5,
+   "lbsPerGal": 8.921,
+   "solidLbsPerGal": 1.561,
+   "kgPerGal": 4.047,
+   "solidLbsPerMetricTon": 385.8,
+   "totalGallonspermetricTon": 247.1,
+   "gravity": 1.07185
+ },
+ {
+   "brix": 17.6,
+   "lbsPerGal": 8.924,
+   "solidLbsPerGal": 1.5706,
+   "kgPerGal": 4.048,
+   "solidLbsPerMetricTon": 388,
+   "totalGallonspermetricTon": 247,
+   "gravity": 1.07229
+ },
+ {
+   "brix": 17.7,
+   "lbsPerGal": 8.928,
+   "solidLbsPerGal": 1.5803,
+   "kgPerGal": 4.05,
+   "solidLbsPerMetricTon": 390.2,
+   "totalGallonspermetricTon": 246.9,
+   "gravity": 1.07272
+ },
+ {
+   "brix": 17.8,
+   "lbsPerGal": 8.932,
+   "solidLbsPerGal": 1.5899,
+   "kgPerGal": 4.052,
+   "solidLbsPerMetricTon": 392.4,
+   "totalGallonspermetricTon": 246.8,
+   "gravity": 1.07316
+ },
+ {
+   "brix": 17.9,
+   "lbsPerGal": 8.936,
+   "solidLbsPerGal": 1.5995,
+   "kgPerGal": 4.053,
+   "solidLbsPerMetricTon": 394.6,
+   "totalGallonspermetricTon": 246.7,
+   "gravity": 1.0736
+ },
+ {
+   "brix": 18,
+   "lbsPerGal": 8.938,
+   "solidLbsPerGal": 1.609,
+   "kgPerGal": 4.054,
+   "solidLbsPerMetricTon": 396.9,
+   "totalGallonspermetricTon": 246.7,
+   "gravity": 1.07404
+ },
+ {
+   "brix": 18.1,
+   "lbsPerGal": 8.942,
+   "solidLbsPerGal": 1.6185,
+   "kgPerGal": 4.056,
+   "solidLbsPerMetricTon": 399,
+   "totalGallonspermetricTon": 246.5,
+   "gravity": 1.07448
+ },
+ {
+   "brix": 18.2,
+   "lbsPerGal": 8.946,
+   "solidLbsPerGal": 1.6282,
+   "kgPerGal": 4.058,
+   "solidLbsPerMetricTon": 401.2,
+   "totalGallonspermetricTon": 246.4,
+   "gravity": 1.07492
+ },
+ {
+   "brix": 18.3,
+   "lbsPerGal": 8.95,
+   "solidLbsPerGal": 1.6379,
+   "kgPerGal": 4.06,
+   "solidLbsPerMetricTon": 403.5,
+   "totalGallonspermetricTon": 246.3,
+   "gravity": 1.07536
+ },
+ {
+   "brix": 18.4,
+   "lbsPerGal": 8.953,
+   "solidLbsPerGal": 1.6474,
+   "kgPerGal": 4.061,
+   "solidLbsPerMetricTon": 405.7,
+   "totalGallonspermetricTon": 246.2,
+   "gravity": 1.0758
+ },
+ {
+   "brix": 18.5,
+   "lbsPerGal": 8.957,
+   "solidLbsPerGal": 1.657,
+   "kgPerGal": 4.063,
+   "solidLbsPerMetricTon": 407.8,
+   "totalGallonspermetricTon": 246.1,
+   "gravity": 1.07624
+ },
+ {
+   "brix": 18.6,
+   "lbsPerGal": 8.961,
+   "solidLbsPerGal": 1.6667,
+   "kgPerGal": 4.065,
+   "solidLbsPerMetricTon": 410,
+   "totalGallonspermetricTon": 246,
+   "gravity": 1.07668
+ },
+ {
+   "brix": 18.7,
+   "lbsPerGal": 8.965,
+   "solidLbsPerGal": 1.6765,
+   "kgPerGal": 4.066,
+   "solidLbsPerMetricTon": 412.3,
+   "totalGallonspermetricTon": 245.9,
+   "gravity": 1.07712
+ },
+ {
+   "brix": 18.8,
+   "lbsPerGal": 8.968,
+   "solidLbsPerGal": 1.686,
+   "kgPerGal": 4.068,
+   "solidLbsPerMetricTon": 414.5,
+   "totalGallonspermetricTon": 245.8,
+   "gravity": 1.07756
+ },
+ {
+   "brix": 18.9,
+   "lbsPerGal": 8.972,
+   "solidLbsPerGal": 1.6957,
+   "kgPerGal": 4.07,
+   "solidLbsPerMetricTon": 416.7,
+   "totalGallonspermetricTon": 245.7,
+   "gravity": 1.078
+ },
+ {
+   "brix": 19,
+   "lbsPerGal": 8.975,
+   "solidLbsPerGal": 1.705,
+   "kgPerGal": 4.071,
+   "solidLbsPerMetricTon": 418.8,
+   "totalGallonspermetricTon": 245.6,
+   "gravity": 1.07844
+ },
+ {
+   "brix": 19.1,
+   "lbsPerGal": 8.979,
+   "solidLbsPerGal": 1.7053,
+   "kgPerGal": 4.073,
+   "solidLbsPerMetricTon": 418.7,
+   "totalGallonspermetricTon": 245.5,
+   "gravity": 1.07888
+ },
+ {
+   "brix": 19.2,
+   "lbsPerGal": 8.982,
+   "solidLbsPerGal": 1.7245,
+   "kgPerGal": 4.074,
+   "solidLbsPerMetricTon": 423.3,
+   "totalGallonspermetricTon": 245.4,
+   "gravity": 1.07932
+ },
+ {
+   "brix": 19.3,
+   "lbsPerGal": 8.986,
+   "solidLbsPerGal": 1.7343,
+   "kgPerGal": 4.076,
+   "solidLbsPerMetricTon": 425.5,
+   "totalGallonspermetricTon": 245.3,
+   "gravity": 1.07977
+ },
+ {
+   "brix": 19.4,
+   "lbsPerGal": 8.99,
+   "solidLbsPerGal": 1.7441,
+   "kgPerGal": 4.078,
+   "solidLbsPerMetricTon": 427.7,
+   "totalGallonspermetricTon": 245.2,
+   "gravity": 1.08021
+ },
+ {
+   "brix": 19.5,
+   "lbsPerGal": 8.994,
+   "solidLbsPerGal": 1.754,
+   "kgPerGal": 4.08,
+   "solidLbsPerMetricTon": 429.9,
+   "totalGallonspermetricTon": 245.1,
+   "gravity": 1.08066
+ },
+ {
+   "brix": 19.6,
+   "lbsPerGal": 8.997,
+   "solidLbsPerGal": 1.7634,
+   "kgPerGal": 4.081,
+   "solidLbsPerMetricTon": 432.1,
+   "totalGallonspermetricTon": 245,
+   "gravity": 1.0811
+ },
+ {
+   "brix": 19.7,
+   "lbsPerGal": 9.001,
+   "solidLbsPerGal": 1.7732,
+   "kgPerGal": 4.083,
+   "solidLbsPerMetricTon": 434.3,
+   "totalGallonspermetricTon": 244.9,
+   "gravity": 1.08154
+ },
+ {
+   "brix": 19.8,
+   "lbsPerGal": 9.005,
+   "solidLbsPerGal": 1.783,
+   "kgPerGal": 4.085,
+   "solidLbsPerMetricTon": 436.5,
+   "totalGallonspermetricTon": 244.8,
+   "gravity": 1.08199
+ },
+ {
+   "brix": 19.9,
+   "lbsPerGal": 9.009,
+   "solidLbsPerGal": 1.7928,
+   "kgPerGal": 4.086,
+   "solidLbsPerMetricTon": 438.7,
+   "totalGallonspermetricTon": 244.7,
+   "gravity": 1.08243
+ },
+ {
+   "brix": 20,
+   "lbsPerGal": 9.012,
+   "solidLbsPerGal": 1.802,
+   "kgPerGal": 4.088,
+   "solidLbsPerMetricTon": 440.8,
+   "totalGallonspermetricTon": 244.6,
+   "gravity": 1.08288
+ },
+ {
+   "brix": 20.1,
+   "lbsPerGal": 9.016,
+   "solidLbsPerGal": 1.8122,
+   "kgPerGal": 4.09,
+   "solidLbsPerMetricTon": 443.1,
+   "totalGallonspermetricTon": 244.5,
+   "gravity": 1.08332
+ },
+ {
+   "brix": 20.2,
+   "lbsPerGal": 9.019,
+   "solidLbsPerGal": 1.8218,
+   "kgPerGal": 4.091,
+   "solidLbsPerMetricTon": 445.3,
+   "totalGallonspermetricTon": 244.4,
+   "gravity": 1.08377
+ },
+ {
+   "brix": 20.3,
+   "lbsPerGal": 9.023,
+   "solidLbsPerGal": 1.8317,
+   "kgPerGal": 4.093,
+   "solidLbsPerMetricTon": 447.5,
+   "totalGallonspermetricTon": 244.3,
+   "gravity": 1.08421
+ },
+ {
+   "brix": 20.4,
+   "lbsPerGal": 9.027,
+   "solidLbsPerGal": 1.8415,
+   "kgPerGal": 4.095,
+   "solidLbsPerMetricTon": 449.7,
+   "totalGallonspermetricTon": 244.2,
+   "gravity": 1.08466
+ },
+ {
+   "brix": 20.5,
+   "lbsPerGal": 9.031,
+   "solidLbsPerGal": 1.851,
+   "kgPerGal": 4.096,
+   "solidLbsPerMetricTon": 451.9,
+   "totalGallonspermetricTon": 244.1,
+   "gravity": 1.0851
+ },
+ {
+   "brix": 20.6,
+   "lbsPerGal": 9.034,
+   "solidLbsPerGal": 1.861,
+   "kgPerGal": 4.098,
+   "solidLbsPerMetricTon": 454.1,
+   "totalGallonspermetricTon": 244,
+   "gravity": 1.08555
+ },
+ {
+   "brix": 20.7,
+   "lbsPerGal": 9.038,
+   "solidLbsPerGal": 1.8709,
+   "kgPerGal": 4.1,
+   "solidLbsPerMetricTon": 456.4,
+   "totalGallonspermetricTon": 243.9,
+   "gravity": 1.08599
+ },
+ {
+   "brix": 20.8,
+   "lbsPerGal": 9.042,
+   "solidLbsPerGal": 1.8807,
+   "kgPerGal": 4.101,
+   "solidLbsPerMetricTon": 458.5,
+   "totalGallonspermetricTon": 243.8,
+   "gravity": 1.08644
+ },
+ {
+   "brix": 20.9,
+   "lbsPerGal": 9.046,
+   "solidLbsPerGal": 1.8906,
+   "kgPerGal": 4.103,
+   "solidLbsPerMetricTon": 460.8,
+   "totalGallonspermetricTon": 243.7,
+   "gravity": 1.08688
+ },
+ {
+   "brix": 21,
+   "lbsPerGal": 9.049,
+   "solidLbsPerGal": 1.9,
+   "kgPerGal": 4.105,
+   "solidLbsPerMetricTon": 462.9,
+   "totalGallonspermetricTon": 243.6,
+   "gravity": 1.08733
+ },
+ {
+   "brix": 21.1,
+   "lbsPerGal": 9.053,
+   "solidLbsPerGal": 1.9102,
+   "kgPerGal": 4.106,
+   "solidLbsPerMetricTon": 465.2,
+   "totalGallonspermetricTon": 243.5,
+   "gravity": 1.08777
+ },
+ {
+   "brix": 21.2,
+   "lbsPerGal": 9.057,
+   "solidLbsPerGal": 1.9201,
+   "kgPerGal": 4.108,
+   "solidLbsPerMetricTon": 467.4,
+   "totalGallonspermetricTon": 243.4,
+   "gravity": 1.08822
+ },
+ {
+   "brix": 21.3,
+   "lbsPerGal": 9.061,
+   "solidLbsPerGal": 1.93,
+   "kgPerGal": 4.11,
+   "solidLbsPerMetricTon": 469.6,
+   "totalGallonspermetricTon": 243.3,
+   "gravity": 1.08867
+ },
+ {
+   "brix": 21.4,
+   "lbsPerGal": 9.064,
+   "solidLbsPerGal": 1.9397,
+   "kgPerGal": 4.111,
+   "solidLbsPerMetricTon": 471.8,
+   "totalGallonspermetricTon": 243.2,
+   "gravity": 1.08912
+ },
+ {
+   "brix": 21.5,
+   "lbsPerGal": 9.068,
+   "solidLbsPerGal": 1.95,
+   "kgPerGal": 4.113,
+   "solidLbsPerMetricTon": 474.1,
+   "totalGallonspermetricTon": 243.1,
+   "gravity": 1.08957
+ },
+ {
+   "brix": 21.6,
+   "lbsPerGal": 9.072,
+   "solidLbsPerGal": 1.9596,
+   "kgPerGal": 4.115,
+   "solidLbsPerMetricTon": 476.2,
+   "totalGallonspermetricTon": 243,
+   "gravity": 1.09002
+ },
+ {
+   "brix": 21.7,
+   "lbsPerGal": 9.076,
+   "solidLbsPerGal": 1.9695,
+   "kgPerGal": 4.117,
+   "solidLbsPerMetricTon": 478.4,
+   "totalGallonspermetricTon": 242.9,
+   "gravity": 1.09047
+ },
+ {
+   "brix": 21.8,
+   "lbsPerGal": 9.079,
+   "solidLbsPerGal": 1.9792,
+   "kgPerGal": 4.118,
+   "solidLbsPerMetricTon": 480.6,
+   "totalGallonspermetricTon": 242.8,
+   "gravity": 1.09092
+ },
+ {
+   "brix": 21.9,
+   "lbsPerGal": 9.083,
+   "solidLbsPerGal": 1.9892,
+   "kgPerGal": 4.12,
+   "solidLbsPerMetricTon": 482.8,
+   "totalGallonspermetricTon": 242.7,
+   "gravity": 1.09137
+ },
+ {
+   "brix": 22,
+   "lbsPerGal": 9.087,
+   "solidLbsPerGal": 1.999,
+   "kgPerGal": 4.122,
+   "solidLbsPerMetricTon": 485,
+   "totalGallonspermetricTon": 242.6,
+   "gravity": 1.09182
+ },
+ {
+   "brix": 22.1,
+   "lbsPerGal": 9.091,
+   "solidLbsPerGal": 2.0091,
+   "kgPerGal": 4.124,
+   "solidLbsPerMetricTon": 487.2,
+   "totalGallonspermetricTon": 242.5,
+   "gravity": 1.09227
+ },
+ {
+   "brix": 22.2,
+   "lbsPerGal": 9.095,
+   "solidLbsPerGal": 2.0191,
+   "kgPerGal": 4.125,
+   "solidLbsPerMetricTon": 489.4,
+   "totalGallonspermetricTon": 242.4,
+   "gravity": 1.09272
+ },
+ {
+   "brix": 22.3,
+   "lbsPerGal": 9.099,
+   "solidLbsPerGal": 2.0291,
+   "kgPerGal": 4.127,
+   "solidLbsPerMetricTon": 491.6,
+   "totalGallonspermetricTon": 242.3,
+   "gravity": 1.09317
+ },
+ {
+   "brix": 22.4,
+   "lbsPerGal": 9.102,
+   "solidLbsPerGal": 2.0388,
+   "kgPerGal": 4.129,
+   "solidLbsPerMetricTon": 493.8,
+   "totalGallonspermetricTon": 242.2,
+   "gravity": 1.09362
+ },
+ {
+   "brix": 22.5,
+   "lbsPerGal": 9.106,
+   "solidLbsPerGal": 2.0489,
+   "kgPerGal": 4.13,
+   "solidLbsPerMetricTon": 496,
+   "totalGallonspermetricTon": 242.1,
+   "gravity": 1.09408
+ },
+ {
+   "brix": 22.6,
+   "lbsPerGal": 9.11,
+   "solidLbsPerGal": 2.0589,
+   "kgPerGal": 4.132,
+   "solidLbsPerMetricTon": 498.2,
+   "totalGallonspermetricTon": 242,
+   "gravity": 1.09453
+ },
+ {
+   "brix": 22.7,
+   "lbsPerGal": 9.114,
+   "solidLbsPerGal": 2.0689,
+   "kgPerGal": 4.134,
+   "solidLbsPerMetricTon": 500.4,
+   "totalGallonspermetricTon": 241.9,
+   "gravity": 1.09498
+ },
+ {
+   "brix": 22.8,
+   "lbsPerGal": 9.117,
+   "solidLbsPerGal": 2.0787,
+   "kgPerGal": 4.135,
+   "solidLbsPerMetricTon": 502.7,
+   "totalGallonspermetricTon": 241.8,
+   "gravity": 1.09543
+ },
+ {
+   "brix": 22.9,
+   "lbsPerGal": 9.121,
+   "solidLbsPerGal": 2.0887,
+   "kgPerGal": 4.137,
+   "solidLbsPerMetricTon": 504.9,
+   "totalGallonspermetricTon": 241.7,
+   "gravity": 1.09588
+ },
+ {
+   "brix": 23,
+   "lbsPerGal": 9.125,
+   "solidLbsPerGal": 2.0988,
+   "kgPerGal": 4.139,
+   "solidLbsPerMetricTon": 507.1,
+   "totalGallonspermetricTon": 241.6,
+   "gravity": 1.09634
+ },
+ {
+   "brix": 23.1,
+   "lbsPerGal": 9.129,
+   "solidLbsPerGal": 2.1088,
+   "kgPerGal": 4.141,
+   "solidLbsPerMetricTon": 509.3,
+   "totalGallonspermetricTon": 241.5,
+   "gravity": 1.09679
+ },
+ {
+   "brix": 23.2,
+   "lbsPerGal": 9.133,
+   "solidLbsPerGal": 2.1189,
+   "kgPerGal": 4.143,
+   "solidLbsPerMetricTon": 511.5,
+   "totalGallonspermetricTon": 241.4,
+   "gravity": 1.09725
+ },
+ {
+   "brix": 23.3,
+   "lbsPerGal": 9.136,
+   "solidLbsPerGal": 2.1287,
+   "kgPerGal": 4.144,
+   "solidLbsPerMetricTon": 513.7,
+   "totalGallonspermetricTon": 241.3,
+   "gravity": 1.0977
+ },
+ {
+   "brix": 23.4,
+   "lbsPerGal": 9.14,
+   "solidLbsPerGal": 2.1388,
+   "kgPerGal": 4.146,
+   "solidLbsPerMetricTon": 515.9,
+   "totalGallonspermetricTon": 241.2,
+   "gravity": 1.0816
+ },
+ {
+   "brix": 23.5,
+   "lbsPerGal": 9.144,
+   "solidLbsPerGal": 2.1488,
+   "kgPerGal": 4.148,
+   "solidLbsPerMetricTon": 518.1,
+   "totalGallonspermetricTon": 241.1,
+   "gravity": 1.09862
+ },
+ {
+   "brix": 23.6,
+   "lbsPerGal": 9.148,
+   "solidLbsPerGal": 2.1589,
+   "kgPerGal": 4.15,
+   "solidLbsPerMetricTon": 520.3,
+   "totalGallonspermetricTon": 241,
+   "gravity": 1.09907
+ },
+ {
+   "brix": 23.7,
+   "lbsPerGal": 9.152,
+   "solidLbsPerGal": 2.169,
+   "kgPerGal": 4.151,
+   "solidLbsPerMetricTon": 522.5,
+   "totalGallonspermetricTon": 240.9,
+   "gravity": 1.09953
+ },
+ {
+   "brix": 23.8,
+   "lbsPerGal": 9.155,
+   "solidLbsPerGal": 2.1789,
+   "kgPerGal": 4.153,
+   "solidLbsPerMetricTon": 524.7,
+   "totalGallonspermetricTon": 240.8,
+   "gravity": 1.09998
+ },
+ {
+   "brix": 23.9,
+   "lbsPerGal": 9.159,
+   "solidLbsPerGal": 2.189,
+   "kgPerGal": 4.154,
+   "solidLbsPerMetricTon": 526.9,
+   "totalGallonspermetricTon": 240.7,
+   "gravity": 1.0044
+ },
+ {
+   "brix": 24,
+   "lbsPerGal": 9.163,
+   "solidLbsPerGal": 2.1991,
+   "kgPerGal": 4.156,
+   "solidLbsPerMetricTon": 529.1,
+   "totalGallonspermetricTon": 240.6,
+   "gravity": 1.009
+ },
+ {
+   "brix": 24.1,
+   "lbsPerGal": 9.167,
+   "solidLbsPerGal": 2.2092,
+   "kgPerGal": 4.158,
+   "solidLbsPerMetricTon": 531.3,
+   "totalGallonspermetricTon": 240.5,
+   "gravity": 1.0136
+ },
+ {
+   "brix": 24.2,
+   "lbsPerGal": 9.171,
+   "solidLbsPerGal": 2.2194,
+   "kgPerGal": 4.16,
+   "solidLbsPerMetricTon": 533.5,
+   "totalGallonspermetricTon": 240.4,
+   "gravity": 1.01182
+ },
+ {
+   "brix": 24.3,
+   "lbsPerGal": 9.175,
+   "solidLbsPerGal": 2.2295,
+   "kgPerGal": 4.162,
+   "solidLbsPerMetricTon": 535.7,
+   "totalGallonspermetricTon": 240.3,
+   "gravity": 1.0228
+ },
+ {
+   "brix": 24.4,
+   "lbsPerGal": 9.178,
+   "solidLbsPerGal": 2.2394,
+   "kgPerGal": 4.163,
+   "solidLbsPerMetricTon": 537.9,
+   "totalGallonspermetricTon": 240.2,
+   "gravity": 1.10274
+ },
+ {
+   "brix": 24.5,
+   "lbsPerGal": 9.182,
+   "solidLbsPerGal": 2.2496,
+   "kgPerGal": 4.165,
+   "solidLbsPerMetricTon": 540.1,
+   "totalGallonspermetricTon": 240.1,
+   "gravity": 1.1032
+ },
+ {
+   "brix": 24.6,
+   "lbsPerGal": 9.186,
+   "solidLbsPerGal": 2.2598,
+   "kgPerGal": 4.167,
+   "solidLbsPerMetricTon": 542.3,
+   "totalGallonspermetricTon": 240,
+   "gravity": 1.10366
+ },
+ {
+   "brix": 24.7,
+   "lbsPerGal": 9.19,
+   "solidLbsPerGal": 2.2699,
+   "kgPerGal": 4.169,
+   "solidLbsPerMetricTon": 544.5,
+   "totalGallonspermetricTon": 239.9,
+   "gravity": 1.10412
+ },
+ {
+   "brix": 24.8,
+   "lbsPerGal": 9.193,
+   "solidLbsPerGal": 2.2799,
+   "kgPerGal": 4.17,
+   "solidLbsPerMetricTon": 546.7,
+   "totalGallonspermetricTon": 239.8,
+   "gravity": 1.10458
+ },
+ {
+   "brix": 24.9,
+   "lbsPerGal": 9.197,
+   "solidLbsPerGal": 2.2901,
+   "kgPerGal": 4.172,
+   "solidLbsPerMetricTon": 549,
+   "totalGallonspermetricTon": 239.7,
+   "gravity": 1.10504
+ },
+ {
+   "brix": 25,
+   "lbsPerGal": 9.201,
+   "solidLbsPerGal": 2.3,
+   "kgPerGal": 4.174,
+   "solidLbsPerMetricTon": 551.1,
+   "totalGallonspermetricTon": 239.6,
+   "gravity": 1.1055
+ },
+ {
+   "brix": 25.1,
+   "lbsPerGal": 9.205,
+   "solidLbsPerGal": 2.3105,
+   "kgPerGal": 4.175,
+   "solidLbsPerMetricTon": 553.4,
+   "totalGallonspermetricTon": 239.5,
+   "gravity": 1.10596
+ },
+ {
+   "brix": 25.2,
+   "lbsPerGal": 9.209,
+   "solidLbsPerGal": 2.3206,
+   "kgPerGal": 4.177,
+   "solidLbsPerMetricTon": 555.5,
+   "totalGallonspermetricTon": 239.4,
+   "gravity": 1.10642
+ },
+ {
+   "brix": 25.3,
+   "lbsPerGal": 9.212,
+   "solidLbsPerGal": 2.3308,
+   "kgPerGal": 4.179,
+   "solidLbsPerMetricTon": 557.8,
+   "totalGallonspermetricTon": 239.3,
+   "gravity": 1.10688
+ },
+ {
+   "brix": 25.4,
+   "lbsPerGal": 9.216,
+   "solidLbsPerGal": 2.341,
+   "kgPerGal": 4.18,
+   "solidLbsPerMetricTon": 560,
+   "totalGallonspermetricTon": 239.2,
+   "gravity": 1.10734
+ },
+ {
+   "brix": 25.5,
+   "lbsPerGal": 9.22,
+   "solidLbsPerGal": 2.3512,
+   "kgPerGal": 4.182,
+   "solidLbsPerMetricTon": 562.2,
+   "totalGallonspermetricTon": 239.1,
+   "gravity": 1.10781
+ },
+ {
+   "brix": 25.6,
+   "lbsPerGal": 9.224,
+   "solidLbsPerGal": 2.3614,
+   "kgPerGal": 4.184,
+   "solidLbsPerMetricTon": 564.4,
+   "totalGallonspermetricTon": 239,
+   "gravity": 1.10827
+ },
+ {
+   "brix": 25.7,
+   "lbsPerGal": 9.228,
+   "solidLbsPerGal": 2.3716,
+   "kgPerGal": 4.186,
+   "solidLbsPerMetricTon": 566.6,
+   "totalGallonspermetricTon": 238.9,
+   "gravity": 1.10873
+ },
+ {
+   "brix": 25.8,
+   "lbsPerGal": 9.231,
+   "solidLbsPerGal": 2.3818,
+   "kgPerGal": 4.187,
+   "solidLbsPerMetricTon": 568.8,
+   "totalGallonspermetricTon": 238.8,
+   "gravity": 1.10919
+ },
+ {
+   "brix": 25.9,
+   "lbsPerGal": 9.235,
+   "solidLbsPerGal": 2.392,
+   "kgPerGal": 4.189,
+   "solidLbsPerMetricTon": 571,
+   "totalGallonspermetricTon": 238.7,
+   "gravity": 1.10965
+ },
+ {
+   "brix": 26,
+   "lbsPerGal": 9.239,
+   "solidLbsPerGal": 2.402,
+   "kgPerGal": 4.191,
+   "solidLbsPerMetricTon": 573.2,
+   "totalGallonspermetricTon": 238.6,
+   "gravity": 1.11012
+ },
+ {
+   "brix": 26.1,
+   "lbsPerGal": 9.243,
+   "solidLbsPerGal": 2.4124,
+   "kgPerGal": 4.193,
+   "solidLbsPerMetricTon": 575.4,
+   "totalGallonspermetricTon": 238.5,
+   "gravity": 1.11058
+ },
+ {
+   "brix": 26.2,
+   "lbsPerGal": 9.247,
+   "solidLbsPerGal": 2.4227,
+   "kgPerGal": 4.194,
+   "solidLbsPerMetricTon": 577.6,
+   "totalGallonspermetricTon": 238.4,
+   "gravity": 1.11105
+ },
+ {
+   "brix": 26.3,
+   "lbsPerGal": 9.251,
+   "solidLbsPerGal": 2.433,
+   "kgPerGal": 4.196,
+   "solidLbsPerMetricTon": 579.8,
+   "totalGallonspermetricTon": 238.3,
+   "gravity": 1.11151
+ },
+ {
+   "brix": 26.4,
+   "lbsPerGal": 9.255,
+   "solidLbsPerGal": 2.4433,
+   "kgPerGal": 4.198,
+   "solidLbsPerMetricTon": 582,
+   "totalGallonspermetricTon": 238.2,
+   "gravity": 1.11198
+ },
+ {
+   "brix": 26.5,
+   "lbsPerGal": 9.259,
+   "solidLbsPerGal": 2.4536,
+   "kgPerGal": 4.2,
+   "solidLbsPerMetricTon": 584.2,
+   "totalGallonspermetricTon": 238.1,
+   "gravity": 1.11245
+ },
+ {
+   "brix": 26.6,
+   "lbsPerGal": 9.262,
+   "solidLbsPerGal": 2.4639,
+   "kgPerGal": 4.201,
+   "solidLbsPerMetricTon": 586.5,
+   "totalGallonspermetricTon": 238,
+   "gravity": 1.11291
+ },
+ {
+   "brix": 26.7,
+   "lbsPerGal": 9.266,
+   "solidLbsPerGal": 2.4742,
+   "kgPerGal": 4.203,
+   "solidLbsPerMetricTon": 588.7,
+   "totalGallonspermetricTon": 237.9,
+   "gravity": 1.11338
+ },
+ {
+   "brix": 26.8,
+   "lbsPerGal": 9.27,
+   "solidLbsPerGal": 2.4845,
+   "kgPerGal": 4.205,
+   "solidLbsPerMetricTon": 590.9,
+   "totalGallonspermetricTon": 237.8,
+   "gravity": 1.11384
+ },
+ {
+   "brix": 26.9,
+   "lbsPerGal": 9.274,
+   "solidLbsPerGal": 2.4948,
+   "kgPerGal": 4.207,
+   "solidLbsPerMetricTon": 593.1,
+   "totalGallonspermetricTon": 237.7,
+   "gravity": 1.11431
+ },
+ {
+   "brix": 27,
+   "lbsPerGal": 9.278,
+   "solidLbsPerGal": 2.505,
+   "kgPerGal": 4.208,
+   "solidLbsPerMetricTon": 595.2,
+   "totalGallonspermetricTon": 237.6,
+   "gravity": 1.11478
+ },
+ {
+   "brix": 27.1,
+   "lbsPerGal": 9.282,
+   "solidLbsPerGal": 2.5155,
+   "kgPerGal": 4.21,
+   "solidLbsPerMetricTon": 597.5,
+   "totalGallonspermetricTon": 237.5,
+   "gravity": 1.11525
+ },
+ {
+   "brix": 27.2,
+   "lbsPerGal": 9.286,
+   "solidLbsPerGal": 2.5258,
+   "kgPerGal": 4.212,
+   "solidLbsPerMetricTon": 599.7,
+   "totalGallonspermetricTon": 237.4,
+   "gravity": 1.11572
+ },
+ {
+   "brix": 27.3,
+   "lbsPerGal": 9.29,
+   "solidLbsPerGal": 2.5362,
+   "kgPerGal": 4.214,
+   "solidLbsPerMetricTon": 601.9,
+   "totalGallonspermetricTon": 237.3,
+   "gravity": 1.11619
+ },
+ {
+   "brix": 27.4,
+   "lbsPerGal": 9.294,
+   "solidLbsPerGal": 2.5465,
+   "kgPerGal": 4.216,
+   "solidLbsPerMetricTon": 604,
+   "totalGallonspermetricTon": 237.2,
+   "gravity": 1.11666
+ },
+ {
+   "brix": 27.5,
+   "lbsPerGal": 9.298,
+   "solidLbsPerGal": 2.5569,
+   "kgPerGal": 4.218,
+   "solidLbsPerMetricTon": 606.3,
+   "totalGallonspermetricTon": 237.1,
+   "gravity": 1.11713
+ },
+ {
+   "brix": 27.6,
+   "lbsPerGal": 9.301,
+   "solidLbsPerGal": 2.5673,
+   "kgPerGal": 4.219,
+   "solidLbsPerMetricTon": 608.5,
+   "totalGallonspermetricTon": 237,
+   "gravity": 1.1176
+ },
+ {
+   "brix": 27.7,
+   "lbsPerGal": 9.305,
+   "solidLbsPerGal": 2.5777,
+   "kgPerGal": 4.221,
+   "solidLbsPerMetricTon": 610.7,
+   "totalGallonspermetricTon": 236.9,
+   "gravity": 1.11807
+ },
+ {
+   "brix": 27.8,
+   "lbsPerGal": 9.309,
+   "solidLbsPerGal": 2.588,
+   "kgPerGal": 4.223,
+   "solidLbsPerMetricTon": 612.9,
+   "totalGallonspermetricTon": 236.8,
+   "gravity": 1.11854
+ },
+ {
+   "brix": 27.9,
+   "lbsPerGal": 9.313,
+   "solidLbsPerGal": 2.5984,
+   "kgPerGal": 4.224,
+   "solidLbsPerMetricTon": 615.1,
+   "totalGallonspermetricTon": 236.7,
+   "gravity": 1.11901
+ },
+ {
+   "brix": 28,
+   "lbsPerGal": 9.317,
+   "solidLbsPerGal": 2.609,
+   "kgPerGal": 4.226,
+   "solidLbsPerMetricTon": 617.3,
+   "totalGallonspermetricTon": 236.6,
+   "gravity": 1.11948
+ },
+ {
+   "brix": 28.1,
+   "lbsPerGal": 9.321,
+   "solidLbsPerGal": 2.6193,
+   "kgPerGal": 4.228,
+   "solidLbsPerMetricTon": 619.5,
+   "totalGallonspermetricTon": 236.5,
+   "gravity": 1.11995
+ },
+ {
+   "brix": 28.2,
+   "lbsPerGal": 9.325,
+   "solidLbsPerGal": 2.6297,
+   "kgPerGal": 4.23,
+   "solidLbsPerMetricTon": 621.7,
+   "totalGallonspermetricTon": 236.4,
+   "gravity": 1.12042
+ },
+ {
+   "brix": 28.3,
+   "lbsPerGal": 9.329,
+   "solidLbsPerGal": 2.6402,
+   "kgPerGal": 4.232,
+   "solidLbsPerMetricTon": 623.9,
+   "totalGallonspermetricTon": 236.3,
+   "gravity": 1.12089
+ },
+ {
+   "brix": 28.4,
+   "lbsPerGal": 9.333,
+   "solidLbsPerGal": 2.6507,
+   "kgPerGal": 4.233,
+   "solidLbsPerMetricTon": 626.1,
+   "totalGallonspermetricTon": 236.2,
+   "gravity": 1.12137
+ },
+ {
+   "brix": 28.5,
+   "lbsPerGal": 9.337,
+   "solidLbsPerGal": 2.6612,
+   "kgPerGal": 4.235,
+   "solidLbsPerMetricTon": 628.3,
+   "totalGallonspermetricTon": 236.1,
+   "gravity": 1.12184
+ },
+ {
+   "brix": 28.6,
+   "lbsPerGal": 9.341,
+   "solidLbsPerGal": 2.6716,
+   "kgPerGal": 4.237,
+   "solidLbsPerMetricTon": 630.5,
+   "totalGallonspermetricTon": 236,
+   "gravity": 1.12231
+ },
+ {
+   "brix": 28.7,
+   "lbsPerGal": 9.345,
+   "solidLbsPerGal": 2.6821,
+   "kgPerGal": 4.239,
+   "solidLbsPerMetricTon": 632.7,
+   "totalGallonspermetricTon": 235.9,
+   "gravity": 1.12279
+ },
+ {
+   "brix": 28.8,
+   "lbsPerGal": 9.349,
+   "solidLbsPerGal": 2.6926,
+   "kgPerGal": 4.241,
+   "solidLbsPerMetricTon": 634.9,
+   "totalGallonspermetricTon": 235.8,
+   "gravity": 1.2326
+ },
+ {
+   "brix": 28.9,
+   "lbsPerGal": 9.353,
+   "solidLbsPerGal": 2.703,
+   "kgPerGal": 4.242,
+   "solidLbsPerMetricTon": 637.1,
+   "totalGallonspermetricTon": 235.7,
+   "gravity": 1.12373
+ },
+ {
+   "brix": 29,
+   "lbsPerGal": 9.357,
+   "solidLbsPerGal": 2.714,
+   "kgPerGal": 4.244,
+   "solidLbsPerMetricTon": 639.4,
+   "totalGallonspermetricTon": 235.6,
+   "gravity": 1.12421
+ },
+ {
+   "brix": 29.1,
+   "lbsPerGal": 9.361,
+   "solidLbsPerGal": 2.724,
+   "kgPerGal": 4.246,
+   "solidLbsPerMetricTon": 641.5,
+   "totalGallonspermetricTon": 235.5,
+   "gravity": 1.12468
+ },
+ {
+   "brix": 29.2,
+   "lbsPerGal": 9.365,
+   "solidLbsPerGal": 2.7346,
+   "kgPerGal": 4.248,
+   "solidLbsPerMetricTon": 643.7,
+   "totalGallonspermetricTon": 235.4,
+   "gravity": 1.12516
+ },
+ {
+   "brix": 29.3,
+   "lbsPerGal": 9.369,
+   "solidLbsPerGal": 2.7451,
+   "kgPerGal": 4.25,
+   "solidLbsPerMetricTon": 645.9,
+   "totalGallonspermetricTon": 235.3,
+   "gravity": 1.12564
+ },
+ {
+   "brix": 29.4,
+   "lbsPerGal": 9.373,
+   "solidLbsPerGal": 2.7556,
+   "kgPerGal": 4.252,
+   "solidLbsPerMetricTon": 648.1,
+   "totalGallonspermetricTon": 235.2,
+   "gravity": 1.12611
+ },
+ {
+   "brix": 29.5,
+   "lbsPerGal": 9.377,
+   "solidLbsPerGal": 2.7662,
+   "kgPerGal": 4.253,
+   "solidLbsPerMetricTon": 650.4,
+   "totalGallonspermetricTon": 235.1,
+   "gravity": 1.12659
+ },
+ {
+   "brix": 29.6,
+   "lbsPerGal": 9.38,
+   "solidLbsPerGal": 2.7767,
+   "kgPerGal": 4.255,
+   "solidLbsPerMetricTon": 652.6,
+   "totalGallonspermetricTon": 235,
+   "gravity": 1.12707
+ },
+ {
+   "brix": 29.7,
+   "lbsPerGal": 9.384,
+   "solidLbsPerGal": 2.7873,
+   "kgPerGal": 4.257,
+   "solidLbsPerMetricTon": 654.8,
+   "totalGallonspermetricTon": 234.9,
+   "gravity": 1.12754
+ },
+ {
+   "brix": 29.8,
+   "lbsPerGal": 9.388,
+   "solidLbsPerGal": 2.7978,
+   "kgPerGal": 4.258,
+   "solidLbsPerMetricTon": 657,
+   "totalGallonspermetricTon": 234.8,
+   "gravity": 1.12802
+ },
+ {
+   "brix": 29.9,
+   "lbsPerGal": 9.392,
+   "solidLbsPerGal": 2.8083,
+   "kgPerGal": 4.26,
+   "solidLbsPerMetricTon": 659.2,
+   "totalGallonspermetricTon": 234.7,
+   "gravity": 1.1285
+ },
+ {
+   "brix": 30,
+   "lbsPerGal": 9.396,
+   "solidLbsPerGal": 2.819,
+   "kgPerGal": 4.262,
+   "solidLbsPerMetricTon": 661.4,
+   "totalGallonspermetricTon": 234.6,
+   "gravity": 1.12898
+ },
+ {
+   "brix": 30.1,
+   "lbsPerGal": 9.4,
+   "solidLbsPerGal": 2.8295,
+   "kgPerGal": 4.264,
+   "solidLbsPerMetricTon": 663.6,
+   "totalGallonspermetricTon": 234.5,
+   "gravity": 1.12945
+ },
+ {
+   "brix": 30.2,
+   "lbsPerGal": 9.404,
+   "solidLbsPerGal": 2.8401,
+   "kgPerGal": 4.266,
+   "solidLbsPerMetricTon": 665.8,
+   "totalGallonspermetricTon": 234.4,
+   "gravity": 1.12993
+ },
+ {
+   "brix": 30.3,
+   "lbsPerGal": 9.408,
+   "solidLbsPerGal": 2.8507,
+   "kgPerGal": 4.267,
+   "solidLbsPerMetricTon": 668,
+   "totalGallonspermetricTon": 234.3,
+   "gravity": 1.13041
+ },
+ {
+   "brix": 30.4,
+   "lbsPerGal": 9.412,
+   "solidLbsPerGal": 2.8613,
+   "kgPerGal": 4.269,
+   "solidLbsPerMetricTon": 670.2,
+   "totalGallonspermetricTon": 234.2,
+   "gravity": 1.13089
+ },
+ {
+   "brix": 30.5,
+   "lbsPerGal": 9.416,
+   "solidLbsPerGal": 2.872,
+   "kgPerGal": 4.271,
+   "solidLbsPerMetricTon": 672.4,
+   "totalGallonspermetricTon": 234.1,
+   "gravity": 1.13137
+ },
+ {
+   "brix": 30.6,
+   "lbsPerGal": 9.42,
+   "solidLbsPerGal": 2.8826,
+   "kgPerGal": 4.273,
+   "solidLbsPerMetricTon": 674.6,
+   "totalGallonspermetricTon": 234,
+   "gravity": 1.13185
+ },
+ {
+   "brix": 30.7,
+   "lbsPerGal": 9.424,
+   "solidLbsPerGal": 2.8933,
+   "kgPerGal": 4.275,
+   "solidLbsPerMetricTon": 676.8,
+   "totalGallonspermetricTon": 233.9,
+   "gravity": 1.13233
+ },
+ {
+   "brix": 30.8,
+   "lbsPerGal": 9.428,
+   "solidLbsPerGal": 2.9039,
+   "kgPerGal": 4.277,
+   "solidLbsPerMetricTon": 679,
+   "totalGallonspermetricTon": 233.8,
+   "gravity": 1.13281
+ },
+ {
+   "brix": 30.9,
+   "lbsPerGal": 9.432,
+   "solidLbsPerGal": 2.9146,
+   "kgPerGal": 4.278,
+   "solidLbsPerMetricTon": 681.2,
+   "totalGallonspermetricTon": 233.7,
+   "gravity": 1.13329
+ },
+ {
+   "brix": 31,
+   "lbsPerGal": 9.436,
+   "solidLbsPerGal": 2.925,
+   "kgPerGal": 4.28,
+   "solidLbsPerMetricTon": 683.4,
+   "totalGallonspermetricTon": 233.6,
+   "gravity": 1.13377
+ },
+ {
+   "brix": 31.1,
+   "lbsPerGal": 9.44,
+   "solidLbsPerGal": 2.936,
+   "kgPerGal": 4.282,
+   "solidLbsPerMetricTon": 685.7,
+   "totalGallonspermetricTon": 233.5,
+   "gravity": 1.13425
+ },
+ {
+   "brix": 31.2,
+   "lbsPerGal": 9.444,
+   "solidLbsPerGal": 2.9467,
+   "kgPerGal": 4.284,
+   "solidLbsPerMetricTon": 687.9,
+   "totalGallonspermetricTon": 233.4,
+   "gravity": 1.13473
+ },
+ {
+   "brix": 31.3,
+   "lbsPerGal": 9.448,
+   "solidLbsPerGal": 2.9575,
+   "kgPerGal": 4.286,
+   "solidLbsPerMetricTon": 690.1,
+   "totalGallonspermetricTon": 233.3,
+   "gravity": 1.13521
+ },
+ {
+   "brix": 31.4,
+   "lbsPerGal": 9.452,
+   "solidLbsPerGal": 2.9682,
+   "kgPerGal": 4.287,
+   "solidLbsPerMetricTon": 692.3,
+   "totalGallonspermetricTon": 233.2,
+   "gravity": 1.1357
+ },
+ {
+   "brix": 31.5,
+   "lbsPerGal": 9.457,
+   "solidLbsPerGal": 2.979,
+   "kgPerGal": 4.29,
+   "solidLbsPerMetricTon": 694.5,
+   "totalGallonspermetricTon": 233.1,
+   "gravity": 1.13618
+ },
+ {
+   "brix": 31.6,
+   "lbsPerGal": 9.461,
+   "solidLbsPerGal": 2.9897,
+   "kgPerGal": 4.291,
+   "solidLbsPerMetricTon": 696.7,
+   "totalGallonspermetricTon": 233,
+   "gravity": 1.13666
+ },
+ {
+   "brix": 31.7,
+   "lbsPerGal": 9.465,
+   "solidLbsPerGal": 3.0004,
+   "kgPerGal": 4.293,
+   "solidLbsPerMetricTon": 698.9,
+   "totalGallonspermetricTon": 232.9,
+   "gravity": 1.13715
+ },
+ {
+   "brix": 31.8,
+   "lbsPerGal": 9.469,
+   "solidLbsPerGal": 3.0111,
+   "kgPerGal": 4.295,
+   "solidLbsPerMetricTon": 701.1,
+   "totalGallonspermetricTon": 232.8,
+   "gravity": 1.13763
+ },
+ {
+   "brix": 31.9,
+   "lbsPerGal": 9.473,
+   "solidLbsPerGal": 3.0219,
+   "kgPerGal": 4.297,
+   "solidLbsPerMetricTon": 703.3,
+   "totalGallonspermetricTon": 232.7,
+   "gravity": 1.13811
+ },
+ {
+   "brix": 32,
+   "lbsPerGal": 9.477,
+   "solidLbsPerGal": 3.033,
+   "kgPerGal": 4.299,
+   "solidLbsPerMetricTon": 705.6,
+   "totalGallonspermetricTon": 232.6,
+   "gravity": 1.1386
+ },
+ {
+   "brix": 32.1,
+   "lbsPerGal": 9.481,
+   "solidLbsPerGal": 3.0434,
+   "kgPerGal": 4.301,
+   "solidLbsPerMetricTon": 707.7,
+   "totalGallonspermetricTon": 232.5,
+   "gravity": 1.13908
+ },
+ {
+   "brix": 32.2,
+   "lbsPerGal": 9.485,
+   "solidLbsPerGal": 3.0542,
+   "kgPerGal": 4.302,
+   "solidLbsPerMetricTon": 709.9,
+   "totalGallonspermetricTon": 232.4,
+   "gravity": 1.13957
+ },
+ {
+   "brix": 32.3,
+   "lbsPerGal": 3.489,
+   "solidLbsPerGal": 3.065,
+   "kgPerGal": 1.583,
+   "solidLbsPerMetricTon": 1936.7,
+   "totalGallonspermetricTon": 631.9,
+   "gravity": 1.14005
+ },
+ {
+   "brix": 32.4,
+   "lbsPerGal": 9.493,
+   "solidLbsPerGal": 3.0758,
+   "kgPerGal": 4.306,
+   "solidLbsPerMetricTon": 714.3,
+   "totalGallonspermetricTon": 232.2,
+   "gravity": 1.14054
+ },
+ {
+   "brix": 32.5,
+   "lbsPerGal": 9.497,
+   "solidLbsPerGal": 3.0866,
+   "kgPerGal": 4.308,
+   "solidLbsPerMetricTon": 716.5,
+   "totalGallonspermetricTon": 232.1,
+   "gravity": 1.14103
+ },
+ {
+   "brix": 32.6,
+   "lbsPerGal": 9.501,
+   "solidLbsPerGal": 3.0974,
+   "kgPerGal": 4.31,
+   "solidLbsPerMetricTon": 718.7,
+   "totalGallonspermetricTon": 232,
+   "gravity": 1.14151
+ },
+ {
+   "brix": 32.7,
+   "lbsPerGal": 9.505,
+   "solidLbsPerGal": 3.1082,
+   "kgPerGal": 4.311,
+   "solidLbsPerMetricTon": 720.9,
+   "totalGallonspermetricTon": 231.9,
+   "gravity": 1.142
+ },
+ {
+   "brix": 32.8,
+   "lbsPerGal": 9.509,
+   "solidLbsPerGal": 3.119,
+   "kgPerGal": 4.313,
+   "solidLbsPerMetricTon": 723.1,
+   "totalGallonspermetricTon": 231.8,
+   "gravity": 1.14248
+ },
+ {
+   "brix": 32.9,
+   "lbsPerGal": 9.513,
+   "solidLbsPerGal": 3.1298,
+   "kgPerGal": 4.315,
+   "solidLbsPerMetricTon": 725.3,
+   "totalGallonspermetricTon": 231.7,
+   "gravity": 1.14297
+ },
+ {
+   "brix": 33,
+   "lbsPerGal": 9.517,
+   "solidLbsPerGal": 3.141,
+   "kgPerGal": 4.317,
+   "solidLbsPerMetricTon": 727.6,
+   "totalGallonspermetricTon": 231.6,
+   "gravity": 1.14346
+ },
+ {
+   "brix": 33.1,
+   "lbsPerGal": 9.521,
+   "solidLbsPerGal": 3.1515,
+   "kgPerGal": 4.319,
+   "solidLbsPerMetricTon": 729.7,
+   "totalGallonspermetricTon": 231.6,
+   "gravity": 1.14395
+ },
+ {
+   "brix": 33.2,
+   "lbsPerGal": 9.525,
+   "solidLbsPerGal": 3.1624,
+   "kgPerGal": 4.321,
+   "solidLbsPerMetricTon": 732,
+   "totalGallonspermetricTon": 231.5,
+   "gravity": 1.14444
+ },
+ {
+   "brix": 33.3,
+   "lbsPerGal": 9.529,
+   "solidLbsPerGal": 3.1734,
+   "kgPerGal": 4.322,
+   "solidLbsPerMetricTon": 734.2,
+   "totalGallonspermetricTon": 231.4,
+   "gravity": 1.14493
+ },
+ {
+   "brix": 33.4,
+   "lbsPerGal": 9.533,
+   "solidLbsPerGal": 3.1843,
+   "kgPerGal": 4.324,
+   "solidLbsPerMetricTon": 736.4,
+   "totalGallonspermetricTon": 231.3,
+   "gravity": 1.14542
+ },
+ {
+   "brix": 33.5,
+   "lbsPerGal": 9.538,
+   "solidLbsPerGal": 3.1952,
+   "kgPerGal": 4.326,
+   "solidLbsPerMetricTon": 738.5,
+   "totalGallonspermetricTon": 231.1,
+   "gravity": 1.14591
+ },
+ {
+   "brix": 33.6,
+   "lbsPerGal": 9.542,
+   "solidLbsPerGal": 3.2061,
+   "kgPerGal": 4.328,
+   "solidLbsPerMetricTon": 740.7,
+   "totalGallonspermetricTon": 231,
+   "gravity": 1.1464
+ },
+ {
+   "brix": 33.7,
+   "lbsPerGal": 9.546,
+   "solidLbsPerGal": 3.217,
+   "kgPerGal": 4.33,
+   "solidLbsPerMetricTon": 742.9,
+   "totalGallonspermetricTon": 230.9,
+   "gravity": 1.14689
+ },
+ {
+   "brix": 33.8,
+   "lbsPerGal": 9.55,
+   "solidLbsPerGal": 3.2279,
+   "kgPerGal": 4.332,
+   "solidLbsPerMetricTon": 745.2,
+   "totalGallonspermetricTon": 230.8,
+   "gravity": 1.14738
+ },
+ {
+   "brix": 33.9,
+   "lbsPerGal": 9.554,
+   "solidLbsPerGal": 3.2388,
+   "kgPerGal": 4.334,
+   "solidLbsPerMetricTon": 747.4,
+   "totalGallonspermetricTon": 230.8,
+   "gravity": 1.14787
+ },
+ {
+   "brix": 34,
+   "lbsPerGal": 9.558,
+   "solidLbsPerGal": 3.25,
+   "kgPerGal": 4.335,
+   "solidLbsPerMetricTon": 749.6,
+   "totalGallonspermetricTon": 230.7,
+   "gravity": 1.14836
+ },
+ {
+   "brix": 34.1,
+   "lbsPerGal": 9.562,
+   "solidLbsPerGal": 3.2607,
+   "kgPerGal": 4.337,
+   "solidLbsPerMetricTon": 751.8,
+   "totalGallonspermetricTon": 230.6,
+   "gravity": 1.14885
+ },
+ {
+   "brix": 34.2,
+   "lbsPerGal": 9.566,
+   "solidLbsPerGal": 3.2717,
+   "kgPerGal": 4.339,
+   "solidLbsPerMetricTon": 754,
+   "totalGallonspermetricTon": 230.5,
+   "gravity": 1.14934
+ },
+ {
+   "brix": 34.3,
+   "lbsPerGal": 9.57,
+   "solidLbsPerGal": 3.2827,
+   "kgPerGal": 4.341,
+   "solidLbsPerMetricTon": 756.2,
+   "totalGallonspermetricTon": 230.4,
+   "gravity": 1.14984
+ },
+ {
+   "brix": 34.4,
+   "lbsPerGal": 9.574,
+   "solidLbsPerGal": 3.2937,
+   "kgPerGal": 4.343,
+   "solidLbsPerMetricTon": 758.4,
+   "totalGallonspermetricTon": 230.3,
+   "gravity": 1.15033
+ },
+ {
+   "brix": 34.5,
+   "lbsPerGal": 9.579,
+   "solidLbsPerGal": 3.3047,
+   "kgPerGal": 4.345,
+   "solidLbsPerMetricTon": 760.6,
+   "totalGallonspermetricTon": 230.1,
+   "gravity": 1.15083
+ },
+ {
+   "brix": 34.6,
+   "lbsPerGal": 9.583,
+   "solidLbsPerGal": 3.3157,
+   "kgPerGal": 4.347,
+   "solidLbsPerMetricTon": 762.8,
+   "totalGallonspermetricTon": 230.1,
+   "gravity": 1.15132
+ },
+ {
+   "brix": 34.7,
+   "lbsPerGal": 9.587,
+   "solidLbsPerGal": 3.3267,
+   "kgPerGal": 4.349,
+   "solidLbsPerMetricTon": 765,
+   "totalGallonspermetricTon": 230,
+   "gravity": 1.15181
+ },
+ {
+   "brix": 34.8,
+   "lbsPerGal": 9.591,
+   "solidLbsPerGal": 3.3377,
+   "kgPerGal": 4.35,
+   "solidLbsPerMetricTon": 767.2,
+   "totalGallonspermetricTon": 229.9,
+   "gravity": 1.15231
+ },
+ {
+   "brix": 34.9,
+   "lbsPerGal": 9.595,
+   "solidLbsPerGal": 3.3487,
+   "kgPerGal": 4.352,
+   "solidLbsPerMetricTon": 769.4,
+   "totalGallonspermetricTon": 229.8,
+   "gravity": 1.1528
+ },
+ {
+   "brix": 35,
+   "lbsPerGal": 9.599,
+   "solidLbsPerGal": 3.36,
+   "kgPerGal": 4.354,
+   "solidLbsPerMetricTon": 771.7,
+   "totalGallonspermetricTon": 229.7,
+   "gravity": 1.1533
+ },
+ {
+   "brix": 35.1,
+   "lbsPerGal": 9.603,
+   "solidLbsPerGal": 3.3708,
+   "kgPerGal": 4.356,
+   "solidLbsPerMetricTon": 773.8,
+   "totalGallonspermetricTon": 229.6,
+   "gravity": 1.15379
+ },
+ {
+   "brix": 35.2,
+   "lbsPerGal": 9.607,
+   "solidLbsPerGal": 3.3818,
+   "kgPerGal": 4.358,
+   "solidLbsPerMetricTon": 776.1,
+   "totalGallonspermetricTon": 229.5,
+   "gravity": 1.15439
+ },
+ {
+   "brix": 35.3,
+   "lbsPerGal": 9.611,
+   "solidLbsPerGal": 3.3929,
+   "kgPerGal": 4.36,
+   "solidLbsPerMetricTon": 778.3,
+   "totalGallonspermetricTon": 229.4,
+   "gravity": 1.15479
+ },
+ {
+   "brix": 35.4,
+   "lbsPerGal": 9.615,
+   "solidLbsPerGal": 3.404,
+   "kgPerGal": 4.361,
+   "solidLbsPerMetricTon": 780.5,
+   "totalGallonspermetricTon": 229.3,
+   "gravity": 1.15528
+ },
+ {
+   "brix": 35.5,
+   "lbsPerGal": 9.62,
+   "solidLbsPerGal": 3.4151,
+   "kgPerGal": 4.364,
+   "solidLbsPerMetricTon": 782.6,
+   "totalGallonspermetricTon": 229.2,
+   "gravity": 1.15578
+ },
+ {
+   "brix": 35.6,
+   "lbsPerGal": 9.624,
+   "solidLbsPerGal": 3.4261,
+   "kgPerGal": 4.365,
+   "solidLbsPerMetricTon": 784.8,
+   "totalGallonspermetricTon": 229.1,
+   "gravity": 1.15628
+ },
+ {
+   "brix": 35.7,
+   "lbsPerGal": 9.628,
+   "solidLbsPerGal": 3.4372,
+   "kgPerGal": 4.367,
+   "solidLbsPerMetricTon": 787,
+   "totalGallonspermetricTon": 229,
+   "gravity": 1.15677
+ },
+ {
+   "brix": 35.8,
+   "lbsPerGal": 9.632,
+   "solidLbsPerGal": 3.4483,
+   "kgPerGal": 4.369,
+   "solidLbsPerMetricTon": 789.3,
+   "totalGallonspermetricTon": 228.9,
+   "gravity": 1.15727
+ },
+ {
+   "brix": 35.9,
+   "lbsPerGal": 9.636,
+   "solidLbsPerGal": 3.4594,
+   "kgPerGal": 4.371,
+   "solidLbsPerMetricTon": 791.5,
+   "totalGallonspermetricTon": 228.8,
+   "gravity": 1.15777
+ },
+ {
+   "brix": 36,
+   "lbsPerGal": 9.64,
+   "solidLbsPerGal": 3.47,
+   "kgPerGal": 4.373,
+   "solidLbsPerMetricTon": 793.6,
+   "totalGallonspermetricTon": 228.7,
+   "gravity": 1.15827
+ },
+ {
+   "brix": 36.1,
+   "lbsPerGal": 9.644,
+   "solidLbsPerGal": 3.4816,
+   "kgPerGal": 4.374,
+   "solidLbsPerMetricTon": 795.9,
+   "totalGallonspermetricTon": 228.6,
+   "gravity": 1.15877
+ },
+ {
+   "brix": 36.2,
+   "lbsPerGal": 9.648,
+   "solidLbsPerGal": 3.4928,
+   "kgPerGal": 4.376,
+   "solidLbsPerMetricTon": 798.1,
+   "totalGallonspermetricTon": 228.5,
+   "gravity": 1.15927
+ },
+ {
+   "brix": 36.3,
+   "lbsPerGal": 9.652,
+   "solidLbsPerGal": 3.504,
+   "kgPerGal": 4.378,
+   "solidLbsPerMetricTon": 800.3,
+   "totalGallonspermetricTon": 228.4,
+   "gravity": 1.15977
+ },
+ {
+   "brix": 36.4,
+   "lbsPerGal": 9.656,
+   "solidLbsPerGal": 3.5152,
+   "kgPerGal": 4.38,
+   "solidLbsPerMetricTon": 802.6,
+   "totalGallonspermetricTon": 228.3,
+   "gravity": 1.16027
+ },
+ {
+   "brix": 36.5,
+   "lbsPerGal": 9.661,
+   "solidLbsPerGal": 3.5263,
+   "kgPerGal": 4.382,
+   "solidLbsPerMetricTon": 804.7,
+   "totalGallonspermetricTon": 228.2,
+   "gravity": 1.16078
+ },
+ {
+   "brix": 36.6,
+   "lbsPerGal": 9.665,
+   "solidLbsPerGal": 3.5376,
+   "kgPerGal": 4.384,
+   "solidLbsPerMetricTon": 806.9,
+   "totalGallonspermetricTon": 228.1,
+   "gravity": 1.16128
+ },
+ {
+   "brix": 36.7,
+   "lbsPerGal": 9.67,
+   "solidLbsPerGal": 3.5488,
+   "kgPerGal": 4.386,
+   "solidLbsPerMetricTon": 809.1,
+   "totalGallonspermetricTon": 228,
+   "gravity": 1.16178
+ },
+ {
+   "brix": 36.8,
+   "lbsPerGal": 9.674,
+   "solidLbsPerGal": 3.56,
+   "kgPerGal": 4.388,
+   "solidLbsPerMetricTon": 811.3,
+   "totalGallonspermetricTon": 227.9,
+   "gravity": 1.16228
+ },
+ {
+   "brix": 36.9,
+   "lbsPerGal": 9.678,
+   "solidLbsPerGal": 3.5711,
+   "kgPerGal": 4.39,
+   "solidLbsPerMetricTon": 813.5,
+   "totalGallonspermetricTon": 227.8,
+   "gravity": 1.16278
+ },
+ {
+   "brix": 37,
+   "lbsPerGal": 9.682,
+   "solidLbsPerGal": 3.582,
+   "kgPerGal": 4.392,
+   "solidLbsPerMetricTon": 815.6,
+   "totalGallonspermetricTon": 227.7,
+   "gravity": 1.16329
+ },
+ {
+   "brix": 37.1,
+   "lbsPerGal": 9.686,
+   "solidLbsPerGal": 3.5936,
+   "kgPerGal": 4.394,
+   "solidLbsPerMetricTon": 817.9,
+   "totalGallonspermetricTon": 227.6,
+   "gravity": 1.16379
+ },
+ {
+   "brix": 37.2,
+   "lbsPerGal": 9.69,
+   "solidLbsPerGal": 3.6049,
+   "kgPerGal": 4.395,
+   "solidLbsPerMetricTon": 820.2,
+   "totalGallonspermetricTon": 227.5,
+   "gravity": 1.16429
+ },
+ {
+   "brix": 37.3,
+   "lbsPerGal": 9.695,
+   "solidLbsPerGal": 3.6162,
+   "kgPerGal": 4.398,
+   "solidLbsPerMetricTon": 822.3,
+   "totalGallonspermetricTon": 227.4,
+   "gravity": 1.1648
+ },
+ {
+   "brix": 37.4,
+   "lbsPerGal": 9.699,
+   "solidLbsPerGal": 3.6275,
+   "kgPerGal": 4.399,
+   "solidLbsPerMetricTon": 824.5,
+   "totalGallonspermetricTon": 227.3,
+   "gravity": 1.1653
+ },
+ {
+   "brix": 37.5,
+   "lbsPerGal": 9.703,
+   "solidLbsPerGal": 3.6388,
+   "kgPerGal": 4.401,
+   "solidLbsPerMetricTon": 826.8,
+   "totalGallonspermetricTon": 227.2,
+   "gravity": 1.16581
+ },
+ {
+   "brix": 37.6,
+   "lbsPerGal": 9.707,
+   "solidLbsPerGal": 3.65,
+   "kgPerGal": 4.403,
+   "solidLbsPerMetricTon": 829,
+   "totalGallonspermetricTon": 227.1,
+   "gravity": 1.16631
+ },
+ {
+   "brix": 37.7,
+   "lbsPerGal": 9.712,
+   "solidLbsPerGal": 3.6613,
+   "kgPerGal": 4.405,
+   "solidLbsPerMetricTon": 831.1,
+   "totalGallonspermetricTon": 227,
+   "gravity": 1.16681
+ },
+ {
+   "brix": 37.8,
+   "lbsPerGal": 9.716,
+   "solidLbsPerGal": 3.6726,
+   "kgPerGal": 4.407,
+   "solidLbsPerMetricTon": 833.3,
+   "totalGallonspermetricTon": 226.9,
+   "gravity": 1.16732
+ },
+ {
+   "brix": 37.9,
+   "lbsPerGal": 9.72,
+   "solidLbsPerGal": 3.6838,
+   "kgPerGal": 4.409,
+   "solidLbsPerMetricTon": 835.5,
+   "totalGallonspermetricTon": 226.8,
+   "gravity": 1.16782
+ },
+ {
+   "brix": 38,
+   "lbsPerGal": 9.724,
+   "solidLbsPerGal": 3.695,
+   "kgPerGal": 4.411,
+   "solidLbsPerMetricTon": 837.7,
+   "totalGallonspermetricTon": 226.7,
+   "gravity": 1.16833
+ },
+ {
+   "brix": 38.1,
+   "lbsPerGal": 9.728,
+   "solidLbsPerGal": 3.7064,
+   "kgPerGal": 4.413,
+   "solidLbsPerMetricTon": 840,
+   "totalGallonspermetricTon": 226.6,
+   "gravity": 1.16883
+ },
+ {
+   "brix": 38.2,
+   "lbsPerGal": 9.732,
+   "solidLbsPerGal": 3.7178,
+   "kgPerGal": 4.414,
+   "solidLbsPerMetricTon": 842.2,
+   "totalGallonspermetricTon": 226.5,
+   "gravity": 1.16934
+ },
+ {
+   "brix": 38.3,
+   "lbsPerGal": 9.737,
+   "solidLbsPerGal": 3.7292,
+   "kgPerGal": 4.417,
+   "solidLbsPerMetricTon": 844.3,
+   "totalGallonspermetricTon": 226.4,
+   "gravity": 1.16985
+ },
+ {
+   "brix": 38.4,
+   "lbsPerGal": 9.741,
+   "solidLbsPerGal": 3.7406,
+   "kgPerGal": 4.418,
+   "solidLbsPerMetricTon": 846.6,
+   "totalGallonspermetricTon": 226.3,
+   "gravity": 1.17036
+ },
+ {
+   "brix": 38.5,
+   "lbsPerGal": 9.745,
+   "solidLbsPerGal": 3.752,
+   "kgPerGal": 4.42,
+   "solidLbsPerMetricTon": 848.8,
+   "totalGallonspermetricTon": 226.2,
+   "gravity": 1.17087
+ },
+ {
+   "brix": 38.6,
+   "lbsPerGal": 9.749,
+   "solidLbsPerGal": 3.7633,
+   "kgPerGal": 4.422,
+   "solidLbsPerMetricTon": 851,
+   "totalGallonspermetricTon": 226.1,
+   "gravity": 1.17138
+ },
+ {
+   "brix": 38.7,
+   "lbsPerGal": 9.754,
+   "solidLbsPerGal": 3.7746,
+   "kgPerGal": 4.424,
+   "solidLbsPerMetricTon": 853.1,
+   "totalGallonspermetricTon": 226,
+   "gravity": 1.17189
+ },
+ {
+   "brix": 38.8,
+   "lbsPerGal": 9.758,
+   "solidLbsPerGal": 3.786,
+   "kgPerGal": 4.426,
+   "solidLbsPerMetricTon": 855.4,
+   "totalGallonspermetricTon": 225.9,
+   "gravity": 1.1724
+ },
+ {
+   "brix": 38.9,
+   "lbsPerGal": 9.762,
+   "solidLbsPerGal": 3.7974,
+   "kgPerGal": 4.428,
+   "solidLbsPerMetricTon": 857.6,
+   "totalGallonspermetricTon": 225.8,
+   "gravity": 1.17291
+ },
+ {
+   "brix": 39,
+   "lbsPerGal": 9.766,
+   "solidLbsPerGal": 3.809,
+   "kgPerGal": 4.43,
+   "solidLbsPerMetricTon": 859.9,
+   "totalGallonspermetricTon": 225.7,
+   "gravity": 1.17342
+ },
+ {
+   "brix": 39.1,
+   "lbsPerGal": 9.771,
+   "solidLbsPerGal": 3.8202,
+   "kgPerGal": 4.432,
+   "solidLbsPerMetricTon": 861.9,
+   "totalGallonspermetricTon": 225.6,
+   "gravity": 1.17393
+ },
+ {
+   "brix": 39.2,
+   "lbsPerGal": 9.775,
+   "solidLbsPerGal": 3.8317,
+   "kgPerGal": 4.434,
+   "solidLbsPerMetricTon": 864.2,
+   "totalGallonspermetricTon": 225.5,
+   "gravity": 1.17444
+ },
+ {
+   "brix": 39.3,
+   "lbsPerGal": 9.779,
+   "solidLbsPerGal": 3.8432,
+   "kgPerGal": 4.436,
+   "solidLbsPerMetricTon": 866.4,
+   "totalGallonspermetricTon": 225.4,
+   "gravity": 1.17495
+ },
+ {
+   "brix": 39.4,
+   "lbsPerGal": 9.783,
+   "solidLbsPerGal": 3.8547,
+   "kgPerGal": 4.438,
+   "solidLbsPerMetricTon": 868.7,
+   "totalGallonspermetricTon": 225.4,
+   "gravity": 1.17546
+ },
+ {
+   "brix": 39.5,
+   "lbsPerGal": 9.788,
+   "solidLbsPerGal": 3.8662,
+   "kgPerGal": 4.44,
+   "solidLbsPerMetricTon": 870.8,
+   "totalGallonspermetricTon": 225.2,
+   "gravity": 1.17598
+ },
+ {
+   "brix": 39.6,
+   "lbsPerGal": 9.792,
+   "solidLbsPerGal": 3.8777,
+   "kgPerGal": 4.442,
+   "solidLbsPerMetricTon": 873,
+   "totalGallonspermetricTon": 225.1,
+   "gravity": 1.17649
+ },
+ {
+   "brix": 39.7,
+   "lbsPerGal": 9.796,
+   "solidLbsPerGal": 3.8891,
+   "kgPerGal": 4.443,
+   "solidLbsPerMetricTon": 875.2,
+   "totalGallonspermetricTon": 225.1,
+   "gravity": 1.177
+ },
+ {
+   "brix": 39.8,
+   "lbsPerGal": 9.8,
+   "solidLbsPerGal": 3.9006,
+   "kgPerGal": 4.445,
+   "solidLbsPerMetricTon": 877.5,
+   "totalGallonspermetricTon": 225,
+   "gravity": 1.17751
+ },
+ {
+   "brix": 39.9,
+   "lbsPerGal": 9.805,
+   "solidLbsPerGal": 3.9121,
+   "kgPerGal": 4.448,
+   "solidLbsPerMetricTon": 879.6,
+   "totalGallonspermetricTon": 224.8,
+   "gravity": 1.17802
+ },
+ {
+   "brix": 40,
+   "lbsPerGal": 9.809,
+   "solidLbsPerGal": 3.924,
+   "kgPerGal": 4.449,
+   "solidLbsPerMetricTon": 881.9,
+   "totalGallonspermetricTon": 224.8,
+   "gravity": 1.17854
+ },
+ {
+   "brix": 40.1,
+   "lbsPerGal": 9.814,
+   "solidLbsPerGal": 3.9351,
+   "kgPerGal": 4.452,
+   "solidLbsPerMetricTon": 884,
+   "totalGallonspermetricTon": 224.6,
+   "gravity": 1.17905
+ },
+ {
+   "brix": 40.2,
+   "lbsPerGal": 9.818,
+   "solidLbsPerGal": 3.9467,
+   "kgPerGal": 4.453,
+   "solidLbsPerMetricTon": 886.2,
+   "totalGallonspermetricTon": 224.5,
+   "gravity": 1.17957
+ },
+ {
+   "brix": 40.3,
+   "lbsPerGal": 9.822,
+   "solidLbsPerGal": 3.9583,
+   "kgPerGal": 4.455,
+   "solidLbsPerMetricTon": 888.5,
+   "totalGallonspermetricTon": 224.5,
+   "gravity": 1.18008
+ },
+ {
+   "brix": 40.4,
+   "lbsPerGal": 9.826,
+   "solidLbsPerGal": 3.9699,
+   "kgPerGal": 4.457,
+   "solidLbsPerMetricTon": 890.7,
+   "totalGallonspermetricTon": 224.4,
+   "gravity": 1.1806
+ },
+ {
+   "brix": 40.5,
+   "lbsPerGal": 9.831,
+   "solidLbsPerGal": 3.9815,
+   "kgPerGal": 4.459,
+   "solidLbsPerMetricTon": 892.9,
+   "totalGallonspermetricTon": 224.2,
+   "gravity": 1.18111
+ },
+ {
+   "brix": 40.6,
+   "lbsPerGal": 9.835,
+   "solidLbsPerGal": 3.993,
+   "kgPerGal": 4.461,
+   "solidLbsPerMetricTon": 895.1,
+   "totalGallonspermetricTon": 224.2,
+   "gravity": 1.18163
+ },
+ {
+   "brix": 40.7,
+   "lbsPerGal": 9.839,
+   "solidLbsPerGal": 4.0046,
+   "kgPerGal": 4.463,
+   "solidLbsPerMetricTon": 897.3,
+   "totalGallonspermetricTon": 224.1,
+   "gravity": 1.18214
+ },
+ {
+   "brix": 40.8,
+   "lbsPerGal": 9.843,
+   "solidLbsPerGal": 4.0162,
+   "kgPerGal": 4.465,
+   "solidLbsPerMetricTon": 899.5,
+   "totalGallonspermetricTon": 224,
+   "gravity": 0.18266
+ },
+ {
+   "brix": 40.9,
+   "lbsPerGal": 9.848,
+   "solidLbsPerGal": 4.0277,
+   "kgPerGal": 4.467,
+   "solidLbsPerMetricTon": 901.7,
+   "totalGallonspermetricTon": 223.9,
+   "gravity": 1.18317
+ },
+ {
+   "brix": 41,
+   "lbsPerGal": 9.852,
+   "solidLbsPerGal": 4.039,
+   "kgPerGal": 4.469,
+   "solidLbsPerMetricTon": 903.8,
+   "totalGallonspermetricTon": 223.8,
+   "gravity": 1.18369
+ },
+ {
+   "brix": 41.1,
+   "lbsPerGal": 9.856,
+   "solidLbsPerGal": 4.0509,
+   "kgPerGal": 4.471,
+   "solidLbsPerMetricTon": 906.1,
+   "totalGallonspermetricTon": 223.7,
+   "gravity": 1.1842
+ },
+ {
+   "brix": 41.2,
+   "lbsPerGal": 9.861,
+   "solidLbsPerGal": 4.0626,
+   "kgPerGal": 4.473,
+   "solidLbsPerMetricTon": 908.3,
+   "totalGallonspermetricTon": 223.6,
+   "gravity": 1.18472
+ },
+ {
+   "brix": 41.3,
+   "lbsPerGal": 9.865,
+   "solidLbsPerGal": 4.0743,
+   "kgPerGal": 4.475,
+   "solidLbsPerMetricTon": 910.5,
+   "totalGallonspermetricTon": 223.5,
+   "gravity": 1.18525
+ },
+ {
+   "brix": 41.4,
+   "lbsPerGal": 9.869,
+   "solidLbsPerGal": 4.086,
+   "kgPerGal": 4.477,
+   "solidLbsPerMetricTon": 912.8,
+   "totalGallonspermetricTon": 223.4,
+   "gravity": 1.18576
+ },
+ {
+   "brix": 41.5,
+   "lbsPerGal": 9.874,
+   "solidLbsPerGal": 4.0977,
+   "kgPerGal": 4.479,
+   "solidLbsPerMetricTon": 914.9,
+   "totalGallonspermetricTon": 223.3,
+   "gravity": 1.18628
+ },
+ {
+   "brix": 41.6,
+   "lbsPerGal": 9.878,
+   "solidLbsPerGal": 4.1093,
+   "kgPerGal": 4.481,
+   "solidLbsPerMetricTon": 917.1,
+   "totalGallonspermetricTon": 223.2,
+   "gravity": 1.18679
+ },
+ {
+   "brix": 41.7,
+   "lbsPerGal": 9.882,
+   "solidLbsPerGal": 4.1209,
+   "kgPerGal": 4.482,
+   "solidLbsPerMetricTon": 919.3,
+   "totalGallonspermetricTon": 223.1,
+   "gravity": 1.18731
+ },
+ {
+   "brix": 41.8,
+   "lbsPerGal": 9.886,
+   "solidLbsPerGal": 4.1326,
+   "kgPerGal": 4.484,
+   "solidLbsPerMetricTon": 921.6,
+   "totalGallonspermetricTon": 223,
+   "gravity": 1.18783
+ },
+ {
+   "brix": 41.9,
+   "lbsPerGal": 9.891,
+   "solidLbsPerGal": 4.1442,
+   "kgPerGal": 4.487,
+   "solidLbsPerMetricTon": 923.7,
+   "totalGallonspermetricTon": 222.9,
+   "gravity": 1.18835
+ },
+ {
+   "brix": 42,
+   "lbsPerGal": 9.895,
+   "solidLbsPerGal": 4.156,
+   "kgPerGal": 4.488,
+   "solidLbsPerMetricTon": 926,
+   "totalGallonspermetricTon": 222.8,
+   "gravity": 1.18887
+ },
+ {
+   "brix": 42.1,
+   "lbsPerGal": 9.899,
+   "solidLbsPerGal": 4.1677,
+   "kgPerGal": 4.49,
+   "solidLbsPerMetricTon": 928.2,
+   "totalGallonspermetricTon": 222.7,
+   "gravity": 1.18939
+ },
+ {
+   "brix": 42.2,
+   "lbsPerGal": 9.904,
+   "solidLbsPerGal": 4.1795,
+   "kgPerGal": 4.492,
+   "solidLbsPerMetricTon": 930.3,
+   "totalGallonspermetricTon": 222.6,
+   "gravity": 1.18991
+ },
+ {
+   "brix": 42.3,
+   "lbsPerGal": 9.909,
+   "solidLbsPerGal": 4.1913,
+   "kgPerGal": 4.495,
+   "solidLbsPerMetricTon": 932.5,
+   "totalGallonspermetricTon": 222.5,
+   "gravity": 1.19043
+ },
+ {
+   "brix": 42.4,
+   "lbsPerGal": 9.913,
+   "solidLbsPerGal": 4.2031,
+   "kgPerGal": 4.497,
+   "solidLbsPerMetricTon": 934.7,
+   "totalGallonspermetricTon": 222.4,
+   "gravity": 1.19096
+ },
+ {
+   "brix": 42.5,
+   "lbsPerGal": 9.917,
+   "solidLbsPerGal": 4.2149,
+   "kgPerGal": 4.498,
+   "solidLbsPerMetricTon": 937,
+   "totalGallonspermetricTon": 222.3,
+   "gravity": 1.19148
+ },
+ {
+   "brix": 42.6,
+   "lbsPerGal": 9.921,
+   "solidLbsPerGal": 4.2266,
+   "kgPerGal": 4.5,
+   "solidLbsPerMetricTon": 939.2,
+   "totalGallonspermetricTon": 222.2,
+   "gravity": 1.192
+ },
+ {
+   "brix": 42.7,
+   "lbsPerGal": 9.926,
+   "solidLbsPerGal": 4.2384,
+   "kgPerGal": 4.502,
+   "solidLbsPerMetricTon": 941.4,
+   "totalGallonspermetricTon": 222.1,
+   "gravity": 1.19253
+ },
+ {
+   "brix": 42.8,
+   "lbsPerGal": 9.93,
+   "solidLbsPerGal": 4.2502,
+   "kgPerGal": 4.504,
+   "solidLbsPerMetricTon": 943.6,
+   "totalGallonspermetricTon": 222,
+   "gravity": 1.19305
+ },
+ {
+   "brix": 42.9,
+   "lbsPerGal": 9.935,
+   "solidLbsPerGal": 4.262,
+   "kgPerGal": 4.506,
+   "solidLbsPerMetricTon": 945.7,
+   "totalGallonspermetricTon": 221.9,
+   "gravity": 1.19357
+ },
+ {
+   "brix": 43,
+   "lbsPerGal": 9.939,
+   "solidLbsPerGal": 4.274,
+   "kgPerGal": 4.508,
+   "solidLbsPerMetricTon": 948,
+   "totalGallonspermetricTon": 221.8,
+   "gravity": 1.1941
+ },
+ {
+   "brix": 43.1,
+   "lbsPerGal": 9.943,
+   "solidLbsPerGal": 4.2856,
+   "kgPerGal": 4.51,
+   "solidLbsPerMetricTon": 950.2,
+   "totalGallonspermetricTon": 221.7,
+   "gravity": 1.19462
+ },
+ {
+   "brix": 43.2,
+   "lbsPerGal": 9.948,
+   "solidLbsPerGal": 4.2975,
+   "kgPerGal": 4.512,
+   "solidLbsPerMetricTon": 952.4,
+   "totalGallonspermetricTon": 221.6,
+   "gravity": 1.19515
+ },
+ {
+   "brix": 43.3,
+   "lbsPerGal": 9.952,
+   "solidLbsPerGal": 4.3094,
+   "kgPerGal": 4.514,
+   "solidLbsPerMetricTon": 954.6,
+   "totalGallonspermetricTon": 221.5,
+   "gravity": 1.19568
+ },
+ {
+   "brix": 43.4,
+   "lbsPerGal": 9.957,
+   "solidLbsPerGal": 4.3213,
+   "kgPerGal": 4.516,
+   "solidLbsPerMetricTon": 956.8,
+   "totalGallonspermetricTon": 221.4,
+   "gravity": 1.1962
+ },
+ {
+   "brix": 43.5,
+   "lbsPerGal": 9.961,
+   "solidLbsPerGal": 4.3332,
+   "kgPerGal": 4.518,
+   "solidLbsPerMetricTon": 959,
+   "totalGallonspermetricTon": 221.3,
+   "gravity": 1.19673
+ },
+ {
+   "brix": 43.6,
+   "lbsPerGal": 9.965,
+   "solidLbsPerGal": 4.345,
+   "kgPerGal": 4.52,
+   "solidLbsPerMetricTon": 961.3,
+   "totalGallonspermetricTon": 221.2,
+   "gravity": 1.19726
+ },
+ {
+   "brix": 43.7,
+   "lbsPerGal": 9.97,
+   "solidLbsPerGal": 4.3569,
+   "kgPerGal": 4.522,
+   "solidLbsPerMetricTon": 963.4,
+   "totalGallonspermetricTon": 221.1,
+   "gravity": 1.19778
+ },
+ {
+   "brix": 43.8,
+   "lbsPerGal": 9.974,
+   "solidLbsPerGal": 4.3688,
+   "kgPerGal": 4.524,
+   "solidLbsPerMetricTon": 965.7,
+   "totalGallonspermetricTon": 221,
+   "gravity": 1.19831
+ },
+ {
+   "brix": 43.9,
+   "lbsPerGal": 9.979,
+   "solidLbsPerGal": 4.3806,
+   "kgPerGal": 4.526,
+   "solidLbsPerMetricTon": 967.8,
+   "totalGallonspermetricTon": 220.9,
+   "gravity": 1.19884
+ },
+ {
+   "brix": 44,
+   "lbsPerGal": 9.983,
+   "solidLbsPerGal": 4.393,
+   "kgPerGal": 4.528,
+   "solidLbsPerMetricTon": 970.1,
+   "totalGallonspermetricTon": 220.8,
+   "gravity": 1.19937
+ },
+ {
+   "brix": 44.1,
+   "lbsPerGal": 9.987,
+   "solidLbsPerGal": 4.4045,
+   "kgPerGal": 4.53,
+   "solidLbsPerMetricTon": 972.3,
+   "totalGallonspermetricTon": 220.7,
+   "gravity": 1.1999
+ },
+ {
+   "brix": 44.2,
+   "lbsPerGal": 9.992,
+   "solidLbsPerGal": 4.4165,
+   "kgPerGal": 4.532,
+   "solidLbsPerMetricTon": 974.4,
+   "totalGallonspermetricTon": 220.6,
+   "gravity": 1.20043
+ },
+ {
+   "brix": 44.3,
+   "lbsPerGal": 9.996,
+   "solidLbsPerGal": 4.4284,
+   "kgPerGal": 4.534,
+   "solidLbsPerMetricTon": 976.7,
+   "totalGallonspermetricTon": 220.5,
+   "gravity": 1.20096
+ },
+ {
+   "brix": 44.4,
+   "lbsPerGal": 10.001,
+   "solidLbsPerGal": 4.4404,
+   "kgPerGal": 4.536,
+   "solidLbsPerMetricTon": 978.8,
+   "totalGallonspermetricTon": 220.4,
+   "gravity": 1.20149
+ },
+ {
+   "brix": 44.5,
+   "lbsPerGal": 10.005,
+   "solidLbsPerGal": 4.4524,
+   "kgPerGal": 4.538,
+   "solidLbsPerMetricTon": 981.1,
+   "totalGallonspermetricTon": 220.3,
+   "gravity": 1.20202
+ },
+ {
+   "brix": 44.6,
+   "lbsPerGal": 10.009,
+   "solidLbsPerGal": 4.4643,
+   "kgPerGal": 4.54,
+   "solidLbsPerMetricTon": 983.3,
+   "totalGallonspermetricTon": 220.3,
+   "gravity": 1.20255
+ },
+ {
+   "brix": 44.7,
+   "lbsPerGal": 10.014,
+   "solidLbsPerGal": 4.4762,
+   "kgPerGal": 4.542,
+   "solidLbsPerMetricTon": 985.4,
+   "totalGallonspermetricTon": 220.2,
+   "gravity": 1.20308
+ },
+ {
+   "brix": 44.8,
+   "lbsPerGal": 10.018,
+   "solidLbsPerGal": 4.4882,
+   "kgPerGal": 4.544,
+   "solidLbsPerMetricTon": 987.7,
+   "totalGallonspermetricTon": 220.1,
+   "gravity": 1.20361
+ },
+ {
+   "brix": 44.9,
+   "lbsPerGal": 10.023,
+   "solidLbsPerGal": 4.5002,
+   "kgPerGal": 4.546,
+   "solidLbsPerMetricTon": 989.8,
+   "totalGallonspermetricTon": 220,
+   "gravity": 1.2414
+ },
+ {
+   "brix": 45,
+   "lbsPerGal": 10.027,
+   "solidLbsPerGal": 4.512,
+   "kgPerGal": 4.548,
+   "solidLbsPerMetricTon": 992,
+   "totalGallonspermetricTon": 219.9,
+   "gravity": 1.20467
+ },
+ {
+   "brix": 45.1,
+   "lbsPerGal": 10.031,
+   "solidLbsPerGal": 4.5242,
+   "kgPerGal": 4.55,
+   "solidLbsPerMetricTon": 994.3,
+   "totalGallonspermetricTon": 219.8,
+   "gravity": 1.2052
+ },
+ {
+   "brix": 45.2,
+   "lbsPerGal": 10.036,
+   "solidLbsPerGal": 4.5363,
+   "kgPerGal": 4.552,
+   "solidLbsPerMetricTon": 996.5,
+   "totalGallonspermetricTon": 219.7,
+   "gravity": 1.20573
+ },
+ {
+   "brix": 45.3,
+   "lbsPerGal": 10.04,
+   "solidLbsPerGal": 4.5483,
+   "kgPerGal": 4.554,
+   "solidLbsPerMetricTon": 998.7,
+   "totalGallonspermetricTon": 219.6,
+   "gravity": 1.20627
+ },
+ {
+   "brix": 45.4,
+   "lbsPerGal": 10.045,
+   "solidLbsPerGal": 4.5604,
+   "kgPerGal": 4.556,
+   "solidLbsPerMetricTon": 1000.9,
+   "totalGallonspermetricTon": 219.5,
+   "gravity": 1.2068
+ },
+ {
+   "brix": 45.5,
+   "lbsPerGal": 10.049,
+   "solidLbsPerGal": 4.5725,
+   "kgPerGal": 4.558,
+   "solidLbsPerMetricTon": 1003.1,
+   "totalGallonspermetricTon": 219.4,
+   "gravity": 1.20734
+ },
+ {
+   "brix": 45.6,
+   "lbsPerGal": 10.153,
+   "solidLbsPerGal": 4.5845,
+   "kgPerGal": 4.605,
+   "solidLbsPerMetricTon": 995.5,
+   "totalGallonspermetricTon": 217.1,
+   "gravity": 1.20787
+ },
+ {
+   "brix": 45.7,
+   "lbsPerGal": 10.058,
+   "solidLbsPerGal": 4.5965,
+   "kgPerGal": 4.562,
+   "solidLbsPerMetricTon": 1007.5,
+   "totalGallonspermetricTon": 219.2,
+   "gravity": 1.2084
+ },
+ {
+   "brix": 45.8,
+   "lbsPerGal": 10.062,
+   "solidLbsPerGal": 4.6086,
+   "kgPerGal": 4.564,
+   "solidLbsPerMetricTon": 1009.8,
+   "totalGallonspermetricTon": 219.1,
+   "gravity": 1.20894
+ },
+ {
+   "brix": 45.9,
+   "lbsPerGal": 10.067,
+   "solidLbsPerGal": 4.6207,
+   "kgPerGal": 4.566,
+   "solidLbsPerMetricTon": 1011.9,
+   "totalGallonspermetricTon": 219,
+   "gravity": 1.20947
+ },
+ {
+   "brix": 46,
+   "lbsPerGal": 10.071,
+   "solidLbsPerGal": 4.633,
+   "kgPerGal": 4.568,
+   "solidLbsPerMetricTon": 1014.2,
+   "totalGallonspermetricTon": 218.9,
+   "gravity": 1.21001
+ },
+ {
+   "brix": 46.1,
+   "lbsPerGal": 10.075,
+   "solidLbsPerGal": 4.6448,
+   "kgPerGal": 4.57,
+   "solidLbsPerMetricTon": 1016.4,
+   "totalGallonspermetricTon": 218.8,
+   "gravity": 1.21054
+ },
+ {
+   "brix": 46.2,
+   "lbsPerGal": 10.08,
+   "solidLbsPerGal": 4.657,
+   "kgPerGal": 4.572,
+   "solidLbsPerMetricTon": 1018.5,
+   "totalGallonspermetricTon": 218.7,
+   "gravity": 1.21108
+ },
+ {
+   "brix": 46.3,
+   "lbsPerGal": 10.084,
+   "solidLbsPerGal": 4.6692,
+   "kgPerGal": 4.574,
+   "solidLbsPerMetricTon": 1020.8,
+   "totalGallonspermetricTon": 218.6,
+   "gravity": 1.21162
+ },
+ {
+   "brix": 46.4,
+   "lbsPerGal": 10.089,
+   "solidLbsPerGal": 4.6814,
+   "kgPerGal": 4.576,
+   "solidLbsPerMetricTon": 1023,
+   "totalGallonspermetricTon": 218.5,
+   "gravity": 1.21216
+ },
+ {
+   "brix": 46.5,
+   "lbsPerGal": 10.094,
+   "solidLbsPerGal": 4.6936,
+   "kgPerGal": 4.579,
+   "solidLbsPerMetricTon": 1025.1,
+   "totalGallonspermetricTon": 218.4,
+   "gravity": 1.2127
+ },
+ {
+   "brix": 46.6,
+   "lbsPerGal": 10.098,
+   "solidLbsPerGal": 4.7058,
+   "kgPerGal": 4.58,
+   "solidLbsPerMetricTon": 1027.4,
+   "totalGallonspermetricTon": 218.3,
+   "gravity": 1.21323
+ },
+ {
+   "brix": 46.7,
+   "lbsPerGal": 10.103,
+   "solidLbsPerGal": 4.718,
+   "kgPerGal": 4.583,
+   "solidLbsPerMetricTon": 1029.5,
+   "totalGallonspermetricTon": 218.2,
+   "gravity": 1.21377
+ },
+ {
+   "brix": 46.8,
+   "lbsPerGal": 10.107,
+   "solidLbsPerGal": 4.7302,
+   "kgPerGal": 4.585,
+   "solidLbsPerMetricTon": 1031.8,
+   "totalGallonspermetricTon": 218.1,
+   "gravity": 1.21431
+ },
+ {
+   "brix": 46.9,
+   "lbsPerGal": 10.112,
+   "solidLbsPerGal": 4.7423,
+   "kgPerGal": 4.587,
+   "solidLbsPerMetricTon": 1033.9,
+   "totalGallonspermetricTon": 218,
+   "gravity": 1.21485
+ },
+ {
+   "brix": 47,
+   "lbsPerGal": 10.116,
+   "solidLbsPerGal": 4.755,
+   "kgPerGal": 4.589,
+   "solidLbsPerMetricTon": 1036.3,
+   "totalGallonspermetricTon": 217.9,
+   "gravity": 1.21539
+ },
+ {
+   "brix": 47.1,
+   "lbsPerGal": 10.12,
+   "solidLbsPerGal": 4.7668,
+   "kgPerGal": 4.59,
+   "solidLbsPerMetricTon": 1038.4,
+   "totalGallonspermetricTon": 217.8,
+   "gravity": 1.21593
+ },
+ {
+   "brix": 47.2,
+   "lbsPerGal": 10.125,
+   "solidLbsPerGal": 4.7791,
+   "kgPerGal": 4.593,
+   "solidLbsPerMetricTon": 1040.6,
+   "totalGallonspermetricTon": 217.7,
+   "gravity": 1.21647
+ },
+ {
+   "brix": 47.3,
+   "lbsPerGal": 10.129,
+   "solidLbsPerGal": 4.7913,
+   "kgPerGal": 4.594,
+   "solidLbsPerMetricTon": 1042.8,
+   "totalGallonspermetricTon": 217.7,
+   "gravity": 1.21701
+ },
+ {
+   "brix": 47.4,
+   "lbsPerGal": 10.134,
+   "solidLbsPerGal": 4.8036,
+   "kgPerGal": 4.597,
+   "solidLbsPerMetricTon": 1045,
+   "totalGallonspermetricTon": 217.5,
+   "gravity": 1.21755
+ },
+ {
+   "brix": 47.5,
+   "lbsPerGal": 10.139,
+   "solidLbsPerGal": 4.8159,
+   "kgPerGal": 4.599,
+   "solidLbsPerMetricTon": 1047.2,
+   "totalGallonspermetricTon": 217.4,
+   "gravity": 1.21809
+ },
+ {
+   "brix": 47.6,
+   "lbsPerGal": 10.143,
+   "solidLbsPerGal": 4.8282,
+   "kgPerGal": 4.601,
+   "solidLbsPerMetricTon": 1049.4,
+   "totalGallonspermetricTon": 217.4,
+   "gravity": 1.21863
+ },
+ {
+   "brix": 47.7,
+   "lbsPerGal": 10.148,
+   "solidLbsPerGal": 4.8404,
+   "kgPerGal": 4.603,
+   "solidLbsPerMetricTon": 1051.6,
+   "totalGallonspermetricTon": 217.2,
+   "gravity": 1.21917
+ },
+ {
+   "brix": 47.8,
+   "lbsPerGal": 10.152,
+   "solidLbsPerGal": 4.8527,
+   "kgPerGal": 4.605,
+   "solidLbsPerMetricTon": 1053.8,
+   "totalGallonspermetricTon": 217.2,
+   "gravity": 1.21971
+ },
+ {
+   "brix": 47.9,
+   "lbsPerGal": 10.157,
+   "solidLbsPerGal": 4.865,
+   "kgPerGal": 4.607,
+   "solidLbsPerMetricTon": 1056,
+   "totalGallonspermetricTon": 217.1,
+   "gravity": 1.22025
+ },
+ {
+   "brix": 48,
+   "lbsPerGal": 10.161,
+   "solidLbsPerGal": 4.877,
+   "kgPerGal": 4.609,
+   "solidLbsPerMetricTon": 1058.1,
+   "totalGallonspermetricTon": 217,
+   "gravity": 1.2208
+ },
+ {
+   "brix": 48.1,
+   "lbsPerGal": 10.165,
+   "solidLbsPerGal": 4.8897,
+   "kgPerGal": 4.611,
+   "solidLbsPerMetricTon": 1060.5,
+   "totalGallonspermetricTon": 216.9,
+   "gravity": 1.22134
+ },
+ {
+   "brix": 48.2,
+   "lbsPerGal": 10.17,
+   "solidLbsPerGal": 4.9021,
+   "kgPerGal": 4.613,
+   "solidLbsPerMetricTon": 1062.7,
+   "totalGallonspermetricTon": 216.8,
+   "gravity": 1.22189
+ },
+ {
+   "brix": 48.3,
+   "lbsPerGal": 10.174,
+   "solidLbsPerGal": 4.9145,
+   "kgPerGal": 4.615,
+   "solidLbsPerMetricTon": 1064.9,
+   "totalGallonspermetricTon": 216.7,
+   "gravity": 1.22243
+ },
+ {
+   "brix": 48.4,
+   "lbsPerGal": 10.179,
+   "solidLbsPerGal": 4.9269,
+   "kgPerGal": 4.617,
+   "solidLbsPerMetricTon": 1067.1,
+   "totalGallonspermetricTon": 216.6,
+   "gravity": 1.22298
+ },
+ {
+   "brix": 48.5,
+   "lbsPerGal": 10.184,
+   "solidLbsPerGal": 4.9394,
+   "kgPerGal": 4.619,
+   "solidLbsPerMetricTon": 1069.3,
+   "totalGallonspermetricTon": 216.5,
+   "gravity": 1.22353
+ },
+ {
+   "brix": 48.6,
+   "lbsPerGal": 10.189,
+   "solidLbsPerGal": 4.9518,
+   "kgPerGal": 4.622,
+   "solidLbsPerMetricTon": 1071.4,
+   "totalGallonspermetricTon": 216.4,
+   "gravity": 1.22407
+ },
+ {
+   "brix": 48.7,
+   "lbsPerGal": 10.194,
+   "solidLbsPerGal": 4.9642,
+   "kgPerGal": 4.624,
+   "solidLbsPerMetricTon": 1073.6,
+   "totalGallonspermetricTon": 216.3,
+   "gravity": 1.22462
+ },
+ {
+   "brix": 48.8,
+   "lbsPerGal": 10.198,
+   "solidLbsPerGal": 4.9766,
+   "kgPerGal": 4.626,
+   "solidLbsPerMetricTon": 1075.8,
+   "totalGallonspermetricTon": 216.2,
+   "gravity": 1.22516
+ },
+ {
+   "brix": 48.9,
+   "lbsPerGal": 10.203,
+   "solidLbsPerGal": 4.989,
+   "kgPerGal": 4.628,
+   "solidLbsPerMetricTon": 1078,
+   "totalGallonspermetricTon": 216.1,
+   "gravity": 1.22571
+ },
+ {
+   "brix": 49,
+   "lbsPerGal": 10.207,
+   "solidLbsPerGal": 5.001,
+   "kgPerGal": 4.63,
+   "solidLbsPerMetricTon": 1080.2,
+   "totalGallonspermetricTon": 216,
+   "gravity": 1.22626
+ },
+ {
+   "brix": 49.1,
+   "lbsPerGal": 10.211,
+   "solidLbsPerGal": 5.0138,
+   "kgPerGal": 4.632,
+   "solidLbsPerMetricTon": 1082.5,
+   "totalGallonspermetricTon": 215.9,
+   "gravity": 1.2268
+ },
+ {
+   "brix": 49.2,
+   "lbsPerGal": 10.216,
+   "solidLbsPerGal": 5.0263,
+   "kgPerGal": 4.634,
+   "solidLbsPerMetricTon": 1084.7,
+   "totalGallonspermetricTon": 215.8,
+   "gravity": 1.22735
+ },
+ {
+   "brix": 49.3,
+   "lbsPerGal": 10.22,
+   "solidLbsPerGal": 5.0388,
+   "kgPerGal": 4.636,
+   "solidLbsPerMetricTon": 1086.9,
+   "totalGallonspermetricTon": 215.7,
+   "gravity": 1.2279
+ },
+ {
+   "brix": 49.4,
+   "lbsPerGal": 10.225,
+   "solidLbsPerGal": 5.0513,
+   "kgPerGal": 4.638,
+   "solidLbsPerMetricTon": 1089.1,
+   "totalGallonspermetricTon": 215.6,
+   "gravity": 1.22845
+ },
+ {
+   "brix": 49.5,
+   "lbsPerGal": 10.23,
+   "solidLbsPerGal": 5.0638,
+   "kgPerGal": 4.64,
+   "solidLbsPerMetricTon": 1091.3,
+   "totalGallonspermetricTon": 215.5,
+   "gravity": 1.229
+ },
+ {
+   "brix": 49.6,
+   "lbsPerGal": 10.234,
+   "solidLbsPerGal": 5.0762,
+   "kgPerGal": 4.642,
+   "solidLbsPerMetricTon": 1093.5,
+   "totalGallonspermetricTon": 215.4,
+   "gravity": 1.22955
+ },
+ {
+   "brix": 49.7,
+   "lbsPerGal": 10.239,
+   "solidLbsPerGal": 5.0886,
+   "kgPerGal": 4.644,
+   "solidLbsPerMetricTon": 1095.6,
+   "totalGallonspermetricTon": 215.3,
+   "gravity": 1.2301
+ },
+ {
+   "brix": 49.8,
+   "lbsPerGal": 10.243,
+   "solidLbsPerGal": 5.1011,
+   "kgPerGal": 4.646,
+   "solidLbsPerMetricTon": 1097.9,
+   "totalGallonspermetricTon": 215.2,
+   "gravity": 1.23065
+ },
+ {
+   "brix": 49.9,
+   "lbsPerGal": 10.248,
+   "solidLbsPerGal": 5.1135,
+   "kgPerGal": 4.648,
+   "solidLbsPerMetricTon": 1100,
+   "totalGallonspermetricTon": 215.1,
+   "gravity": 1.2312
+ },
+ {
+   "brix": 50,
+   "lbsPerGal": 10.252,
+   "solidLbsPerGal": 5.126,
+   "kgPerGal": 4.65,
+   "solidLbsPerMetricTon": 1102.3,
+   "totalGallonspermetricTon": 215,
+   "gravity": 1.23175
+ },
+ {
+   "brix": 50.1,
+   "lbsPerGal": 10.256,
+   "solidLbsPerGal": 5.1386,
+   "kgPerGal": 4.652,
+   "solidLbsPerMetricTon": 1104.6,
+   "totalGallonspermetricTon": 215,
+   "gravity": 1.2323
+ },
+ {
+   "brix": 50.2,
+   "lbsPerGal": 10.261,
+   "solidLbsPerGal": 5.1513,
+   "kgPerGal": 4.654,
+   "solidLbsPerMetricTon": 1106.8,
+   "totalGallonspermetricTon": 214.9,
+   "gravity": 1.23285
+ },
+ {
+   "brix": 50.3,
+   "lbsPerGal": 10.266,
+   "solidLbsPerGal": 5.164,
+   "kgPerGal": 4.657,
+   "solidLbsPerMetricTon": 1109,
+   "totalGallonspermetricTon": 214.7,
+   "gravity": 1.2334
+ },
+ {
+   "brix": 50.4,
+   "lbsPerGal": 10.271,
+   "solidLbsPerGal": 5.1766,
+   "kgPerGal": 4.659,
+   "solidLbsPerMetricTon": 1111.1,
+   "totalGallonspermetricTon": 214.6,
+   "gravity": 1.23396
+ },
+ {
+   "brix": 50.5,
+   "lbsPerGal": 10.276,
+   "solidLbsPerGal": 5.1893,
+   "kgPerGal": 4.661,
+   "solidLbsPerMetricTon": 1113.3,
+   "totalGallonspermetricTon": 214.5,
+   "gravity": 1.23451
+ },
+ {
+   "brix": 50.6,
+   "lbsPerGal": 10.28,
+   "solidLbsPerGal": 5.2018,
+   "kgPerGal": 4.663,
+   "solidLbsPerMetricTon": 1115.6,
+   "totalGallonspermetricTon": 214.5,
+   "gravity": 1.23506
+ },
+ {
+   "brix": 50.7,
+   "lbsPerGal": 10.285,
+   "solidLbsPerGal": 5.2145,
+   "kgPerGal": 4.665,
+   "solidLbsPerMetricTon": 1117.7,
+   "totalGallonspermetricTon": 214.4,
+   "gravity": 1.23562
+ },
+ {
+   "brix": 50.8,
+   "lbsPerGal": 10.29,
+   "solidLbsPerGal": 5.2272,
+   "kgPerGal": 4.668,
+   "solidLbsPerMetricTon": 1119.9,
+   "totalGallonspermetricTon": 214.2,
+   "gravity": 1.23617
+ },
+ {
+   "brix": 50.9,
+   "lbsPerGal": 10.295,
+   "solidLbsPerGal": 5.2398,
+   "kgPerGal": 4.67,
+   "solidLbsPerMetricTon": 1122.1,
+   "totalGallonspermetricTon": 214.1,
+   "gravity": 1.23672
+ },
+ {
+   "brix": 51,
+   "lbsPerGal": 10.299,
+   "solidLbsPerGal": 5.252,
+   "kgPerGal": 4.672,
+   "solidLbsPerMetricTon": 1124.2,
+   "totalGallonspermetricTon": 214.1,
+   "gravity": 1.23728
+ },
+ {
+   "brix": 51.1,
+   "lbsPerGal": 10.303,
+   "solidLbsPerGal": 5.2651,
+   "kgPerGal": 4.673,
+   "solidLbsPerMetricTon": 1126.6,
+   "totalGallonspermetricTon": 214,
+   "gravity": 1.23783
+ },
+ {
+   "brix": 51.2,
+   "lbsPerGal": 10.308,
+   "solidLbsPerGal": 5.2777,
+   "kgPerGal": 4.676,
+   "solidLbsPerMetricTon": 1128.8,
+   "totalGallonspermetricTon": 213.9,
+   "gravity": 1.23839
+ },
+ {
+   "brix": 51.3,
+   "lbsPerGal": 10.312,
+   "solidLbsPerGal": 5.2903,
+   "kgPerGal": 4.677,
+   "solidLbsPerMetricTon": 1131,
+   "totalGallonspermetricTon": 213.8,
+   "gravity": 1.23894
+ },
+ {
+   "brix": 51.4,
+   "lbsPerGal": 10.317,
+   "solidLbsPerGal": 5.303,
+   "kgPerGal": 4.68,
+   "solidLbsPerMetricTon": 1133.2,
+   "totalGallonspermetricTon": 213.7,
+   "gravity": 1.2395
+ },
+ {
+   "brix": 51.5,
+   "lbsPerGal": 10.322,
+   "solidLbsPerGal": 5.3158,
+   "kgPerGal": 4.682,
+   "solidLbsPerMetricTon": 1135.4,
+   "totalGallonspermetricTon": 213.6,
+   "gravity": 1.24006
+ },
+ {
+   "brix": 51.6,
+   "lbsPerGal": 10.327,
+   "solidLbsPerGal": 5.3287,
+   "kgPerGal": 4.684,
+   "solidLbsPerMetricTon": 1137.6,
+   "totalGallonspermetricTon": 213.5,
+   "gravity": 1.24061
+ },
+ {
+   "brix": 51.7,
+   "lbsPerGal": 10.332,
+   "solidLbsPerGal": 5.3416,
+   "kgPerGal": 4.687,
+   "solidLbsPerMetricTon": 1139.8,
+   "totalGallonspermetricTon": 213.4,
+   "gravity": 1.24117
+ },
+ {
+   "brix": 51.8,
+   "lbsPerGal": 10.336,
+   "solidLbsPerGal": 5.354,
+   "kgPerGal": 4.688,
+   "solidLbsPerMetricTon": 1142,
+   "totalGallonspermetricTon": 213.3,
+   "gravity": 1.24172
+ },
+ {
+   "brix": 51.9,
+   "lbsPerGal": 10.341,
+   "solidLbsPerGal": 5.367,
+   "kgPerGal": 4.691,
+   "solidLbsPerMetricTon": 1144.2,
+   "totalGallonspermetricTon": 213.2,
+   "gravity": 1.24228
+ },
+ {
+   "brix": 52,
+   "lbsPerGal": 10.345,
+   "solidLbsPerGal": 5.379,
+   "kgPerGal": 4.692,
+   "solidLbsPerMetricTon": 1146.3,
+   "totalGallonspermetricTon": 213.1,
+   "gravity": 1.24284
+ },
+ {
+   "brix": 52.1,
+   "lbsPerGal": 10.349,
+   "solidLbsPerGal": 5.3922,
+   "kgPerGal": 4.694,
+   "solidLbsPerMetricTon": 1148.7,
+   "totalGallonspermetricTon": 213,
+   "gravity": 1.2434
+ },
+ {
+   "brix": 52.2,
+   "lbsPerGal": 10.354,
+   "solidLbsPerGal": 5.4051,
+   "kgPerGal": 4.697,
+   "solidLbsPerMetricTon": 1150.9,
+   "totalGallonspermetricTon": 212.9,
+   "gravity": 1.24396
+ },
+ {
+   "brix": 52.3,
+   "lbsPerGal": 10.359,
+   "solidLbsPerGal": 5.4179,
+   "kgPerGal": 4.699,
+   "solidLbsPerMetricTon": 1153,
+   "totalGallonspermetricTon": 212.8,
+   "gravity": 1.24452
+ },
+ {
+   "brix": 52.4,
+   "lbsPerGal": 10.364,
+   "solidLbsPerGal": 5.4307,
+   "kgPerGal": 4.701,
+   "solidLbsPerMetricTon": 1155.2,
+   "totalGallonspermetricTon": 212.7,
+   "gravity": 1.24508
+ },
+ {
+   "brix": 52.5,
+   "lbsPerGal": 10.368,
+   "solidLbsPerGal": 5.4436,
+   "kgPerGal": 4.703,
+   "solidLbsPerMetricTon": 1157.5,
+   "totalGallonspermetricTon": 212.6,
+   "gravity": 1.24564
+ },
+ {
+   "brix": 52.6,
+   "lbsPerGal": 10.373,
+   "solidLbsPerGal": 5.4564,
+   "kgPerGal": 4.705,
+   "solidLbsPerMetricTon": 1159.7,
+   "totalGallonspermetricTon": 212.5,
+   "gravity": 1.2462
+ },
+ {
+   "brix": 52.7,
+   "lbsPerGal": 10.378,
+   "solidLbsPerGal": 5.4692,
+   "kgPerGal": 4.707,
+   "solidLbsPerMetricTon": 1161.8,
+   "totalGallonspermetricTon": 212.4,
+   "gravity": 1.24676
+ },
+ {
+   "brix": 52.8,
+   "lbsPerGal": 10.383,
+   "solidLbsPerGal": 5.4822,
+   "kgPerGal": 4.71,
+   "solidLbsPerMetricTon": 1164,
+   "totalGallonspermetricTon": 212.3,
+   "gravity": 1.24732
+ },
+ {
+   "brix": 52.9,
+   "lbsPerGal": 10.388,
+   "solidLbsPerGal": 5.4949,
+   "kgPerGal": 4.712,
+   "solidLbsPerMetricTon": 1166.2,
+   "totalGallonspermetricTon": 212.2,
+   "gravity": 1.24788
+ },
+ {
+   "brix": 53,
+   "lbsPerGal": 10.392,
+   "solidLbsPerGal": 5.508,
+   "kgPerGal": 4.714,
+   "solidLbsPerMetricTon": 1168.5,
+   "totalGallonspermetricTon": 212.1,
+   "gravity": 1.24845
+ },
+ {
+   "brix": 53.1,
+   "lbsPerGal": 10.396,
+   "solidLbsPerGal": 5.5203,
+   "kgPerGal": 4.716,
+   "solidLbsPerMetricTon": 1170.6,
+   "totalGallonspermetricTon": 212.1,
+   "gravity": 1.24901
+ },
+ {
+   "brix": 53.2,
+   "lbsPerGal": 10.401,
+   "solidLbsPerGal": 5.5333,
+   "kgPerGal": 4.718,
+   "solidLbsPerMetricTon": 1172.8,
+   "totalGallonspermetricTon": 212,
+   "gravity": 1.24957
+ },
+ {
+   "brix": 53.3,
+   "lbsPerGal": 10.406,
+   "solidLbsPerGal": 5.5464,
+   "kgPerGal": 4.72,
+   "solidLbsPerMetricTon": 1175.1,
+   "totalGallonspermetricTon": 211.9,
+   "gravity": 1.25014
+ },
+ {
+   "brix": 53.4,
+   "lbsPerGal": 10.411,
+   "solidLbsPerGal": 5.5595,
+   "kgPerGal": 4.722,
+   "solidLbsPerMetricTon": 1177.3,
+   "totalGallonspermetricTon": 211.8,
+   "gravity": 1.2507
+ },
+ {
+   "brix": 53.5,
+   "lbsPerGal": 10.416,
+   "solidLbsPerGal": 5.5724,
+   "kgPerGal": 4.725,
+   "solidLbsPerMetricTon": 1179.4,
+   "totalGallonspermetricTon": 211.7,
+   "gravity": 1.25127
+ },
+ {
+   "brix": 53.6,
+   "lbsPerGal": 10.42,
+   "solidLbsPerGal": 5.5853,
+   "kgPerGal": 4.726,
+   "solidLbsPerMetricTon": 1181.7,
+   "totalGallonspermetricTon": 211.6,
+   "gravity": 1.25183
+ },
+ {
+   "brix": 53.7,
+   "lbsPerGal": 10.425,
+   "solidLbsPerGal": 5.5982,
+   "kgPerGal": 4.729,
+   "solidLbsPerMetricTon": 1183.9,
+   "totalGallonspermetricTon": 211.5,
+   "gravity": 1.25239
+ },
+ {
+   "brix": 53.8,
+   "lbsPerGal": 10.43,
+   "solidLbsPerGal": 5.6113,
+   "kgPerGal": 4.731,
+   "solidLbsPerMetricTon": 1186.1,
+   "totalGallonspermetricTon": 211.4,
+   "gravity": 1.25296
+ },
+ {
+   "brix": 53.9,
+   "lbsPerGal": 10.435,
+   "solidLbsPerGal": 5.6242,
+   "kgPerGal": 4.733,
+   "solidLbsPerMetricTon": 1188.2,
+   "totalGallonspermetricTon": 211.3,
+   "gravity": 1.25352
+ },
+ {
+   "brix": 54,
+   "lbsPerGal": 10.439,
+   "solidLbsPerGal": 5.637,
+   "kgPerGal": 4.735,
+   "solidLbsPerMetricTon": 1190.5,
+   "totalGallonspermetricTon": 211.2,
+   "gravity": 1.25409
+ },
+ {
+   "brix": 54.1,
+   "lbsPerGal": 10.443,
+   "solidLbsPerGal": 5.6501,
+   "kgPerGal": 4.737,
+   "solidLbsPerMetricTon": 1192.8,
+   "totalGallonspermetricTon": 211.1,
+   "gravity": 1.25465
+ },
+ {
+   "brix": 54.2,
+   "lbsPerGal": 10.448,
+   "solidLbsPerGal": 5.6631,
+   "kgPerGal": 4.739,
+   "solidLbsPerMetricTon": 1195,
+   "totalGallonspermetricTon": 211,
+   "gravity": 1.25522
+ },
+ {
+   "brix": 54.3,
+   "lbsPerGal": 10.453,
+   "solidLbsPerGal": 5.676,
+   "kgPerGal": 4.741,
+   "solidLbsPerMetricTon": 1197.1,
+   "totalGallonspermetricTon": 210.9,
+   "gravity": 1.25579
+ },
+ {
+   "brix": 54.4,
+   "lbsPerGal": 10.458,
+   "solidLbsPerGal": 5.692,
+   "kgPerGal": 4.744,
+   "solidLbsPerMetricTon": 1199.9,
+   "totalGallonspermetricTon": 210.8,
+   "gravity": 1.25636
+ },
+ {
+   "brix": 54.5,
+   "lbsPerGal": 10.463,
+   "solidLbsPerGal": 5.7022,
+   "kgPerGal": 4.746,
+   "solidLbsPerMetricTon": 1201.5,
+   "totalGallonspermetricTon": 210.7,
+   "gravity": 1.25693
+ },
+ {
+   "brix": 54.6,
+   "lbsPerGal": 10.467,
+   "solidLbsPerGal": 5.7152,
+   "kgPerGal": 4.748,
+   "solidLbsPerMetricTon": 1203.8,
+   "totalGallonspermetricTon": 210.6,
+   "gravity": 1.25749
+ },
+ {
+   "brix": 54.7,
+   "lbsPerGal": 10.472,
+   "solidLbsPerGal": 5.7282,
+   "kgPerGal": 4.75,
+   "solidLbsPerMetricTon": 1205.9,
+   "totalGallonspermetricTon": 210.5,
+   "gravity": 1.25806
+ },
+ {
+   "brix": 54.8,
+   "lbsPerGal": 10.477,
+   "solidLbsPerGal": 5.7414,
+   "kgPerGal": 4.752,
+   "solidLbsPerMetricTon": 1208.1,
+   "totalGallonspermetricTon": 210.4,
+   "gravity": 1.25863
+ },
+ {
+   "brix": 54.9,
+   "lbsPerGal": 10.482,
+   "solidLbsPerGal": 5.7546,
+   "kgPerGal": 4.755,
+   "solidLbsPerMetricTon": 1210.3,
+   "totalGallonspermetricTon": 210.3,
+   "gravity": 1.2592
+ },
+ {
+   "brix": 55,
+   "lbsPerGal": 10.486,
+   "solidLbsPerGal": 5.767,
+   "kgPerGal": 4.756,
+   "solidLbsPerMetricTon": 1212.5,
+   "totalGallonspermetricTon": 210.2,
+   "gravity": 1.25977
+ },
+ {
+   "brix": 55.1,
+   "lbsPerGal": 10.491,
+   "solidLbsPerGal": 5.7805,
+   "kgPerGal": 4.759,
+   "solidLbsPerMetricTon": 1214.7,
+   "totalGallonspermetricTon": 210.1,
+   "gravity": 1.26034
+ },
+ {
+   "brix": 55.2,
+   "lbsPerGal": 10.496,
+   "solidLbsPerGal": 5.7937,
+   "kgPerGal": 4.761,
+   "solidLbsPerMetricTon": 1216.9,
+   "totalGallonspermetricTon": 210,
+   "gravity": 1.26091
+ },
+ {
+   "brix": 55.3,
+   "lbsPerGal": 10.5,
+   "solidLbsPerGal": 5.8068,
+   "kgPerGal": 4.763,
+   "solidLbsPerMetricTon": 1219.2,
+   "totalGallonspermetricTon": 210,
+   "gravity": 1.26148
+ },
+ {
+   "brix": 55.4,
+   "lbsPerGal": 10.505,
+   "solidLbsPerGal": 5.82,
+   "kgPerGal": 4.765,
+   "solidLbsPerMetricTon": 1221.4,
+   "totalGallonspermetricTon": 209.9,
+   "gravity": 1.26205
+ },
+ {
+   "brix": 55.5,
+   "lbsPerGal": 10.51,
+   "solidLbsPerGal": 5.8332,
+   "kgPerGal": 4.767,
+   "solidLbsPerMetricTon": 1223.6,
+   "totalGallonspermetricTon": 209.8,
+   "gravity": 1.26263
+ },
+ {
+   "brix": 55.6,
+   "lbsPerGal": 10.515,
+   "solidLbsPerGal": 5.8463,
+   "kgPerGal": 4.77,
+   "solidLbsPerMetricTon": 1225.7,
+   "totalGallonspermetricTon": 209.7,
+   "gravity": 1.2632
+ },
+ {
+   "brix": 55.7,
+   "lbsPerGal": 10.52,
+   "solidLbsPerGal": 5.8595,
+   "kgPerGal": 4.772,
+   "solidLbsPerMetricTon": 1227.9,
+   "totalGallonspermetricTon": 209.6,
+   "gravity": 1.26377
+ },
+ {
+   "brix": 55.8,
+   "lbsPerGal": 10.524,
+   "solidLbsPerGal": 5.8727,
+   "kgPerGal": 4.774,
+   "solidLbsPerMetricTon": 1230.2,
+   "totalGallonspermetricTon": 209.5,
+   "gravity": 1.26434
+ },
+ {
+   "brix": 55.9,
+   "lbsPerGal": 10.529,
+   "solidLbsPerGal": 5.8858,
+   "kgPerGal": 4.776,
+   "solidLbsPerMetricTon": 1232.4,
+   "totalGallonspermetricTon": 209.4,
+   "gravity": 1.26491
+ },
+ {
+   "brix": 56,
+   "lbsPerGal": 10.534,
+   "solidLbsPerGal": 5.899,
+   "kgPerGal": 4.778,
+   "solidLbsPerMetricTon": 1234.6,
+   "totalGallonspermetricTon": 209.3,
+   "gravity": 1.26549
+ },
+ {
+   "brix": 56.1,
+   "lbsPerGal": 10.538,
+   "solidLbsPerGal": 5.9122,
+   "kgPerGal": 4.78,
+   "solidLbsPerMetricTon": 1236.9,
+   "totalGallonspermetricTon": 209.2,
+   "gravity": 1.26606
+ },
+ {
+   "brix": 56.2,
+   "lbsPerGal": 10.543,
+   "solidLbsPerGal": 5.9255,
+   "kgPerGal": 4.782,
+   "solidLbsPerMetricTon": 1239.1,
+   "totalGallonspermetricTon": 209.1,
+   "gravity": 1.26664
+ },
+ {
+   "brix": 56.3,
+   "lbsPerGal": 10.548,
+   "solidLbsPerGal": 5.9387,
+   "kgPerGal": 4.785,
+   "solidLbsPerMetricTon": 1241.2,
+   "totalGallonspermetricTon": 209,
+   "gravity": 1.26721
+ },
+ {
+   "brix": 56.4,
+   "lbsPerGal": 10.553,
+   "solidLbsPerGal": 5.9519,
+   "kgPerGal": 4.787,
+   "solidLbsPerMetricTon": 1243.4,
+   "totalGallonspermetricTon": 208.9,
+   "gravity": 1.26779
+ },
+ {
+   "brix": 56.5,
+   "lbsPerGal": 10.558,
+   "solidLbsPerGal": 5.9651,
+   "kgPerGal": 4.789,
+   "solidLbsPerMetricTon": 1245.6,
+   "totalGallonspermetricTon": 208.8,
+   "gravity": 1.26836
+ },
+ {
+   "brix": 56.6,
+   "lbsPerGal": 10.562,
+   "solidLbsPerGal": 5.9783,
+   "kgPerGal": 4.791,
+   "solidLbsPerMetricTon": 1247.8,
+   "totalGallonspermetricTon": 208.7,
+   "gravity": 1.26894
+ },
+ {
+   "brix": 56.7,
+   "lbsPerGal": 10.567,
+   "solidLbsPerGal": 5.9915,
+   "kgPerGal": 4.793,
+   "solidLbsPerMetricTon": 1250,
+   "totalGallonspermetricTon": 208.6,
+   "gravity": 1.26951
+ },
+ {
+   "brix": 56.8,
+   "lbsPerGal": 10.572,
+   "solidLbsPerGal": 6.0047,
+   "kgPerGal": 4.795,
+   "solidLbsPerMetricTon": 1252.2,
+   "totalGallonspermetricTon": 208.5,
+   "gravity": 1.27009
+ },
+ {
+   "brix": 56.9,
+   "lbsPerGal": 10.577,
+   "solidLbsPerGal": 6.0179,
+   "kgPerGal": 4.798,
+   "solidLbsPerMetricTon": 1254.3,
+   "totalGallonspermetricTon": 208.4,
+   "gravity": 1.27066
+ },
+ {
+   "brix": 57,
+   "lbsPerGal": 10.581,
+   "solidLbsPerGal": 6.031,
+   "kgPerGal": 4.8,
+   "solidLbsPerMetricTon": 1256.6,
+   "totalGallonspermetricTon": 208.4,
+   "gravity": 1.27124
+ },
+ {
+   "brix": 57.1,
+   "lbsPerGal": 10.586,
+   "solidLbsPerGal": 6.0446,
+   "kgPerGal": 4.802,
+   "solidLbsPerMetricTon": 1258.8,
+   "totalGallonspermetricTon": 208.3,
+   "gravity": 1.27182
+ },
+ {
+   "brix": 57.2,
+   "lbsPerGal": 10.591,
+   "solidLbsPerGal": 6.058,
+   "kgPerGal": 4.804,
+   "solidLbsPerMetricTon": 1261,
+   "totalGallonspermetricTon": 208.2,
+   "gravity": 1.2724
+ },
+ {
+   "brix": 57.3,
+   "lbsPerGal": 10.596,
+   "solidLbsPerGal": 6.0714,
+   "kgPerGal": 4.806,
+   "solidLbsPerMetricTon": 1263.2,
+   "totalGallonspermetricTon": 208.1,
+   "gravity": 1.27298
+ },
+ {
+   "brix": 57.4,
+   "lbsPerGal": 10.601,
+   "solidLbsPerGal": 6.0849,
+   "kgPerGal": 4.809,
+   "solidLbsPerMetricTon": 1265.4,
+   "totalGallonspermetricTon": 208,
+   "gravity": 1.27356
+ },
+ {
+   "brix": 57.5,
+   "lbsPerGal": 10.606,
+   "solidLbsPerGal": 6.0983,
+   "kgPerGal": 4.811,
+   "solidLbsPerMetricTon": 1267.6,
+   "totalGallonspermetricTon": 207.9,
+   "gravity": 1.27414
+ },
+ {
+   "brix": 57.6,
+   "lbsPerGal": 10.61,
+   "solidLbsPerGal": 6.1117,
+   "kgPerGal": 4.813,
+   "solidLbsPerMetricTon": 1269.9,
+   "totalGallonspermetricTon": 207.8,
+   "gravity": 1.27472
+ },
+ {
+   "brix": 57.7,
+   "lbsPerGal": 10.615,
+   "solidLbsPerGal": 6.1251,
+   "kgPerGal": 4.815,
+   "solidLbsPerMetricTon": 1272.1,
+   "totalGallonspermetricTon": 207.7,
+   "gravity": 1.2753
+ },
+ {
+   "brix": 57.8,
+   "lbsPerGal": 10.62,
+   "solidLbsPerGal": 6.1386,
+   "kgPerGal": 4.817,
+   "solidLbsPerMetricTon": 1274.3,
+   "totalGallonspermetricTon": 207.6,
+   "gravity": 1.27588
+ },
+ {
+   "brix": 57.9,
+   "lbsPerGal": 10.625,
+   "solidLbsPerGal": 6.152,
+   "kgPerGal": 4.819,
+   "solidLbsPerMetricTon": 1276.5,
+   "totalGallonspermetricTon": 207.5,
+   "gravity": 1.27646
+ },
+ {
+   "brix": 58,
+   "lbsPerGal": 10.63,
+   "solidLbsPerGal": 6.165,
+   "kgPerGal": 4.822,
+   "solidLbsPerMetricTon": 1278.6,
+   "totalGallonspermetricTon": 207.4,
+   "gravity": 1.27704
+ },
+ {
+   "brix": 58.1,
+   "lbsPerGal": 10.635,
+   "solidLbsPerGal": 6.1788,
+   "kgPerGal": 4.824,
+   "solidLbsPerMetricTon": 1280.8,
+   "totalGallonspermetricTon": 207.3,
+   "gravity": 1.27762
+ },
+ {
+   "brix": 58.2,
+   "lbsPerGal": 10.64,
+   "solidLbsPerGal": 6.1923,
+   "kgPerGal": 4.826,
+   "solidLbsPerMetricTon": 1283,
+   "totalGallonspermetricTon": 207.2,
+   "gravity": 1.2782
+ },
+ {
+   "brix": 58.3,
+   "lbsPerGal": 10.644,
+   "solidLbsPerGal": 6.2058,
+   "kgPerGal": 4.828,
+   "solidLbsPerMetricTon": 1285.4,
+   "totalGallonspermetricTon": 207.1,
+   "gravity": 1.27878
+ },
+ {
+   "brix": 58.4,
+   "lbsPerGal": 10.649,
+   "solidLbsPerGal": 6.2193,
+   "kgPerGal": 4.83,
+   "solidLbsPerMetricTon": 1287.5,
+   "totalGallonspermetricTon": 207,
+   "gravity": 1.27937
+ },
+ {
+   "brix": 58.5,
+   "lbsPerGal": 10.654,
+   "solidLbsPerGal": 6.2328,
+   "kgPerGal": 4.833,
+   "solidLbsPerMetricTon": 1289.7,
+   "totalGallonspermetricTon": 206.9,
+   "gravity": 1.27995
+ },
+ {
+   "brix": 58.6,
+   "lbsPerGal": 10.659,
+   "solidLbsPerGal": 6.2462,
+   "kgPerGal": 4.835,
+   "solidLbsPerMetricTon": 1291.9,
+   "totalGallonspermetricTon": 206.8,
+   "gravity": 1.28053
+ },
+ {
+   "brix": 58.7,
+   "lbsPerGal": 10.664,
+   "solidLbsPerGal": 6.2596,
+   "kgPerGal": 4.837,
+   "solidLbsPerMetricTon": 1294.1,
+   "totalGallonspermetricTon": 206.7,
+   "gravity": 1.28112
+ },
+ {
+   "brix": 58.8,
+   "lbsPerGal": 10.668,
+   "solidLbsPerGal": 6.2731,
+   "kgPerGal": 4.839,
+   "solidLbsPerMetricTon": 1296.4,
+   "totalGallonspermetricTon": 206.7,
+   "gravity": 1.2817
+ },
+ {
+   "brix": 58.9,
+   "lbsPerGal": 10.673,
+   "solidLbsPerGal": 6.2865,
+   "kgPerGal": 4.841,
+   "solidLbsPerMetricTon": 1298.5,
+   "totalGallonspermetricTon": 206.6,
+   "gravity": 1.28228
+ },
+ {
+   "brix": 59,
+   "lbsPerGal": 10.678,
+   "solidLbsPerGal": 6.3,
+   "kgPerGal": 4.844,
+   "solidLbsPerMetricTon": 1300.7,
+   "totalGallonspermetricTon": 206.5,
+   "gravity": 1.28287
+ },
+ {
+   "brix": 59.1,
+   "lbsPerGal": 10.683,
+   "solidLbsPerGal": 6.3136,
+   "kgPerGal": 4.846,
+   "solidLbsPerMetricTon": 1302.9,
+   "totalGallonspermetricTon": 206.4,
+   "gravity": 1.28345
+ },
+ {
+   "brix": 59.2,
+   "lbsPerGal": 10.688,
+   "solidLbsPerGal": 6.3273,
+   "kgPerGal": 4.848,
+   "solidLbsPerMetricTon": 1305.1,
+   "totalGallonspermetricTon": 206.3,
+   "gravity": 1.28404
+ },
+ {
+   "brix": 59.3,
+   "lbsPerGal": 10.693,
+   "solidLbsPerGal": 6.3409,
+   "kgPerGal": 4.85,
+   "solidLbsPerMetricTon": 1307.3,
+   "totalGallonspermetricTon": 206.2,
+   "gravity": 1.28463
+ },
+ {
+   "brix": 59.4,
+   "lbsPerGal": 10.698,
+   "solidLbsPerGal": 6.3545,
+   "kgPerGal": 4.853,
+   "solidLbsPerMetricTon": 1309.5,
+   "totalGallonspermetricTon": 206.1,
+   "gravity": 1.28521
+ },
+ {
+   "brix": 59.5,
+   "lbsPerGal": 10.703,
+   "solidLbsPerGal": 6.3681,
+   "kgPerGal": 4.855,
+   "solidLbsPerMetricTon": 1311.7,
+   "totalGallonspermetricTon": 206,
+   "gravity": 1.2858
+ },
+ {
+   "brix": 59.6,
+   "lbsPerGal": 10.707,
+   "solidLbsPerGal": 6.3817,
+   "kgPerGal": 4.857,
+   "solidLbsPerMetricTon": 1314,
+   "totalGallonspermetricTon": 205.9,
+   "gravity": 1.28639
+ },
+ {
+   "brix": 59.7,
+   "lbsPerGal": 10.712,
+   "solidLbsPerGal": 6.3953,
+   "kgPerGal": 4.859,
+   "solidLbsPerMetricTon": 1316.2,
+   "totalGallonspermetricTon": 205.8,
+   "gravity": 1.28697
+ },
+ {
+   "brix": 59.8,
+   "lbsPerGal": 10.717,
+   "solidLbsPerGal": 6.409,
+   "kgPerGal": 4.861,
+   "solidLbsPerMetricTon": 1318.4,
+   "totalGallonspermetricTon": 205.7,
+   "gravity": 1.28786
+ },
+ {
+   "brix": 59.9,
+   "lbsPerGal": 10.722,
+   "solidLbsPerGal": 6.4226,
+   "kgPerGal": 4.863,
+   "solidLbsPerMetricTon": 1320.6,
+   "totalGallonspermetricTon": 205.6,
+   "gravity": 1.28815
+ },
+ {
+   "brix": 60,
+   "lbsPerGal": 10.727,
+   "solidLbsPerGal": 6.436,
+   "kgPerGal": 4.866,
+   "solidLbsPerMetricTon": 1322.7,
+   "totalGallonspermetricTon": 205.5,
+   "gravity": 1.28874
+ },
+ {
+   "brix": 60.1,
+   "lbsPerGal": 10.732,
+   "solidLbsPerGal": 6.45,
+   "kgPerGal": 4.868,
+   "solidLbsPerMetricTon": 1325,
+   "totalGallonspermetricTon": 205.4,
+   "gravity": 1.28933
+ },
+ {
+   "brix": 60.2,
+   "lbsPerGal": 10.737,
+   "solidLbsPerGal": 6.4638,
+   "kgPerGal": 4.87,
+   "solidLbsPerMetricTon": 1327.2,
+   "totalGallonspermetricTon": 205.3,
+   "gravity": 1.28992
+ },
+ {
+   "brix": 60.3,
+   "lbsPerGal": 10.742,
+   "solidLbsPerGal": 6.4775,
+   "kgPerGal": 4.873,
+   "solidLbsPerMetricTon": 1329.4,
+   "totalGallonspermetricTon": 205.2,
+   "gravity": 1.29051
+ },
+ {
+   "brix": 60.4,
+   "lbsPerGal": 10.747,
+   "solidLbsPerGal": 6.4913,
+   "kgPerGal": 4.875,
+   "solidLbsPerMetricTon": 1331.6,
+   "totalGallonspermetricTon": 205.1,
+   "gravity": 1.2911
+ },
+ {
+   "brix": 60.5,
+   "lbsPerGal": 10.752,
+   "solidLbsPerGal": 6.5051,
+   "kgPerGal": 4.877,
+   "solidLbsPerMetricTon": 1333.8,
+   "totalGallonspermetricTon": 205,
+   "gravity": 1.29169
+ },
+ {
+   "brix": 60.6,
+   "lbsPerGal": 10.757,
+   "solidLbsPerGal": 6.5189,
+   "kgPerGal": 4.879,
+   "solidLbsPerMetricTon": 1336,
+   "totalGallonspermetricTon": 204.9,
+   "gravity": 1.29228
+ },
+ {
+   "brix": 60.7,
+   "lbsPerGal": 10.762,
+   "solidLbsPerGal": 6.5326,
+   "kgPerGal": 4.882,
+   "solidLbsPerMetricTon": 1338.2,
+   "totalGallonspermetricTon": 204.9,
+   "gravity": 1.29287
+ },
+ {
+   "brix": 60.8,
+   "lbsPerGal": 10.767,
+   "solidLbsPerGal": 6.5464,
+   "kgPerGal": 4.884,
+   "solidLbsPerMetricTon": 1340.4,
+   "totalGallonspermetricTon": 204.8,
+   "gravity": 1.29346
+ },
+ {
+   "brix": 60.9,
+   "lbsPerGal": 10.772,
+   "solidLbsPerGal": 6.5602,
+   "kgPerGal": 4.886,
+   "solidLbsPerMetricTon": 1342.6,
+   "totalGallonspermetricTon": 204.7,
+   "gravity": 1.29405
+ },
+ {
+   "brix": 61,
+   "lbsPerGal": 10.777,
+   "solidLbsPerGal": 6.574,
+   "kgPerGal": 4.888,
+   "solidLbsPerMetricTon": 1344.8,
+   "totalGallonspermetricTon": 204.6,
+   "gravity": 1.29465
+ },
+ {
+   "brix": 61.1,
+   "lbsPerGal": 10.782,
+   "solidLbsPerGal": 6.5878,
+   "kgPerGal": 4.891,
+   "solidLbsPerMetricTon": 1347,
+   "totalGallonspermetricTon": 204.5,
+   "gravity": 1.29524
+ },
+ {
+   "brix": 61.2,
+   "lbsPerGal": 10.787,
+   "solidLbsPerGal": 6.6016,
+   "kgPerGal": 4.893,
+   "solidLbsPerMetricTon": 1349.2,
+   "totalGallonspermetricTon": 204.4,
+   "gravity": 1.29584
+ },
+ {
+   "brix": 61.3,
+   "lbsPerGal": 10.792,
+   "solidLbsPerGal": 6.6154,
+   "kgPerGal": 4.895,
+   "solidLbsPerMetricTon": 1351.4,
+   "totalGallonspermetricTon": 204.3,
+   "gravity": 1.29643
+ },
+ {
+   "brix": 61.4,
+   "lbsPerGal": 10.797,
+   "solidLbsPerGal": 6.6292,
+   "kgPerGal": 4.897,
+   "solidLbsPerMetricTon": 1353.6,
+   "totalGallonspermetricTon": 204.2,
+   "gravity": 1.29703
+ },
+ {
+   "brix": 61.5,
+   "lbsPerGal": 10.802,
+   "solidLbsPerGal": 6.6431,
+   "kgPerGal": 4.9,
+   "solidLbsPerMetricTon": 1355.8,
+   "totalGallonspermetricTon": 204.1,
+   "gravity": 1.29762
+ },
+ {
+   "brix": 61.6,
+   "lbsPerGal": 10.806,
+   "solidLbsPerGal": 6.6569,
+   "kgPerGal": 4.902,
+   "solidLbsPerMetricTon": 1358.1,
+   "totalGallonspermetricTon": 204,
+   "gravity": 1.29822
+ },
+ {
+   "brix": 61.7,
+   "lbsPerGal": 10.811,
+   "solidLbsPerGal": 6.6707,
+   "kgPerGal": 4.904,
+   "solidLbsPerMetricTon": 1360.3,
+   "totalGallonspermetricTon": 203.9,
+   "gravity": 1.29881
+ },
+ {
+   "brix": 61.8,
+   "lbsPerGal": 10.816,
+   "solidLbsPerGal": 6.6845,
+   "kgPerGal": 4.906,
+   "solidLbsPerMetricTon": 1362.5,
+   "totalGallonspermetricTon": 203.8,
+   "gravity": 1.29941
+ },
+ {
+   "brix": 61.9,
+   "lbsPerGal": 10.821,
+   "solidLbsPerGal": 6.6983,
+   "kgPerGal": 4.908,
+   "solidLbsPerMetricTon": 1364.7,
+   "totalGallonspermetricTon": 203.7,
+   "gravity": 1.3
+ },
+ {
+   "brix": 62,
+   "lbsPerGal": 10.826,
+   "solidLbsPerGal": 6.712,
+   "kgPerGal": 4.911,
+   "solidLbsPerMetricTon": 1366.8,
+   "totalGallonspermetricTon": 203.6,
+   "gravity": 1.3006
+ },
+ {
+   "brix": 62.1,
+   "lbsPerGal": 10.831,
+   "solidLbsPerGal": 6.7261,
+   "kgPerGal": 4.913,
+   "solidLbsPerMetricTon": 1369.1,
+   "totalGallonspermetricTon": 203.5,
+   "gravity": 1.30119
+ },
+ {
+   "brix": 62.2,
+   "lbsPerGal": 10.836,
+   "solidLbsPerGal": 6.7401,
+   "kgPerGal": 4.915,
+   "solidLbsPerMetricTon": 1371.3,
+   "totalGallonspermetricTon": 203.5,
+   "gravity": 1.30179
+ },
+ {
+   "brix": 62.3,
+   "lbsPerGal": 10.841,
+   "solidLbsPerGal": 6.754,
+   "kgPerGal": 4.917,
+   "solidLbsPerMetricTon": 1373.5,
+   "totalGallonspermetricTon": 203.4,
+   "gravity": 1.30239
+ },
+ {
+   "brix": 62.4,
+   "lbsPerGal": 10.846,
+   "solidLbsPerGal": 6.768,
+   "kgPerGal": 4.92,
+   "solidLbsPerMetricTon": 1375.7,
+   "totalGallonspermetricTon": 203.3,
+   "gravity": 1.30299
+ },
+ {
+   "brix": 62.5,
+   "lbsPerGal": 10.851,
+   "solidLbsPerGal": 6.782,
+   "kgPerGal": 4.922,
+   "solidLbsPerMetricTon": 1377.9,
+   "totalGallonspermetricTon": 203.2,
+   "gravity": 1.30359
+ },
+ {
+   "brix": 62.6,
+   "lbsPerGal": 10.856,
+   "solidLbsPerGal": 6.796,
+   "kgPerGal": 4.924,
+   "solidLbsPerMetricTon": 1380.1,
+   "totalGallonspermetricTon": 203.1,
+   "gravity": 1.30418
+ },
+ {
+   "brix": 62.7,
+   "lbsPerGal": 10.861,
+   "solidLbsPerGal": 6.8099,
+   "kgPerGal": 4.927,
+   "solidLbsPerMetricTon": 1382.3,
+   "totalGallonspermetricTon": 203,
+   "gravity": 1.30478
+ },
+ {
+   "brix": 62.8,
+   "lbsPerGal": 10.866,
+   "solidLbsPerGal": 6.8239,
+   "kgPerGal": 4.929,
+   "solidLbsPerMetricTon": 1384.5,
+   "totalGallonspermetricTon": 202.9,
+   "gravity": 1.30538
+ },
+ {
+   "brix": 62.9,
+   "lbsPerGal": 10.871,
+   "solidLbsPerGal": 6.8379,
+   "kgPerGal": 4.931,
+   "solidLbsPerMetricTon": 1386.7,
+   "totalGallonspermetricTon": 202.8,
+   "gravity": 1.30598
+ },
+ {
+   "brix": 63,
+   "lbsPerGal": 10.876,
+   "solidLbsPerGal": 6.852,
+   "kgPerGal": 4.933,
+   "solidLbsPerMetricTon": 1388.9,
+   "totalGallonspermetricTon": 202.7,
+   "gravity": 1.30658
+ },
+ {
+   "brix": 63.1,
+   "lbsPerGal": 10.881,
+   "solidLbsPerGal": 6.8659,
+   "kgPerGal": 4.936,
+   "solidLbsPerMetricTon": 1391.1,
+   "totalGallonspermetricTon": 202.6,
+   "gravity": 1.30718
+ },
+ {
+   "brix": 63.2,
+   "lbsPerGal": 10.886,
+   "solidLbsPerGal": 6.88,
+   "kgPerGal": 4.938,
+   "solidLbsPerMetricTon": 1393.3,
+   "totalGallonspermetricTon": 202.5,
+   "gravity": 1.30778
+ },
+ {
+   "brix": 63.3,
+   "lbsPerGal": 10.891,
+   "solidLbsPerGal": 6.8941,
+   "kgPerGal": 4.94,
+   "solidLbsPerMetricTon": 1395.5,
+   "totalGallonspermetricTon": 202.4,
+   "gravity": 1.30838
+ },
+ {
+   "brix": 63.4,
+   "lbsPerGal": 10.896,
+   "solidLbsPerGal": 6.9082,
+   "kgPerGal": 4.942,
+   "solidLbsPerMetricTon": 1397.7,
+   "totalGallonspermetricTon": 202.3,
+   "gravity": 1.30899
+ },
+ {
+   "brix": 63.5,
+   "lbsPerGal": 10.901,
+   "solidLbsPerGal": 6.9223,
+   "kgPerGal": 4.945,
+   "solidLbsPerMetricTon": 1400,
+   "totalGallonspermetricTon": 202.2,
+   "gravity": 1.30959
+ },
+ {
+   "brix": 63.6,
+   "lbsPerGal": 10.906,
+   "solidLbsPerGal": 6.9363,
+   "kgPerGal": 4.947,
+   "solidLbsPerMetricTon": 1402.1,
+   "totalGallonspermetricTon": 202.1,
+   "gravity": 1.31019
+ },
+ {
+   "brix": 63.7,
+   "lbsPerGal": 10.911,
+   "solidLbsPerGal": 6.9504,
+   "kgPerGal": 4.949,
+   "solidLbsPerMetricTon": 1404.3,
+   "totalGallonspermetricTon": 202.1,
+   "gravity": 1.3108
+ },
+ {
+   "brix": 63.8,
+   "lbsPerGal": 10.916,
+   "solidLbsPerGal": 6.9645,
+   "kgPerGal": 4.951,
+   "solidLbsPerMetricTon": 1406.6,
+   "totalGallonspermetricTon": 202,
+   "gravity": 1.3114
+ },
+ {
+   "brix": 63.9,
+   "lbsPerGal": 10.921,
+   "solidLbsPerGal": 6.9785,
+   "kgPerGal": 4.954,
+   "solidLbsPerMetricTon": 1408.7,
+   "totalGallonspermetricTon": 201.9,
+   "gravity": 1.312
+ },
+ {
+   "brix": 64,
+   "lbsPerGal": 10.926,
+   "solidLbsPerGal": 6.993,
+   "kgPerGal": 4.956,
+   "solidLbsPerMetricTon": 1411,
+   "totalGallonspermetricTon": 201.8,
+   "gravity": 1.31261
+ },
+ {
+   "brix": 64.1,
+   "lbsPerGal": 10.931,
+   "solidLbsPerGal": 7.0068,
+   "kgPerGal": 4.958,
+   "solidLbsPerMetricTon": 1413.2,
+   "totalGallonspermetricTon": 201.7,
+   "gravity": 1.31321
+ },
+ {
+   "brix": 64.2,
+   "lbsPerGal": 10.936,
+   "solidLbsPerGal": 7.0211,
+   "kgPerGal": 4.961,
+   "solidLbsPerMetricTon": 1415.4,
+   "totalGallonspermetricTon": 201.6,
+   "gravity": 1.31382
+ },
+ {
+   "brix": 64.3,
+   "lbsPerGal": 10.941,
+   "solidLbsPerGal": 7.0353,
+   "kgPerGal": 4.963,
+   "solidLbsPerMetricTon": 1417.6,
+   "totalGallonspermetricTon": 201.5,
+   "gravity": 1.31442
+ },
+ {
+   "brix": 64.4,
+   "lbsPerGal": 10.946,
+   "solidLbsPerGal": 7.0496,
+   "kgPerGal": 4.965,
+   "solidLbsPerMetricTon": 1419.8,
+   "totalGallonspermetricTon": 201.4,
+   "gravity": 1.31503
+ },
+ {
+   "brix": 64.5,
+   "lbsPerGal": 10.952,
+   "solidLbsPerGal": 7.0639,
+   "kgPerGal": 4.968,
+   "solidLbsPerMetricTon": 1421.9,
+   "totalGallonspermetricTon": 201.3,
+   "gravity": 1.31564
+ },
+ {
+   "brix": 64.6,
+   "lbsPerGal": 10.957,
+   "solidLbsPerGal": 7.0781,
+   "kgPerGal": 4.97,
+   "solidLbsPerMetricTon": 1424.1,
+   "totalGallonspermetricTon": 201.2,
+   "gravity": 1.31624
+ },
+ {
+   "brix": 64.7,
+   "lbsPerGal": 10.962,
+   "solidLbsPerGal": 7.0923,
+   "kgPerGal": 4.972,
+   "solidLbsPerMetricTon": 1426.4,
+   "totalGallonspermetricTon": 201.1,
+   "gravity": 1.31685
+ },
+ {
+   "brix": 64.8,
+   "lbsPerGal": 10.967,
+   "solidLbsPerGal": 7.1066,
+   "kgPerGal": 4.975,
+   "solidLbsPerMetricTon": 1428.6,
+   "totalGallonspermetricTon": 201,
+   "gravity": 1.31745
+ },
+ {
+   "brix": 64.9,
+   "lbsPerGal": 10.972,
+   "solidLbsPerGal": 7.1208,
+   "kgPerGal": 4.977,
+   "solidLbsPerMetricTon": 1430.8,
+   "totalGallonspermetricTon": 200.9,
+   "gravity": 1.31806
+ },
+ {
+   "brix": 65,
+   "lbsPerGal": 10.977,
+   "solidLbsPerGal": 7.135,
+   "kgPerGal": 4.979,
+   "solidLbsPerMetricTon": 1433,
+   "totalGallonspermetricTon": 200.8,
+   "gravity": 1.31867
+ },
+ {
+   "brix": 65.1,
+   "lbsPerGal": 10.982,
+   "solidLbsPerGal": 7.1494,
+   "kgPerGal": 4.981,
+   "solidLbsPerMetricTon": 1435.2,
+   "totalGallonspermetricTon": 200.7,
+   "gravity": 1.31928
+ },
+ {
+   "brix": 65.2,
+   "lbsPerGal": 10.987,
+   "solidLbsPerGal": 7.1636,
+   "kgPerGal": 4.984,
+   "solidLbsPerMetricTon": 1437.4,
+   "totalGallonspermetricTon": 200.7,
+   "gravity": 1.31989
+ },
+ {
+   "brix": 65.3,
+   "lbsPerGal": 10.992,
+   "solidLbsPerGal": 7.1779,
+   "kgPerGal": 4.986,
+   "solidLbsPerMetricTon": 1439.6,
+   "totalGallonspermetricTon": 200.6,
+   "gravity": 1.3205
+ },
+ {
+   "brix": 65.4,
+   "lbsPerGal": 10.997,
+   "solidLbsPerGal": 7.1922,
+   "kgPerGal": 4.988,
+   "solidLbsPerMetricTon": 1441.8,
+   "totalGallonspermetricTon": 200.5,
+   "gravity": 1.32111
+ },
+ {
+   "brix": 65.5,
+   "lbsPerGal": 11.002,
+   "solidLbsPerGal": 7.2065,
+   "kgPerGal": 4.99,
+   "solidLbsPerMetricTon": 1408,
+   "totalGallonspermetricTon": 200.4,
+   "gravity": 1.32172
+ },
+ {
+   "brix": 65.6,
+   "lbsPerGal": 11.007,
+   "solidLbsPerGal": 7.2207,
+   "kgPerGal": 4.993,
+   "solidLbsPerMetricTon": 1446.2,
+   "totalGallonspermetricTon": 200.3,
+   "gravity": 1.32233
+ },
+ {
+   "brix": 65.7,
+   "lbsPerGal": 11.012,
+   "solidLbsPerGal": 7.235,
+   "kgPerGal": 4.995,
+   "solidLbsPerMetricTon": 1448.4,
+   "totalGallonspermetricTon": 200.2,
+   "gravity": 1.32294
+ },
+ {
+   "brix": 65.8,
+   "lbsPerGal": 11.017,
+   "solidLbsPerGal": 7.2493,
+   "kgPerGal": 4.997,
+   "solidLbsPerMetricTon": 1450.6,
+   "totalGallonspermetricTon": 200.1,
+   "gravity": 1.32355
+ },
+ {
+   "brix": 65.9,
+   "lbsPerGal": 11.022,
+   "solidLbsPerGal": 7.2635,
+   "kgPerGal": 5,
+   "solidLbsPerMetricTon": 1452.8,
+   "totalGallonspermetricTon": 200,
+   "gravity": 1.32416
+ },
+ {
+   "brix": 66,
+   "lbsPerGal": 11.027,
+   "solidLbsPerGal": 7.2778,
+   "kgPerGal": 5.002,
+   "solidLbsPerMetricTon": 1455,
+   "totalGallonspermetricTon": 199.9,
+   "gravity": 1.32477
+ },
+ {
+   "brix": 66.1,
+   "lbsPerGal": 11.032,
+   "solidLbsPerGal": 7.2923,
+   "kgPerGal": 5.004,
+   "solidLbsPerMetricTon": 1457.3,
+   "totalGallonspermetricTon": 199.8,
+   "gravity": 1.32538
+ },
+ {
+   "brix": 66.2,
+   "lbsPerGal": 11.037,
+   "solidLbsPerGal": 7.3068,
+   "kgPerGal": 5.006,
+   "solidLbsPerMetricTon": 1459.5,
+   "totalGallonspermetricTon": 199.7,
+   "gravity": 1.326
+ },
+ {
+   "brix": 66.3,
+   "lbsPerGal": 11.042,
+   "solidLbsPerGal": 7.3213,
+   "kgPerGal": 5.009,
+   "solidLbsPerMetricTon": 1461.7,
+   "totalGallonspermetricTon": 199.7,
+   "gravity": 1.32661
+ },
+ {
+   "brix": 66.4,
+   "lbsPerGal": 11.048,
+   "solidLbsPerGal": 7.3359,
+   "kgPerGal": 5.011,
+   "solidLbsPerMetricTon": 1463.9,
+   "totalGallonspermetricTon": 199.5,
+   "gravity": 1.32723
+ },
+ {
+   "brix": 66.5,
+   "lbsPerGal": 11.053,
+   "solidLbsPerGal": 7.3504,
+   "kgPerGal": 5.014,
+   "solidLbsPerMetricTon": 1466.1,
+   "totalGallonspermetricTon": 199.5,
+   "gravity": 1.32784
+ },
+ {
+   "brix": 66.6,
+   "lbsPerGal": 11.058,
+   "solidLbsPerGal": 7.3649,
+   "kgPerGal": 5.016,
+   "solidLbsPerMetricTon": 1468.3,
+   "totalGallonspermetricTon": 199.4,
+   "gravity": 1.32846
+ },
+ {
+   "brix": 66.7,
+   "lbsPerGal": 11.064,
+   "solidLbsPerGal": 7.3794,
+   "kgPerGal": 5.019,
+   "solidLbsPerMetricTon": 1470.4,
+   "totalGallonspermetricTon": 199.3,
+   "gravity": 1.32907
+ },
+ {
+   "brix": 66.8,
+   "lbsPerGal": 11.069,
+   "solidLbsPerGal": 7.3939,
+   "kgPerGal": 5.021,
+   "solidLbsPerMetricTon": 1472.6,
+   "totalGallonspermetricTon": 199.2,
+   "gravity": 1.32969
+ },
+ {
+   "brix": 66.9,
+   "lbsPerGal": 11.074,
+   "solidLbsPerGal": 7.4084,
+   "kgPerGal": 5.023,
+   "solidLbsPerMetricTon": 1474.9,
+   "totalGallonspermetricTon": 199.1,
+   "gravity": 1.3303
+ },
+ {
+   "brix": 67,
+   "lbsPerGal": 11.079,
+   "solidLbsPerGal": 7.4229,
+   "kgPerGal": 5.025,
+   "solidLbsPerMetricTon": 1477.1,
+   "totalGallonspermetricTon": 199,
+   "gravity": 1.33092
+ },
+ {
+   "brix": 67.1,
+   "lbsPerGal": 11.084,
+   "solidLbsPerGal": 7.4374,
+   "kgPerGal": 5.028,
+   "solidLbsPerMetricTon": 1479.3,
+   "totalGallonspermetricTon": 198.9,
+   "gravity": 1.33153
+ },
+ {
+   "brix": 67.2,
+   "lbsPerGal": 11.089,
+   "solidLbsPerGal": 7.452,
+   "kgPerGal": 5.03,
+   "solidLbsPerMetricTon": 1481.5,
+   "totalGallonspermetricTon": 198.8,
+   "gravity": 1.33215
+ },
+ {
+   "brix": 67.3,
+   "lbsPerGal": 11.094,
+   "solidLbsPerGal": 7.4665,
+   "kgPerGal": 5.032,
+   "solidLbsPerMetricTon": 1483.7,
+   "totalGallonspermetricTon": 198.7,
+   "gravity": 1.33277
+ },
+ {
+   "brix": 67.4,
+   "lbsPerGal": 11.099,
+   "solidLbsPerGal": 7.4811,
+   "kgPerGal": 5.034,
+   "solidLbsPerMetricTon": 1486,
+   "totalGallonspermetricTon": 198.6,
+   "gravity": 1.33338
+ },
+ {
+   "brix": 67.5,
+   "lbsPerGal": 11.105,
+   "solidLbsPerGal": 7.4959,
+   "kgPerGal": 5.037,
+   "solidLbsPerMetricTon": 1488.1,
+   "totalGallonspermetricTon": 198.5,
+   "gravity": 1.334
+ },
+ {
+   "brix": 67.6,
+   "lbsPerGal": 11.11,
+   "solidLbsPerGal": 7.5102,
+   "kgPerGal": 5.039,
+   "solidLbsPerMetricTon": 1490.3,
+   "totalGallonspermetricTon": 198.4,
+   "gravity": 1.33462
+ },
+ {
+   "brix": 67.7,
+   "lbsPerGal": 11.115,
+   "solidLbsPerGal": 7.5247,
+   "kgPerGal": 5.042,
+   "solidLbsPerMetricTon": 1492.5,
+   "totalGallonspermetricTon": 198.3,
+   "gravity": 1.33523
+ },
+ {
+   "brix": 67.8,
+   "lbsPerGal": 11.12,
+   "solidLbsPerGal": 7.5393,
+   "kgPerGal": 5.044,
+   "solidLbsPerMetricTon": 1494.7,
+   "totalGallonspermetricTon": 198.3,
+   "gravity": 1.33585
+ },
+ {
+   "brix": 67.9,
+   "lbsPerGal": 11.125,
+   "solidLbsPerGal": 7.5538,
+   "kgPerGal": 5.046,
+   "solidLbsPerMetricTon": 1496.9,
+   "totalGallonspermetricTon": 198.2,
+   "gravity": 1.33647
+ },
+ {
+   "brix": 68,
+   "lbsPerGal": 11.13,
+   "solidLbsPerGal": 7.5684,
+   "kgPerGal": 5.049,
+   "solidLbsPerMetricTon": 1499.1,
+   "totalGallonspermetricTon": 198.1,
+   "gravity": 1.33709
+ },
+ {
+   "brix": 68.1,
+   "lbsPerGal": 11.135,
+   "solidLbsPerGal": 7.5831,
+   "kgPerGal": 5.051,
+   "solidLbsPerMetricTon": 1501.4,
+   "totalGallonspermetricTon": 198,
+   "gravity": 1.33771
+ },
+ {
+   "brix": 68.2,
+   "lbsPerGal": 11.14,
+   "solidLbsPerGal": 7.5978,
+   "kgPerGal": 5.053,
+   "solidLbsPerMetricTon": 1503.6,
+   "totalGallonspermetricTon": 197.9,
+   "gravity": 1.33833
+ },
+ {
+   "brix": 68.3,
+   "lbsPerGal": 11.145,
+   "solidLbsPerGal": 7.6125,
+   "kgPerGal": 5.055,
+   "solidLbsPerMetricTon": 1505.8,
+   "totalGallonspermetricTon": 197.8,
+   "gravity": 1.33895
+ },
+ {
+   "brix": 68.4,
+   "lbsPerGal": 11.151,
+   "solidLbsPerGal": 7.6273,
+   "kgPerGal": 5.058,
+   "solidLbsPerMetricTon": 1507.9,
+   "totalGallonspermetricTon": 197.7,
+   "gravity": 1.33957
+ },
+ {
+   "brix": 68.5,
+   "lbsPerGal": 11.156,
+   "solidLbsPerGal": 7.642,
+   "kgPerGal": 5.06,
+   "solidLbsPerMetricTon": 1510.2,
+   "totalGallonspermetricTon": 197.6,
+   "gravity": 1.3402
+ },
+ {
+   "brix": 68.6,
+   "lbsPerGal": 11.161,
+   "solidLbsPerGal": 7.6567,
+   "kgPerGal": 5.063,
+   "solidLbsPerMetricTon": 1512.4,
+   "totalGallonspermetricTon": 197.5,
+   "gravity": 1.34082
+ },
+ {
+   "brix": 68.7,
+   "lbsPerGal": 11.167,
+   "solidLbsPerGal": 7.6714,
+   "kgPerGal": 5.065,
+   "solidLbsPerMetricTon": 1514.5,
+   "totalGallonspermetricTon": 197.4,
+   "gravity": 1.34144
+ },
+ {
+   "brix": 68.8,
+   "lbsPerGal": 11.172,
+   "solidLbsPerGal": 7.6861,
+   "kgPerGal": 5.068,
+   "solidLbsPerMetricTon": 1516.7,
+   "totalGallonspermetricTon": 197.3,
+   "gravity": 1.34206
+ },
+ {
+   "brix": 68.9,
+   "lbsPerGal": 11.177,
+   "solidLbsPerGal": 7.7008,
+   "kgPerGal": 5.07,
+   "solidLbsPerMetricTon": 1518.9,
+   "totalGallonspermetricTon": 197.2,
+   "gravity": 1.34268
+ },
+ {
+   "brix": 69,
+   "lbsPerGal": 11.182,
+   "solidLbsPerGal": 7.7156,
+   "kgPerGal": 5.072,
+   "solidLbsPerMetricTon": 1521.2,
+   "totalGallonspermetricTon": 197.2,
+   "gravity": 1.34331
+ },
+ {
+   "brix": 69.1,
+   "lbsPerGal": 11.187,
+   "solidLbsPerGal": 7.7304,
+   "kgPerGal": 5.074,
+   "solidLbsPerMetricTon": 1523.4,
+   "totalGallonspermetricTon": 197.1,
+   "gravity": 1.34393
+ },
+ {
+   "brix": 69.2,
+   "lbsPerGal": 11.192,
+   "solidLbsPerGal": 7.7452,
+   "kgPerGal": 5.077,
+   "solidLbsPerMetricTon": 1525.6,
+   "totalGallonspermetricTon": 197,
+   "gravity": 1.34456
+ },
+ {
+   "brix": 69.3,
+   "lbsPerGal": 11.197,
+   "solidLbsPerGal": 7.76,
+   "kgPerGal": 5.079,
+   "solidLbsPerMetricTon": 1527.9,
+   "totalGallonspermetricTon": 196.9,
+   "gravity": 1.34518
+ },
+ {
+   "brix": 69.4,
+   "lbsPerGal": 11.203,
+   "solidLbsPerGal": 7.7749,
+   "kgPerGal": 5.082,
+   "solidLbsPerMetricTon": 1530,
+   "totalGallonspermetricTon": 196.8,
+   "gravity": 1.34581
+ },
+ {
+   "brix": 69.5,
+   "lbsPerGal": 11.208,
+   "solidLbsPerGal": 7.7897,
+   "kgPerGal": 5.084,
+   "solidLbsPerMetricTon": 1532.2,
+   "totalGallonspermetricTon": 196.7,
+   "gravity": 1.34643
+ },
+ {
+   "brix": 69.6,
+   "lbsPerGal": 11.213,
+   "solidLbsPerGal": 7.8045,
+   "kgPerGal": 5.086,
+   "solidLbsPerMetricTon": 1534.5,
+   "totalGallonspermetricTon": 196.6,
+   "gravity": 1.34706
+ },
+ {
+   "brix": 69.7,
+   "lbsPerGal": 11.219,
+   "solidLbsPerGal": 7.8194,
+   "kgPerGal": 5.089,
+   "solidLbsPerMetricTon": 1536.6,
+   "totalGallonspermetricTon": 196.5,
+   "gravity": 1.34768
+ },
+ {
+   "brix": 69.8,
+   "lbsPerGal": 11.224,
+   "solidLbsPerGal": 7.9342,
+   "kgPerGal": 5.091,
+   "solidLbsPerMetricTon": 1558.4,
+   "totalGallonspermetricTon": 196.4,
+   "gravity": 1.34831
+ },
+ {
+   "brix": 69.9,
+   "lbsPerGal": 11.229,
+   "solidLbsPerGal": 7.849,
+   "kgPerGal": 5.093,
+   "solidLbsPerMetricTon": 1541,
+   "totalGallonspermetricTon": 196.3,
+   "gravity": 1.34893
+ },
+ {
+   "brix": 70,
+   "lbsPerGal": 11.234,
+   "solidLbsPerGal": 7.8638,
+   "kgPerGal": 5.096,
+   "solidLbsPerMetricTon": 1543.2,
+   "totalGallonspermetricTon": 196.2,
+   "gravity": 1.34956
+ },
+ {
+   "brix": 70.1,
+   "lbsPerGal": 11.239,
+   "solidLbsPerGal": 7.8787,
+   "kgPerGal": 5.098,
+   "solidLbsPerMetricTon": 1545.5,
+   "totalGallonspermetricTon": 196.2,
+   "gravity": 1.35019
+ },
+ {
+   "brix": 70.2,
+   "lbsPerGal": 11.244,
+   "solidLbsPerGal": 7.8937,
+   "kgPerGal": 5.1,
+   "solidLbsPerMetricTon": 1547.7,
+   "totalGallonspermetricTon": 196.1,
+   "gravity": 1.35083
+ },
+ {
+   "brix": 70.3,
+   "lbsPerGal": 11.249,
+   "solidLbsPerGal": 7.9086,
+   "kgPerGal": 5.103,
+   "solidLbsPerMetricTon": 1549.9,
+   "totalGallonspermetricTon": 196,
+   "gravity": 1.35147
+ },
+ {
+   "brix": 70.4,
+   "lbsPerGal": 11.255,
+   "solidLbsPerGal": 7.9235,
+   "kgPerGal": 5.105,
+   "solidLbsPerMetricTon": 1552,
+   "totalGallonspermetricTon": 195.9,
+   "gravity": 1.3521
+ },
+ {
+   "brix": 70.5,
+   "lbsPerGal": 11.26,
+   "solidLbsPerGal": 7.9384,
+   "kgPerGal": 5.108,
+   "solidLbsPerMetricTon": 1554.3,
+   "totalGallonspermetricTon": 195.8,
+   "gravity": 1.35274
+ },
+ {
+   "brix": 70.6,
+   "lbsPerGal": 11.265,
+   "solidLbsPerGal": 7.9534,
+   "kgPerGal": 5.11,
+   "solidLbsPerMetricTon": 1556.5,
+   "totalGallonspermetricTon": 195.7,
+   "gravity": 1.35338
+ },
+ {
+   "brix": 70.7,
+   "lbsPerGal": 11.271,
+   "solidLbsPerGal": 7.9683,
+   "kgPerGal": 5.112,
+   "solidLbsPerMetricTon": 1558.6,
+   "totalGallonspermetricTon": 195.6,
+   "gravity": 1.35401
+ },
+ {
+   "brix": 70.8,
+   "lbsPerGal": 11.276,
+   "solidLbsPerGal": 7.9832,
+   "kgPerGal": 5.115,
+   "solidLbsPerMetricTon": 1560.8,
+   "totalGallonspermetricTon": 195.5,
+   "gravity": 1.35465
+ },
+ {
+   "brix": 70.9,
+   "lbsPerGal": 11.281,
+   "solidLbsPerGal": 7.9981,
+   "kgPerGal": 5.117,
+   "solidLbsPerMetricTon": 1563,
+   "totalGallonspermetricTon": 195.4,
+   "gravity": 1.35529
+ },
+ {
+   "brix": 71,
+   "lbsPerGal": 11.286,
+   "solidLbsPerGal": 8.0131,
+   "kgPerGal": 5.119,
+   "solidLbsPerMetricTon": 1565.3,
+   "totalGallonspermetricTon": 195.3,
+   "gravity": 1.35593
+ },
+ {
+   "brix": 71.1,
+   "lbsPerGal": 11.291,
+   "solidLbsPerGal": 8.0282,
+   "kgPerGal": 5.122,
+   "solidLbsPerMetricTon": 1567.5,
+   "totalGallonspermetricTon": 195.3,
+   "gravity": 1.35656
+ },
+ {
+   "brix": 71.2,
+   "lbsPerGal": 11.297,
+   "solidLbsPerGal": 8.0433,
+   "kgPerGal": 5.124,
+   "solidLbsPerMetricTon": 1569.6,
+   "totalGallonspermetricTon": 195.1,
+   "gravity": 1.3572
+ },
+ {
+   "brix": 71.3,
+   "lbsPerGal": 11.302,
+   "solidLbsPerGal": 8.0584,
+   "kgPerGal": 5.127,
+   "solidLbsPerMetricTon": 1571.9,
+   "totalGallonspermetricTon": 195.1,
+   "gravity": 1.35784
+ },
+ {
+   "brix": 71.4,
+   "lbsPerGal": 11.307,
+   "solidLbsPerGal": 8.0735,
+   "kgPerGal": 5.129,
+   "solidLbsPerMetricTon": 1574.1,
+   "totalGallonspermetricTon": 195,
+   "gravity": 1.35847
+ },
+ {
+   "brix": 71.5,
+   "lbsPerGal": 11.313,
+   "solidLbsPerGal": 8.0886,
+   "kgPerGal": 5.132,
+   "solidLbsPerMetricTon": 1576.3,
+   "totalGallonspermetricTon": 194.9,
+   "gravity": 1.35911
+ },
+ {
+   "brix": 71.6,
+   "lbsPerGal": 11.318,
+   "solidLbsPerGal": 8.1037,
+   "kgPerGal": 5.134,
+   "solidLbsPerMetricTon": 1578.5,
+   "totalGallonspermetricTon": 194.8,
+   "gravity": 1.35975
+ },
+ {
+   "brix": 71.7,
+   "lbsPerGal": 11.323,
+   "solidLbsPerGal": 8.1188,
+   "kgPerGal": 5.136,
+   "solidLbsPerMetricTon": 1580.7,
+   "totalGallonspermetricTon": 194.7,
+   "gravity": 1.36038
+ },
+ {
+   "brix": 71.8,
+   "lbsPerGal": 11.328,
+   "solidLbsPerGal": 8.1339,
+   "kgPerGal": 5.138,
+   "solidLbsPerMetricTon": 1583,
+   "totalGallonspermetricTon": 194.6,
+   "gravity": 1.36102
+ },
+ {
+   "brix": 71.9,
+   "lbsPerGal": 11.334,
+   "solidLbsPerGal": 8.149,
+   "kgPerGal": 5.141,
+   "solidLbsPerMetricTon": 1585.1,
+   "totalGallonspermetricTon": 194.5,
+   "gravity": 1.36166
+ },
+ {
+   "brix": 72,
+   "lbsPerGal": 11.339,
+   "solidLbsPerGal": 8.1641,
+   "kgPerGal": 5.143,
+   "solidLbsPerMetricTon": 1587.3,
+   "totalGallonspermetricTon": 194.4,
+   "gravity": 1.3623
+ },
+ {
+   "brix": 72.1,
+   "lbsPerGal": 11.344,
+   "solidLbsPerGal": 8.1793,
+   "kgPerGal": 5.146,
+   "solidLbsPerMetricTon": 1589.6,
+   "totalGallonspermetricTon": 194.3,
+   "gravity": 1.36293
+ },
+ {
+   "brix": 72.2,
+   "lbsPerGal": 11.35,
+   "solidLbsPerGal": 8.1945,
+   "kgPerGal": 5.148,
+   "solidLbsPerMetricTon": 1591.7,
+   "totalGallonspermetricTon": 194.2,
+   "gravity": 1.36357
+ },
+ {
+   "brix": 72.3,
+   "lbsPerGal": 11.355,
+   "solidLbsPerGal": 8.2097,
+   "kgPerGal": 5.151,
+   "solidLbsPerMetricTon": 1593.9,
+   "totalGallonspermetricTon": 194.2,
+   "gravity": 1.36421
+ },
+ {
+   "brix": 72.4,
+   "lbsPerGal": 11.36,
+   "solidLbsPerGal": 8.2249,
+   "kgPerGal": 5.153,
+   "solidLbsPerMetricTon": 1596.2,
+   "totalGallonspermetricTon": 194.1,
+   "gravity": 1.36484
+ },
+ {
+   "brix": 72.5,
+   "lbsPerGal": 11.366,
+   "solidLbsPerGal": 8.2401,
+   "kgPerGal": 5.156,
+   "solidLbsPerMetricTon": 1598.3,
+   "totalGallonspermetricTon": 194,
+   "gravity": 1.36548
+ },
+ {
+   "brix": 72.6,
+   "lbsPerGal": 11.371,
+   "solidLbsPerGal": 8.2553,
+   "kgPerGal": 5.158,
+   "solidLbsPerMetricTon": 1600.5,
+   "totalGallonspermetricTon": 193.9,
+   "gravity": 1.36612
+ },
+ {
+   "brix": 72.7,
+   "lbsPerGal": 11.376,
+   "solidLbsPerGal": 8.2705,
+   "kgPerGal": 5.16,
+   "solidLbsPerMetricTon": 1602.8,
+   "totalGallonspermetricTon": 193.8,
+   "gravity": 1.36675
+ },
+ {
+   "brix": 72.8,
+   "lbsPerGal": 11.381,
+   "solidLbsPerGal": 8.2857,
+   "kgPerGal": 5.162,
+   "solidLbsPerMetricTon": 1605,
+   "totalGallonspermetricTon": 193.7,
+   "gravity": 1.36739
+ },
+ {
+   "brix": 72.9,
+   "lbsPerGal": 11.386,
+   "solidLbsPerGal": 8.3009,
+   "kgPerGal": 5.165,
+   "solidLbsPerMetricTon": 1607.3,
+   "totalGallonspermetricTon": 193.6,
+   "gravity": 1.36803
+ },
+ {
+   "brix": 73,
+   "lbsPerGal": 11.39,
+   "solidLbsPerGal": 8.32,
+   "kgPerGal": 5.166,
+   "solidLbsPerMetricTon": 1610.4,
+   "totalGallonspermetricTon": 193.6,
+   "gravity": 1.36867
+ },
+ {
+   "brix": 73.1,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.3693
+ },
+ {
+   "brix": 73.2,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.36994
+ },
+ {
+   "brix": 73.3,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37058
+ },
+ {
+   "brix": 73.4,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37121
+ },
+ {
+   "brix": 73.5,
+   "lbsPerGal": 11.42,
+   "solidLbsPerGal": 8.395,
+   "kgPerGal": 5.18,
+   "solidLbsPerMetricTon": 1620.6,
+   "totalGallonspermetricTon": 193,
+   "gravity": 1.37185
+ },
+ {
+   "brix": 73.6,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37249
+ },
+ {
+   "brix": 73.7,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37312
+ },
+ {
+   "brix": 73.8,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37376
+ },
+ {
+   "brix": 73.9,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.3744
+ },
+ {
+   "brix": 74,
+   "lbsPerGal": 11.45,
+   "solidLbsPerGal": 8.47,
+   "kgPerGal": 5.194,
+   "solidLbsPerMetricTon": 1630.8,
+   "totalGallonspermetricTon": 192.5,
+   "gravity": 1.37504
+ },
+ {
+   "brix": 74.1,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37567
+ },
+ {
+   "brix": 74.2,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37631
+ },
+ {
+   "brix": 74.3,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37695
+ },
+ {
+   "brix": 74.4,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37758
+ },
+ {
+   "brix": 74.5,
+   "lbsPerGal": 11.48,
+   "solidLbsPerGal": 8.55,
+   "kgPerGal": 5.207,
+   "solidLbsPerMetricTon": 1641.9,
+   "totalGallonspermetricTon": 192,
+   "gravity": 1.37822
+ },
+ {
+   "brix": 74.6,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37886
+ },
+ {
+   "brix": 74.7,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.37949
+ },
+ {
+   "brix": 74.8,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38013
+ },
+ {
+   "brix": 74.9,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38077
+ },
+ {
+   "brix": 75,
+   "lbsPerGal": 11.5,
+   "solidLbsPerGal": 8.62,
+   "kgPerGal": 5.216,
+   "solidLbsPerMetricTon": 1652.5,
+   "totalGallonspermetricTon": 191.7,
+   "gravity": 1.38142
+ },
+ {
+   "brix": 75.1,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38207
+ },
+ {
+   "brix": 75.2,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38273
+ },
+ {
+   "brix": 75.3,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38338
+ },
+ {
+   "brix": 75.4,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38404
+ },
+ {
+   "brix": 75.5,
+   "lbsPerGal": 11.53,
+   "solidLbsPerGal": 8.7,
+   "kgPerGal": 5.23,
+   "solidLbsPerMetricTon": 1663.5,
+   "totalGallonspermetricTon": 191.2,
+   "gravity": 1.3847
+ },
+ {
+   "brix": 75.6,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38535
+ },
+ {
+   "brix": 75.7,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38601
+ },
+ {
+   "brix": 75.8,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": 1.38666
+ },
+ {
+   "brix": 75.9,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76,
+   "lbsPerGal": 11.55,
+   "solidLbsPerGal": 8.78,
+   "kgPerGal": 5.239,
+   "solidLbsPerMetricTon": 1675.9,
+   "totalGallonspermetricTon": 190.9,
+   "gravity": null
+ },
+ {
+   "brix": 76.1,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.2,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.3,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.4,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.5,
+   "lbsPerGal": 11.58,
+   "solidLbsPerGal": 8.86,
+   "kgPerGal": 5.253,
+   "solidLbsPerMetricTon": 1686.8,
+   "totalGallonspermetricTon": 190.4,
+   "gravity": null
+ },
+ {
+   "brix": 76.6,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.7,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.8,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 76.9,
+   "lbsPerGal": null,
+   "solidLbsPerGal": null,
+   "kgPerGal": null,
+   "solidLbsPerMetricTon": null,
+   "totalGallonspermetricTon": null,
+   "gravity": null
+ },
+ {
+   "brix": 77,
+   "lbsPerGal": 11.61,
+   "solidLbsPerGal": 8.94,
+   "kgPerGal": 5.266,
+   "solidLbsPerMetricTon": 1697.6,
+   "totalGallonspermetricTon": 189.9,
+   "gravity": null
+ }
+]
